@@ -68,6 +68,7 @@ async def telegram_send(session, token, chat_id, text):
     async with session.post(url, json={
         "chat_id": chat_id,
         "text": text,
+        "parse_mode": "HTML",
         "disable_web_page_preview": True
     }) as response:
         body = await response.json(content_type=None)
@@ -151,15 +152,21 @@ async def main():
             already = set(sent.get(symbol, []))
             for level in THRESHOLDS:
                 if gain >= level and level not in already:
-                    message = (
-                        f"🚀 BingX PUMP ALERT\n"
-                        f"Монета: {symbol}\n"
-                        f"Рост от открытия UTC-суток: +{gain:.2f}%\n"
-                        f"Достигнут уровень: +{level}%\n"
-                        f"Открытие суток: {open_price:g}\n"
-                        f"Максимум суток: {high_price:g}\n"
-                        f"Дата UTC: {day_key}"
-                    )
+                    bingx_link = f"https://bingx.com/en/perpetual/{symbol}"
+coin = symbol.replace("-USDT", "")
+coinglass_link = f"https://www.coinglass.com/currencies/{coin}"
+
+message = (
+    f"🚀 <b>BingX PUMP ALERT</b>\n"
+    f"Монета: <b>{symbol}</b>\n"
+    f"📈 Рост от открытия UTC-суток: +{gain:.2f}%\n"
+    f"🎯 Достигнут уровень: +{level}%\n"
+    f"💰 Открытие суток: {open_price:g}\n"
+    f"🔥 Максимум суток: {high_price:g}\n"
+    f"📅 Дата UTC: {day_key}\n\n"
+    f'🔗 <a href="{bingx_link}">Открыть на BingX</a>\n'
+    f'📊 <a href="{coinglass_link}">Посмотреть на CoinGlass</a>'
+)
                     await telegram_send(session, token, chat_id, message)
                     already.add(level)
                     alerts += 1
