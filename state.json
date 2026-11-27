@@ -208,7 +208,9 @@
     "FIDA-USDT": [],
     "FIGHTID-USDT": [],
     "FIL-USDT": [],
-    "FIONA-USDT": [],
+    "FIONA-USDT": [
+      20
+    ],
     "FLOAT-USDT": [],
     "FLOCK-USDT": [],
     "FLOKI-USDT": [],
@@ -992,6 +994,9 @@
     "USELESS-USDT": [],
     "VANA-USDT": [],
     "WOTAMALAILE-USDT": [],
-    "ZEREBRO-USDT": []
+    "ZEREBRO-USDT": [],
+    "NCSIDOWJONES2USD-USDT": [],
+    "NCSIDXY2USD-USDT": [],
+    "NCSIRUSSELL20002USD-USDT": []
   }
 }
