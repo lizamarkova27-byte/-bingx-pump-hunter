@@ -199,7 +199,8 @@
     "EVAA-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "F-USDT": [],
     "FARTCOIN-USDT": [],
@@ -859,7 +860,9 @@
     "WAL-USDT": [],
     "WAVES-USDT": [],
     "WAXP-USDT": [],
-    "WCT-USDT": [],
+    "WCT-USDT": [
+      20
+    ],
     "WET-USDT": [],
     "WIF-USDT": [],
     "WLD-USDT": [],
