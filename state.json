@@ -308,7 +308,9 @@
     "LIGHTER-USDT": [],
     "LINEA-USDT": [],
     "LINK-USDT": [],
-    "LISTA-USDT": [],
+    "LISTA-USDT": [
+      20
+    ],
     "LONGXIA-USDT": [],
     "LPT-USDT": [],
     "LQTY-USDT": [],
@@ -676,7 +678,9 @@
     "NMR-USDT": [],
     "NOMINA-USDT": [],
     "NOT-USDT": [],
-    "NULLMASK-USDT": [],
+    "NULLMASK-USDT": [
+      20
+    ],
     "NXPC-USDT": [],
     "O-USDT": [
       20,
