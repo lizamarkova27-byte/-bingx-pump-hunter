@@ -183,7 +183,9 @@
     "EDU-USDT": [],
     "EGLD-USDT": [],
     "EIGEN-USDT": [],
-    "ELSA-USDT": [],
+    "ELSA-USDT": [
+      20
+    ],
     "ENA-USDT": [],
     "ENJ-USDT": [],
     "ENS-USDT": [],
@@ -705,7 +707,9 @@
     "ORCA-USDT": [],
     "ORDER-USDT": [],
     "ORDI-USDT": [],
-    "PARTI-USDT": [],
+    "PARTI-USDT": [
+      20
+    ],
     "PAXG-USDT": [],
     "PENDLE-USDT": [],
     "PENGU-USDT": [],
