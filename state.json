@@ -340,7 +340,8 @@
     "METIS-USDT": [],
     "MEW-USDT": [],
     "MIHAO-USDT": [
-      20
+      20,
+      30
     ],
     "MINA-USDT": [],
     "MIRANETWORK-USDT": [],
@@ -675,7 +676,9 @@
     "NEAR-USDT": [],
     "NEIROCTO-USDT": [],
     "NEO-USDT": [],
-    "NES-USDT": [],
+    "NES-USDT": [
+      20
+    ],
     "NIGHT-USDT": [],
     "NIL-USDT": [],
     "NIUBI-USDT": [],
