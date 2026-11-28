@@ -795,7 +795,9 @@
     "TA-USDT": [],
     "TAC-USDT": [],
     "TAG-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "TAIKO-USDT": [],
     "TAKE-USDT": [],
