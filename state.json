@@ -110,7 +110,9 @@
     "BSV-USDT": [],
     "BTC-USDT": [],
     "BTR-USDT": [],
-    "BTW-USDT": [],
+    "BTW-USDT": [
+      20
+    ],
     "BULLA-USDT": [],
     "C-USDT": [],
     "CAKE-USDT": [],
@@ -194,7 +196,8 @@
     "ETHW-USDT": [],
     "EUL-USDT": [],
     "EVAA-USDT": [
-      20
+      20,
+      30
     ],
     "F-USDT": [],
     "FARTCOIN-USDT": [],
