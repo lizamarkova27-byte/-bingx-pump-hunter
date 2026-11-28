@@ -264,7 +264,8 @@
     "IRYS-USDT": [],
     "JACKET-USDT": [],
     "JAGENT-USDT": [
-      20
+      20,
+      30
     ],
     "JASMY-USDT": [],
     "JCT-USDT": [],
@@ -696,7 +697,10 @@
     "POLYX-USDT": [],
     "PONS-USDT": [],
     "POPCAT-USDT": [],
-    "PORTAL-USDT": [],
+    "PORTAL-USDT": [
+      20,
+      30
+    ],
     "POWER-USDT": [],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
@@ -874,6 +878,7 @@
     "NCSKGOOGL2USD-USDT": [],
     "NCSKGPRO2USD-USDT": [],
     "NCSKNVDL2USD-USDT": [],
-    "NCSKSOXS12USD-USDT": []
+    "NCSKSOXS12USD-USDT": [],
+    "ARX-USDT": []
   }
 }
