@@ -299,7 +299,9 @@
     "KOMA-USDT": [],
     "KSM-USDT": [],
     "LA-USDT": [],
-    "LAB-USDT": [],
+    "LAB-USDT": [
+      20
+    ],
     "LAYER-USDT": [],
     "LDO-USDT": [],
     "LIGHTER-USDT": [],
