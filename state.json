@@ -731,7 +731,9 @@
     "RIVER-USDT": [],
     "RLC-USDT": [],
     "RLS-USDT": [],
-    "ROBO-USDT": [],
+    "ROBO-USDT": [
+      20
+    ],
     "RON-USDT": [],
     "ROSE-USDT": [],
     "RPL-USDT": [],
