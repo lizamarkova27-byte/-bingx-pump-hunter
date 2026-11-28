@@ -339,7 +339,9 @@
     "METEORA-USDT": [],
     "METIS-USDT": [],
     "MEW-USDT": [],
-    "MIHAO-USDT": [],
+    "MIHAO-USDT": [
+      20
+    ],
     "MINA-USDT": [],
     "MIRANETWORK-USDT": [],
     "MMT-USDT": [],
