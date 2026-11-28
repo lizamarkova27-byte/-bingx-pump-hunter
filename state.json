@@ -122,7 +122,9 @@
     "CELO-USDT": [],
     "CELR-USDT": [],
     "CETUS-USDT": [],
-    "CFG-USDT": [],
+    "CFG-USDT": [
+      20
+    ],
     "CFX-USDT": [],
     "CGPT-USDT": [],
     "CHILLGUY-USDT": [],
