@@ -839,7 +839,9 @@
     "XLM-USDT": [],
     "XMR-USDT": [],
     "XNY-USDT": [],
-    "XPIN-USDT": [],
+    "XPIN-USDT": [
+      20
+    ],
     "XPL-USDT": [],
     "XRP-USDT": [],
     "XTZ-USDT": [],
@@ -860,6 +862,18 @@
     "ZKP-USDT": [],
     "ZORA-USDT": [],
     "ZRO-USDT": [],
-    "ZRX-USDT": []
+    "ZRX-USDT": [],
+    "HAEDAL-USDT": [],
+    "IN-USDT": [],
+    "KAVA-USDT": [],
+    "LSK-USDT": [],
+    "MERL-USDT": [],
+    "NCSKARM2USD-USDT": [],
+    "NCSKCOST2USD-USDT": [],
+    "NCSKCRDO2USD-USDT": [],
+    "NCSKGOOGL2USD-USDT": [],
+    "NCSKGPRO2USD-USDT": [],
+    "NCSKNVDL2USD-USDT": [],
+    "NCSKSOXS12USD-USDT": []
   }
 }
