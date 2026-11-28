@@ -193,7 +193,9 @@
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
     "EUL-USDT": [],
-    "EVAA-USDT": [],
+    "EVAA-USDT": [
+      20
+    ],
     "F-USDT": [],
     "FARTCOIN-USDT": [],
     "FET-USDT": [],
@@ -789,7 +791,9 @@
     "SYRUP-USDT": [],
     "TA-USDT": [],
     "TAC-USDT": [],
-    "TAG-USDT": [],
+    "TAG-USDT": [
+      20
+    ],
     "TAIKO-USDT": [],
     "TAKE-USDT": [],
     "TAO-USDT": [],
