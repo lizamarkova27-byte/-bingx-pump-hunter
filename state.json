@@ -740,7 +740,9 @@
     "RIF-USDT": [],
     "RIVER-USDT": [],
     "RLC-USDT": [],
-    "RLS-USDT": [],
+    "RLS-USDT": [
+      20
+    ],
     "ROBO-USDT": [
       20,
       30
