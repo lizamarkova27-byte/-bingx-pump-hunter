@@ -745,7 +745,8 @@
     ],
     "ROBO-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "ROSE-USDT": [],
     "RPL-USDT": [],
@@ -906,6 +907,31 @@
     "RON-USDT": [],
     "STBL-USDT": [],
     "WIF-USDT": [],
-    "YGG-USDT": []
+    "YGG-USDT": [],
+    "NCFXAUD2USD-USDT": [],
+    "NCFXCAD2CHF-USDT": [],
+    "NCFXCAD2JPY-USDT": [],
+    "NCFXCHF2JPY-USDT": [],
+    "NCFXEUR2CAD-USDT": [],
+    "NCFXEUR2CHF-USDT": [],
+    "NCFXEUR2GBP-USDT": [],
+    "NCFXEUR2JPY-USDT": [],
+    "NCFXEUR2NZD-USDT": [],
+    "NCFXEUR2USD-USDT": [],
+    "NCFXGBP2AUD-USDT": [],
+    "NCFXGBP2CAD-USDT": [],
+    "NCFXGBP2CHF-USDT": [],
+    "NCFXGBP2JPY-USDT": [],
+    "NCFXGBP2NZD-USDT": [],
+    "NCFXGBPSGD2USD-USDT": [],
+    "NCFXNZD2CAD-USDT": [],
+    "NCFXNZD2JPY-USDT": [],
+    "NCFXNZD2USD-USDT": [],
+    "NCFXUSD2CAD-USDT": [],
+    "NCFXUSD2CHF-USDT": [],
+    "NCFXUSD2JPY-USDT": [],
+    "NCFXUSD2THB-USDT": [],
+    "NCFXUSD2ZAR-USDT": [],
+    "NCFXUSDSGD2USD-USDT": []
   }
 }
