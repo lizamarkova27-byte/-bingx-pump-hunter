@@ -266,7 +266,10 @@
     "IOTX-USDT": [],
     "IRYS-USDT": [],
     "JACKET-USDT": [],
-    "JAGENT-USDT": [],
+    "JAGENT-USDT": [
+      20,
+      30
+    ],
     "JASMY-USDT": [],
     "JCT-USDT": [],
     "JST-USDT": [],
