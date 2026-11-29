@@ -199,7 +199,10 @@
     "FF-USDT": [],
     "FHE-USDT": [],
     "FIDA-USDT": [],
-    "FIGHTID-USDT": [],
+    "FIGHTID-USDT": [
+      20,
+      30
+    ],
     "FIL-USDT": [],
     "FIONA-USDT": [],
     "FLOAT-USDT": [],
