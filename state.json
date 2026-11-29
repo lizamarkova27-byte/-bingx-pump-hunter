@@ -258,7 +258,8 @@
     "HYPE-USDT": [],
     "HYPERLANE-USDT": [],
     "ICNT-USDT": [
-      20
+      20,
+      30
     ],
     "ICP-USDT": [],
     "ID-USDT": [],
@@ -763,7 +764,9 @@
     "SOMI-USDT": [],
     "SOON-USDT": [],
     "SOPH-USDT": [],
-    "SPACECOIN-USDT": [],
+    "SPACECOIN-USDT": [
+      20
+    ],
     "SPK-USDT": [],
     "SPORTFUN-USDT": [],
     "SPX-USDT": [],
