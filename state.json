@@ -195,7 +195,8 @@
     "EVAA-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "F-USDT": [],
     "FARTCOIN-USDT": [],
@@ -205,7 +206,11 @@
     "FIDA-USDT": [],
     "FIGHTID-USDT": [
       20,
-      30
+      30,
+      50,
+      100,
+      150,
+      200
     ],
     "FIL-USDT": [],
     "FIONA-USDT": [],
@@ -668,7 +673,9 @@
     "NIUBI-USDT": [
       20,
       30,
-      50
+      50,
+      100,
+      150
     ],
     "NIULAI-USDT": [],
     "NMR-USDT": [],
@@ -734,7 +741,10 @@
     "RIVER-USDT": [],
     "RLC-USDT": [],
     "RLS-USDT": [],
-    "ROBO-USDT": [],
+    "ROBO-USDT": [
+      20,
+      30
+    ],
     "ROSE-USDT": [],
     "RPL-USDT": [],
     "RSR-USDT": [],
@@ -769,7 +779,9 @@
       20
     ],
     "SPK-USDT": [],
-    "SPORTFUN-USDT": [],
+    "SPORTFUN-USDT": [
+      20
+    ],
     "SPX-USDT": [],
     "SQD-USDT": [],
     "SSV-USDT": [],
