@@ -276,7 +276,9 @@
     ],
     "ICP-USDT": [],
     "ID-USDT": [],
-    "IDOL-USDT": [],
+    "IDOL-USDT": [
+      20
+    ],
     "ILV-USDT": [],
     "IMX-USDT": [],
     "IN-USDT": [],
