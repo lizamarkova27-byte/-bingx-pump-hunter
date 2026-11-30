@@ -187,9 +187,13 @@
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
     "EUL-USDT": [
-      20
+      20,
+      30
     ],
-    "EVAA-USDT": [],
+    "EVAA-USDT": [
+      20,
+      30
+    ],
     "F-USDT": [],
     "FARTCOIN-USDT": [],
     "FET-USDT": [],
@@ -198,7 +202,8 @@
     "FIDA-USDT": [],
     "FIGHTID-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "FIL-USDT": [],
     "FIONA-USDT": [],
@@ -889,6 +894,43 @@
     "ZKP-USDT": [],
     "ZORA-USDT": [],
     "ZRO-USDT": [],
-    "ZRX-USDT": []
+    "ZRX-USDT": [],
+    "1000XEC-USDT": [],
+    "ARB-USDT": [],
+    "ARIA-USDT": [],
+    "BIRB-USDT": [],
+    "BULLA-USDT": [],
+    "NCCOALUMINIUM2USD-USDT": [],
+    "NCCOLEAD2USD-USDT": [],
+    "NCCOXAUCAD2USD-USDT": [],
+    "NCCOXAUGBP2USD-USDT": [],
+    "NCCOXAUINR2USD-USDT": [],
+    "NCCOXAUSGD2USD-USDT": [],
+    "NCCOZINC2USD-USDT": [],
+    "NCFXUSD2TWD-USDT": [],
+    "NCSKADBE2USD-USDT": [],
+    "NCSKADI2USD-USDT": [],
+    "NCSKMUU2USD-USDT": [],
+    "NCSKMVLL2USD-USDT": [],
+    "NCSKNBIS2USD-USDT": [],
+    "NCSKNCLD2USD-USDT": [],
+    "NCSKOXY2USD-USDT": [],
+    "NCSKSMTC2USD-USDT": [],
+    "NCSKSTX2USD-USDT": [],
+    "ORDER-USDT": [],
+    "POLYX-USDT": [],
+    "PORTAL-USDT": [],
+    "RE-USDT": [],
+    "RECALL-USDT": [],
+    "SAFE-USDT": [],
+    "STX-USDT": [],
+    "SXT-USDT": [],
+    "TOSHI-USDT": [],
+    "TRB-USDT": [],
+    "VET-USDT": [],
+    "XDP-USDT": [],
+    "XLM-USDT": [],
+    "ZIL-USDT": [],
+    "ZK-USDT": []
   }
 }
