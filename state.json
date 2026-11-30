@@ -188,7 +188,8 @@
     "ETHW-USDT": [],
     "EUL-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "EVAA-USDT": [
       20,
@@ -226,7 +227,9 @@
     "GENSYN-USDT": [],
     "GIGGLE-USDT": [],
     "GLM-USDT": [],
-    "GMBSC-USDT": [],
+    "GMBSC-USDT": [
+      20
+    ],
     "GMT-USDT": [],
     "GMX-USDT": [],
     "GOAT-USDT": [],
@@ -940,6 +943,8 @@
     "ZIL-USDT": [],
     "ZK-USDT": [],
     "NCFXUSD2IDR-USDT": [],
-    "NCFXUSD2INR-USDT": []
+    "NCFXUSD2INR-USDT": [],
+    "NCSINIFTY52USD-USDT": [],
+    "NCSINIFTYBK2USD-USDT": []
   }
 }
