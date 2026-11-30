@@ -126,7 +126,9 @@
     "CGPT-USDT": [],
     "CHILLGUY-USDT": [],
     "CHIP-USDT": [],
-    "CHOO-USDT": [],
+    "CHOO-USDT": [
+      20
+    ],
     "CHR-USDT": [],
     "CHZ-USDT": [],
     "CITREA-USDT": [],
@@ -157,7 +159,9 @@
     "DACITYCOIN-USDT": [],
     "DASH-USDT": [],
     "DATANETWORK-USDT": [],
-    "DCTY-USDT": [],
+    "DCTY-USDT": [
+      20
+    ],
     "DEEP-USDT": [],
     "DEXE-USDT": [],
     "DGAI-USDT": [],
@@ -833,7 +837,8 @@
     "SUSHI-USDT": [],
     "SWARMS-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "SYN-USDT": [],
     "SYRUP-USDT": [],
@@ -872,7 +877,10 @@
     "VEIL-USDT": [],
     "VELVET-USDT": [],
     "VIRTUAL-USDT": [],
-    "VRAX-USDT": [],
+    "VRAX-USDT": [
+      20,
+      30
+    ],
     "VTHO-USDT": [],
     "VVV-USDT": [],
     "W-USDT": [],
@@ -911,7 +919,9 @@
     "ZETA-USDT": [],
     "ZKC-USDT": [],
     "ZKP-USDT": [],
-    "ZORA-USDT": [],
+    "ZORA-USDT": [
+      20
+    ],
     "ZRO-USDT": [],
     "ZRX-USDT": [],
     "1000XEC-USDT": [],
@@ -940,7 +950,9 @@
     "POLYX-USDT": [],
     "PORTAL-USDT": [],
     "RE-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "RECALL-USDT": [],
     "SAFE-USDT": [],
