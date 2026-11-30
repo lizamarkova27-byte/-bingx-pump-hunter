@@ -192,7 +192,8 @@
     "EUL-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "EVAA-USDT": [
       20,
@@ -938,7 +939,9 @@
     "ORDER-USDT": [],
     "POLYX-USDT": [],
     "PORTAL-USDT": [],
-    "RE-USDT": [],
+    "RE-USDT": [
+      20
+    ],
     "RECALL-USDT": [],
     "SAFE-USDT": [],
     "STX-USDT": [],
@@ -958,6 +961,7 @@
     "NCCONICKEL2USD-USDT": [],
     "NCFXUSD2ILS-USDT": [],
     "NCFXUSD2RUB-USDT": [],
-    "NCSIGER2USD-USDT": []
+    "NCSIGER2USD-USDT": [],
+    "NCSKBILI2USD-USDT": []
   }
 }
