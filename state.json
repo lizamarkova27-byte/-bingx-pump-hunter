@@ -287,7 +287,11 @@
     "IOTA-USDT": [],
     "IOTX-USDT": [],
     "IRYS-USDT": [],
-    "JACKET-USDT": [],
+    "JACKET-USDT": [
+      20,
+      30,
+      50
+    ],
     "JAGENT-USDT": [],
     "JASMY-USDT": [],
     "JCT-USDT": [],
@@ -350,7 +354,10 @@
     "MMT-USDT": [],
     "MNT-USDT": [],
     "MONAD-USDT": [],
-    "MONTRA-USDT": [],
+    "MONTRA-USDT": [
+      20,
+      30
+    ],
     "MOODENG-USDT": [],
     "MORPHO-USDT": [],
     "MOVE-USDT": [],
@@ -783,7 +790,9 @@
     "PYTH-USDT": [],
     "Q-USDT": [],
     "QNT-USDT": [],
-    "QTUM-USDT": [],
+    "QTUM-USDT": [
+      20
+    ],
     "RARE-USDT": [],
     "RATS-USDT": [],
     "RAVE-USDT": [],
@@ -1272,7 +1281,9 @@
     "NCSKSGOV2USD-USDT": [],
     "NCSKSHEL2USD-USDT": [],
     "NCSKSHW2USD-USDT": [],
-    "NCSKSIDU2USD-USDT": [],
+    "NCSKSIDU2USD-USDT": [
+      20
+    ],
     "NCSKSIL2USD-USDT": [],
     "NCSKSILJ2USD-USDT": [],
     "NCSKSITMUSDT-USDT": [],
@@ -1336,6 +1347,29 @@
     "NCSKXOP2USD-USDT": [],
     "NCSKXRT2USD-USDT": [],
     "NCSKXYZ2USD-USDT": [],
-    "NCSKZETA2USD-USDT": []
+    "NCSKZETA2USD-USDT": [],
+    "NCSKA2USD-USDT": [],
+    "NCSKADM2USD-USDT": [],
+    "NCSKAMT2USD-USDT": [],
+    "NCSKBURL2USD-USDT": [],
+    "NCSKDECK2USD-USDT": [],
+    "NCSKDG2USD-USDT": [],
+    "NCSKDUK2USD-USDT": [],
+    "NCSKGD2USD-USDT": [],
+    "NCSKMOD2USD-USDT": [],
+    "NCSKPCVX2USD-USDT": [],
+    "NCSKRIG2USD-USDT": [],
+    "NCSKRIO2USD-USDT": [],
+    "NCSKRSP2USD-USDT": [],
+    "NCSKSTZ2USD-USDT": [],
+    "NCSKTECL2USD-USDT": [],
+    "NCSKTMUS2USD-USDT": [],
+    "NCSKTNA2USD-USDT": [],
+    "NCSKUAL2USD-USDT": [],
+    "NCSKUCO2USD-USDT": [],
+    "NCSKUDOW2USD-USDT": [],
+    "NCSKUGL2USD-USDT": [],
+    "NCSKVXX2USD-USDT": [],
+    "NCSKWAT2USD-USDT": []
   }
 }
