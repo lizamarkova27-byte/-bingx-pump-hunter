@@ -82,7 +82,9 @@
     "BAT-USDT": [],
     "BB-USDT": [],
     "BCH-USDT": [],
-    "BEAM-USDT": [],
+    "BEAM-USDT": [
+      20
+    ],
     "BEAT-USDT": [],
     "BERA-USDT": [],
     "BICO-USDT": [],
@@ -127,7 +129,9 @@
     "CHILLGUY-USDT": [],
     "CHIP-USDT": [],
     "CHOO-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "CHR-USDT": [],
     "CHZ-USDT": [],
@@ -160,7 +164,8 @@
     "DASH-USDT": [],
     "DATANETWORK-USDT": [],
     "DCTY-USDT": [
-      20
+      20,
+      30
     ],
     "DEEP-USDT": [],
     "DEXE-USDT": [],
@@ -202,7 +207,8 @@
     "EVAA-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "F-USDT": [],
     "FARTCOIN-USDT": [],
@@ -802,7 +808,10 @@
     "RESOLV-USDT": [],
     "REZ-USDT": [],
     "RIF-USDT": [],
-    "RIVER-USDT": [],
+    "RIVER-USDT": [
+      20,
+      30
+    ],
     "RLC-USDT": [],
     "RLS-USDT": [],
     "ROBO-USDT": [],
@@ -1023,7 +1032,9 @@
     "NCSKARGT2USD-USDT": [],
     "NCSKARGX2USD-USDT": [],
     "NCSKARKG2USD-USDT": [],
-    "NCSKARQQ2USD-USDT": [],
+    "NCSKARQQ2USD-USDT": [
+      20
+    ],
     "NCSKASMG2USD-USDT": [],
     "NCSKASST2USD-USDT": [],
     "NCSKASX2USD-USDT": [],
@@ -1290,7 +1301,9 @@
     "NCSKSLB2USD-USDT": [],
     "NCSKSLV2USD-USDT": [],
     "NCSKSMCX2USD-USDT": [],
-    "NCSKSMMT2USD-USDT": [],
+    "NCSKSMMT2USD-USDT": [
+      20
+    ],
     "NCSKSNAP2USD-USDT": [],
     "NCSKSNDQ2USD-USDT": [],
     "NCSKSOUN2USD-USDT": [],
