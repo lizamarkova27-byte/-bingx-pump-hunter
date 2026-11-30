@@ -91,9 +91,14 @@
     "BIGTIME-USDT": [],
     "BILL-USDT": [],
     "BIO-USDT": [],
-    "BITLIGHT-USDT": [],
+    "BITLIGHT-USDT": [
+      20
+    ],
     "BLEND-USDT": [],
-    "BLESS-USDT": [],
+    "BLESS-USDT": [
+      20,
+      30
+    ],
     "BLUAI-USDT": [],
     "BLUR-USDT": [],
     "BMT-USDT": [],
@@ -1383,6 +1388,7 @@
     "NCSKUDOW2USD-USDT": [],
     "NCSKUGL2USD-USDT": [],
     "NCSKVXX2USD-USDT": [],
-    "NCSKWAT2USD-USDT": []
+    "NCSKWAT2USD-USDT": [],
+    "NCSKSLS2USD-USDT": []
   }
 }
