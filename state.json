@@ -115,7 +115,9 @@
     "BSV-USDT": [],
     "BTC-USDT": [],
     "BTR-USDT": [],
-    "BTW-USDT": [],
+    "BTW-USDT": [
+      20
+    ],
     "C-USDT": [],
     "CAKE-USDT": [],
     "CAP-USDT": [],
@@ -348,7 +350,8 @@
     "MANA-USDT": [],
     "MANTA-USDT": [],
     "MANTRA-USDT": [
-      20
+      20,
+      30
     ],
     "MARSCOIN-USDT": [],
     "MASK-USDT": [],
@@ -820,7 +823,8 @@
     "RIF-USDT": [],
     "RIVER-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "RLC-USDT": [],
     "RLS-USDT": [],
