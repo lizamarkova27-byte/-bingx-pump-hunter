@@ -896,7 +896,9 @@
     "XRP-USDT": [],
     "XTZ-USDT": [],
     "XVG-USDT": [],
-    "YB-USDT": [],
+    "YB-USDT": [
+      20
+    ],
     "YFI-USDT": [],
     "YGG-USDT": [],
     "ZAMA-USDT": [],
