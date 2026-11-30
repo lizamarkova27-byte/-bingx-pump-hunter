@@ -707,7 +707,8 @@
     "NIL-USDT": [],
     "NIUBI-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "NIULAI-USDT": [],
     "NMR-USDT": [],
@@ -938,6 +939,7 @@
     "XLM-USDT": [],
     "ZIL-USDT": [],
     "ZK-USDT": [],
-    "NCFXUSD2IDR-USDT": []
+    "NCFXUSD2IDR-USDT": [],
+    "NCFXUSD2INR-USDT": []
   }
 }
