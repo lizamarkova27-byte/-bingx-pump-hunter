@@ -92,7 +92,8 @@
     "BILL-USDT": [],
     "BIO-USDT": [],
     "BITLIGHT-USDT": [
-      20
+      20,
+      30
     ],
     "BLEND-USDT": [],
     "BLESS-USDT": [
@@ -346,7 +347,9 @@
     "MAGMA-USDT": [],
     "MANA-USDT": [],
     "MANTA-USDT": [],
-    "MANTRA-USDT": [],
+    "MANTRA-USDT": [
+      20
+    ],
     "MARSCOIN-USDT": [],
     "MASK-USDT": [],
     "MAV-USDT": [],
@@ -475,7 +478,9 @@
     "NCSKBABA2USD-USDT": [],
     "NCSKBAC2USD-USDT": [],
     "NCSKBB2USD-USDT": [],
-    "NCSKBE2USD-USDT": [],
+    "NCSKBE2USD-USDT": [
+      20
+    ],
     "NCSKBIDU2USD-USDT": [],
     "NCSKBIIB2USD-USDT": [],
     "NCSKBITO2USD-USDT": [],
