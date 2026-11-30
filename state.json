@@ -112,7 +112,10 @@
     "CAKE-USDT": [],
     "CAP-USDT": [],
     "CARV-USDT": [],
-    "CASHCAT-USDT": [],
+    "CASHCAT-USDT": [
+      20,
+      30
+    ],
     "CATI-USDT": [],
     "CC-USDT": [],
     "CELO-USDT": [],
@@ -827,7 +830,10 @@
     "SUN-USDT": [],
     "SUPER-USDT": [],
     "SUSHI-USDT": [],
-    "SWARMS-USDT": [],
+    "SWARMS-USDT": [
+      20,
+      30
+    ],
     "SYN-USDT": [],
     "SYRUP-USDT": [],
     "TA-USDT": [],
@@ -946,6 +952,10 @@
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
-    "PEARL-USDT": []
+    "PEARL-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCFXUSD2ILS-USDT": [],
+    "NCFXUSD2RUB-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
