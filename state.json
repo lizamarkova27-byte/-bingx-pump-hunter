@@ -217,7 +217,9 @@
     ],
     "FIL-USDT": [],
     "FIONA-USDT": [],
-    "FLOAT-USDT": [],
+    "FLOAT-USDT": [
+      20
+    ],
     "FLOCK-USDT": [],
     "FLOKI-USDT": [],
     "FLOW-USDT": [],
@@ -247,7 +249,9 @@
     "GRIFFAIN-USDT": [],
     "GRT-USDT": [],
     "GRVT-USDT": [],
-    "GTA6-USDT": [],
+    "GTA6-USDT": [
+      20
+    ],
     "GTC-USDT": [],
     "GUA-USDT": [],
     "GUN-USDT": [],
@@ -873,7 +877,11 @@
     "US-USDT": [],
     "USELESS-USDT": [],
     "USUAL-USDT": [],
-    "VANA-USDT": [],
+    "VANA-USDT": [
+      20,
+      30,
+      50
+    ],
     "VEIL-USDT": [],
     "VELVET-USDT": [],
     "VIRTUAL-USDT": [],
@@ -974,6 +982,7 @@
     "NCFXUSD2ILS-USDT": [],
     "NCFXUSD2RUB-USDT": [],
     "NCSIGER2USD-USDT": [],
-    "NCSKBILI2USD-USDT": []
+    "NCSKBILI2USD-USDT": [],
+    "NCFXUSD2ARS-USDT": []
   }
 }
