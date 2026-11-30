@@ -192,7 +192,8 @@
     ],
     "EVAA-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "F-USDT": [],
     "FARTCOIN-USDT": [],
@@ -306,7 +307,9 @@
     "LUMIA-USDT": [],
     "LUNA-USDT": [],
     "LUNC-USDT": [],
-    "LYN-USDT": [],
+    "LYN-USDT": [
+      20
+    ],
     "M-USDT": [],
     "MAGIC-USDT": [],
     "MAGMA-USDT": [],
@@ -702,7 +705,10 @@
     "NES-USDT": [],
     "NIGHT-USDT": [],
     "NIL-USDT": [],
-    "NIUBI-USDT": [],
+    "NIUBI-USDT": [
+      20,
+      30
+    ],
     "NIULAI-USDT": [],
     "NMR-USDT": [],
     "NOMINA-USDT": [],
@@ -931,6 +937,7 @@
     "XDP-USDT": [],
     "XLM-USDT": [],
     "ZIL-USDT": [],
-    "ZK-USDT": []
+    "ZK-USDT": [],
+    "NCFXUSD2IDR-USDT": []
   }
 }
