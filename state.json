@@ -121,7 +121,8 @@
       20
     ],
     "BULLA-USDT": [
-      20
+      20,
+      30
     ],
     "C-USDT": [],
     "CAKE-USDT": [],
@@ -544,7 +545,9 @@
     "NCSKGPRO2USD-USDT": [],
     "NCSKGRAL2USD-USDT": [],
     "NCSKGS2USD-USDT": [],
-    "NCSKGTLB2USD-USDT": [],
+    "NCSKGTLB2USD-USDT": [
+      20
+    ],
     "NCSKHANMI2USD-USDT": [],
     "NCSKHD2USD-USDT": [],
     "NCSKHIMS2USD-USDT": [],
@@ -854,7 +857,8 @@
     "STEEM-USDT": [],
     "STO-USDT": [],
     "STONK-USDT": [
-      20
+      20,
+      30
     ],
     "STRK-USDT": [],
     "STX-USDT": [],
