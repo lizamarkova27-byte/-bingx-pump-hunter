@@ -120,7 +120,9 @@
     "BTW-USDT": [
       20
     ],
-    "BULLA-USDT": [],
+    "BULLA-USDT": [
+      20
+    ],
     "C-USDT": [],
     "CAKE-USDT": [],
     "CAP-USDT": [],
@@ -166,7 +168,9 @@
     "CYBER-USDT": [],
     "CYBERLEEK-USDT": [],
     "CYS-USDT": [],
-    "DACITY-USDT": [],
+    "DACITY-USDT": [
+      20
+    ],
     "DACITYCOIN-USDT": [
       20
     ],
@@ -742,7 +746,9 @@
     "NMR-USDT": [],
     "NOMINA-USDT": [],
     "NOT-USDT": [],
-    "NULLMASK-USDT": [],
+    "NULLMASK-USDT": [
+      20
+    ],
     "NXPC-USDT": [],
     "O-USDT": [],
     "OFC-USDT": [],
@@ -1100,7 +1106,9 @@
     "NCSKENPH2USD-USDT": [],
     "NCSKENVX2USD-USDT": [],
     "NCSKEOG2USD-USDT": [],
-    "NCSKEOSE2USD-USDT": [],
+    "NCSKEOSE2USD-USDT": [
+      20
+    ],
     "NCSKEQIX2USD-USDT": [],
     "NCSKEUV2USD-USDT": [],
     "NCSKEXEL2USD-USDT": [],
