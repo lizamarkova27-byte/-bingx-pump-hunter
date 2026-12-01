@@ -250,7 +250,9 @@
     "H-USDT": [],
     "HAEDAL-USDT": [],
     "HAJIMI-USDT": [],
-    "HANA-USDT": [],
+    "HANA-USDT": [
+      20
+    ],
     "HBAR-USDT": [],
     "HEI-USDT": [],
     "HEMI-USDT": [],
@@ -280,7 +282,8 @@
     "IOTX-USDT": [],
     "IRYS-USDT": [],
     "JACKET-USDT": [
-      20
+      20,
+      30
     ],
     "JASMY-USDT": [],
     "JCT-USDT": [
@@ -342,7 +345,9 @@
     "MMT-USDT": [],
     "MNT-USDT": [],
     "MONAD-USDT": [],
-    "MONTRA-USDT": [],
+    "MONTRA-USDT": [
+      20
+    ],
     "MOODENG-USDT": [],
     "MORPHO-USDT": [],
     "MOVE-USDT": [],
@@ -877,7 +882,10 @@
     "US-USDT": [],
     "USELESS-USDT": [],
     "USUAL-USDT": [],
-    "VANA-USDT": [],
+    "VANA-USDT": [
+      20,
+      30
+    ],
     "VEIL-USDT": [
       20
     ],
@@ -963,6 +971,7 @@
     "ICEBERG-USDT": [],
     "NCCONICKEL2USD-USDT": [],
     "NCFXUSD2RUB-USDT": [],
-    "NCSIGER2USD-USDT": []
+    "NCSIGER2USD-USDT": [],
+    "NCFXUSD2ARS-USDT": []
   }
 }
