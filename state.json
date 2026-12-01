@@ -159,7 +159,10 @@
     "DACITYCOIN-USDT": [],
     "DASH-USDT": [],
     "DATANETWORK-USDT": [],
-    "DCTY-USDT": [],
+    "DCTY-USDT": [
+      20,
+      30
+    ],
     "DEEP-USDT": [],
     "DEXE-USDT": [],
     "DGAI-USDT": [],
@@ -899,6 +902,31 @@
     "ZKP-USDT": [],
     "ZORA-USDT": [],
     "ZRO-USDT": [],
-    "ZRX-USDT": []
+    "ZRX-USDT": [],
+    "LUNC-USDT": [],
+    "MIHAO-USDT": [],
+    "NCCO724COPPER2USD-USDT": [],
+    "NCCOALUMINIUM2USD-USDT": [],
+    "NCFXUSD2IDR-USDT": [],
+    "NCFXUSD2TWD-USDT": [],
+    "NCSIDXY2USD-USDT": [],
+    "NCSISP5002USD-USDT": [],
+    "NCSKBIIB2USD-USDT": [],
+    "NCSKBILI2USD-USDT": [],
+    "NCSKPEP2USD-USDT": [],
+    "NCSKPFE2USD-USDT": [],
+    "REDSTONE-USDT": [],
+    "RESOLV-USDT": [],
+    "RIF-USDT": [],
+    "RIVER-USDT": [
+      20,
+      30,
+      50
+    ],
+    "SPORTFUN-USDT": [],
+    "SQD-USDT": [],
+    "SSV-USDT": [],
+    "TA-USDT": [],
+    "W-USDT": []
   }
 }
