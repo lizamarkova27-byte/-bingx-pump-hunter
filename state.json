@@ -117,7 +117,9 @@
     "BSV-USDT": [],
     "BTC-USDT": [],
     "BTR-USDT": [],
-    "BTW-USDT": [],
+    "BTW-USDT": [
+      20
+    ],
     "BULLA-USDT": [],
     "C-USDT": [],
     "CAKE-USDT": [],
@@ -254,7 +256,8 @@
     "HAEDAL-USDT": [],
     "HAJIMI-USDT": [],
     "HANA-USDT": [
-      20
+      20,
+      30
     ],
     "HBAR-USDT": [],
     "HEI-USDT": [],
@@ -471,7 +474,9 @@
     "NCSKBOT2USD-USDT": [],
     "NCSKBRKB2USD-USDT": [],
     "NCSKBSP2USD-USDT": [],
-    "NCSKBTDR2USD-USDT": [],
+    "NCSKBTDR2USD-USDT": [
+      20
+    ],
     "NCSKBWET2USD-USDT": [],
     "NCSKBX2USD-USDT": [],
     "NCSKC2USD-USDT": [],
@@ -1337,6 +1342,17 @@
     "NCSKXOP2USD-USDT": [],
     "NCSKXRT2USD-USDT": [],
     "NCSKXYZ2USD-USDT": [],
-    "NCSKZETA2USD-USDT": []
+    "NCSKZETA2USD-USDT": [],
+    "NCSKAFRM2USD-USDT": [],
+    "NCSKHBAN2USD-USDT": [],
+    "NCSKITUB2USD-USDT": [],
+    "NCSKKOPN2USD-USDT": [],
+    "NCSKLQD2USD-USDT": [],
+    "NCSKMGM2USD-USDT": [],
+    "NCSKMSTX2USD-USDT": [],
+    "NCSKSLB2USD-USDT": [],
+    "NCSKSOXQ2USD-USDT": [],
+    "NCSKUDOW2USD-USDT": [],
+    "NCSKULTA2USD-USDT": []
   }
 }
