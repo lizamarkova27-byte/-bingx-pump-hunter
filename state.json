@@ -167,7 +167,8 @@
     "DATANETWORK-USDT": [],
     "DCTY-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "DEEP-USDT": [],
     "DEXE-USDT": [],
@@ -942,6 +943,7 @@
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
-    "RENDER-USDT": []
+    "RENDER-USDT": [],
+    "NCFXUSD2ILS-USDT": []
   }
 }
