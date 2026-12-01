@@ -91,7 +91,9 @@
     "BCH-USDT": [],
     "BEAM-USDT": [],
     "BEAT-USDT": [],
-    "BERA-USDT": [],
+    "BERA-USDT": [
+      20
+    ],
     "BICO-USDT": [],
     "BIGTIME-USDT": [],
     "BILL-USDT": [],
@@ -282,7 +284,8 @@
     ],
     "JASMY-USDT": [],
     "JCT-USDT": [
-      20
+      20,
+      30
     ],
     "JST-USDT": [],
     "JTO-USDT": [],
@@ -465,7 +468,9 @@
     "NCSKBX2USD-USDT": [],
     "NCSKC2USD-USDT": [],
     "NCSKCAT2USD-USDT": [],
-    "NCSKCBRS2USD-USDT": [],
+    "NCSKCBRS2USD-USDT": [
+      20
+    ],
     "NCSKCCJ2USD-USDT": [],
     "NCSKCEG2USD-USDT": [],
     "NCSKCGNX2USD-USDT": [],
@@ -873,7 +878,9 @@
     "USELESS-USDT": [],
     "USUAL-USDT": [],
     "VANA-USDT": [],
-    "VEIL-USDT": [],
+    "VEIL-USDT": [
+      20
+    ],
     "VELVET-USDT": [],
     "VET-USDT": [],
     "VIRTUAL-USDT": [],
