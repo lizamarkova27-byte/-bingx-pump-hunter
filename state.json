@@ -263,7 +263,9 @@
     "ICNT-USDT": [],
     "ICP-USDT": [],
     "ID-USDT": [],
-    "IDOL-USDT": [],
+    "IDOL-USDT": [
+      20
+    ],
     "ILV-USDT": [],
     "IMX-USDT": [],
     "IN-USDT": [],
@@ -279,7 +281,9 @@
       20
     ],
     "JASMY-USDT": [],
-    "JCT-USDT": [],
+    "JCT-USDT": [
+      20
+    ],
     "JST-USDT": [],
     "JTO-USDT": [],
     "JUP-USDT": [],
@@ -342,7 +346,9 @@
     "MOVR-USDT": [],
     "MTL-USDT": [],
     "MUBARAK-USDT": [],
-    "MYX-USDT": [],
+    "MYX-USDT": [
+      20
+    ],
     "NAORIS-USDT": [],
     "NCCO1OILBRENT2USD-USDT": [],
     "NCCO1OILWTI2USD-USDT": [],
@@ -761,7 +767,9 @@
     "POWER-USDT": [],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
-    "PRIORS-USDT": [],
+    "PRIORS-USDT": [
+      20
+    ],
     "PRL-USDT": [],
     "PROM-USDT": [],
     "PROVE-USDT": [],
@@ -944,6 +952,10 @@
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
     "RENDER-USDT": [],
-    "NCFXUSD2ILS-USDT": []
+    "NCFXUSD2ILS-USDT": [],
+    "ICEBERG-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCFXUSD2RUB-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
