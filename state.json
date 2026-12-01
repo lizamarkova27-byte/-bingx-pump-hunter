@@ -26,7 +26,11 @@
     "AERO-USDT": [],
     "AEVO-USDT": [],
     "AGLD-USDT": [],
-    "AGT-USDT": [],
+    "AGT-USDT": [
+      20,
+      30,
+      50
+    ],
     "AIA-USDT": [],
     "AIN-USDT": [],
     "AIO-USDT": [],
@@ -156,7 +160,9 @@
     "CYBERLEEK-USDT": [],
     "CYS-USDT": [],
     "DACITY-USDT": [],
-    "DACITYCOIN-USDT": [],
+    "DACITYCOIN-USDT": [
+      20
+    ],
     "DASH-USDT": [],
     "DATANETWORK-USDT": [],
     "DCTY-USDT": [
@@ -268,7 +274,9 @@
     "IOTA-USDT": [],
     "IOTX-USDT": [],
     "IRYS-USDT": [],
-    "JACKET-USDT": [],
+    "JACKET-USDT": [
+      20
+    ],
     "JASMY-USDT": [],
     "JCT-USDT": [],
     "JST-USDT": [],
@@ -927,6 +935,13 @@
     "SQD-USDT": [],
     "SSV-USDT": [],
     "TA-USDT": [],
-    "W-USDT": []
+    "W-USDT": [],
+    "NCCOLEAD2USD-USDT": [],
+    "NCCOXAUINR2USD-USDT": [],
+    "NCCOZINC2USD-USDT": [],
+    "NCFXUSD2INR-USDT": [],
+    "NCSINIFTY52USD-USDT": [],
+    "NCSINIFTYBK2USD-USDT": [],
+    "RENDER-USDT": []
   }
 }
