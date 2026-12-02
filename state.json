@@ -45,7 +45,8 @@
     "ALT-USDT": [],
     "AMEMECOIN-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "ANIME-USDT": [
       20
@@ -262,7 +263,8 @@
     "ICEBERG-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "ICNT-USDT": [],
     "ICP-USDT": [],
@@ -321,7 +323,9 @@
     "MANA-USDT": [],
     "MANTA-USDT": [],
     "MANTRA-USDT": [],
-    "MARSCOIN-USDT": [],
+    "MARSCOIN-USDT": [
+      20
+    ],
     "MASK-USDT": [],
     "MAV-USDT": [],
     "MAVIA-USDT": [],
@@ -1322,6 +1326,24 @@
     "NCSKXOP2USD-USDT": [],
     "NCSKXRT2USD-USDT": [],
     "NCSKXYZ2USD-USDT": [],
-    "NCSKZETA2USD-USDT": []
+    "NCSKZETA2USD-USDT": [],
+    "NCSKBNY2USD-USDT": [],
+    "NCSKBOTZ2USD-USDT": [],
+    "NCSKCB2USD-USDT": [],
+    "NCSKCSCL2USD-USDT": [],
+    "NCSKFDX2USD-USDT": [],
+    "NCSKFICO2USD-USDT": [],
+    "NCSKFIG2USD-USDT": [],
+    "NCSKFIX2USD-USDT": [],
+    "NCSKHUM2USD-USDT": [],
+    "NCSKKEYS2USD-USDT": [],
+    "NCSKLIN2USD-USDT": [],
+    "NCSKMCHP2USD-USDT": [],
+    "NCSKS2USD-USDT": [],
+    "NCSKSAIL2USD-USDT": [],
+    "NCSKSILJ2USD-USDT": [],
+    "NCSKTLN2USD-USDT": [],
+    "NCSKTM2USD-USDT": [],
+    "NCSKVWO2USD-USDT": []
   }
 }
