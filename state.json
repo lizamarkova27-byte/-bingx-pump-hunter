@@ -724,7 +724,9 @@
     "NMR-USDT": [],
     "NOMINA-USDT": [],
     "NOT-USDT": [],
-    "NULLMASK-USDT": [],
+    "NULLMASK-USDT": [
+      20
+    ],
     "NXPC-USDT": [],
     "O-USDT": [],
     "OFC-USDT": [],
@@ -778,7 +780,9 @@
     "Q-USDT": [],
     "QNT-USDT": [],
     "QTUM-USDT": [],
-    "RARE-USDT": [],
+    "RARE-USDT": [
+      20
+    ],
     "RATS-USDT": [],
     "RAVE-USDT": [],
     "RAY-USDT": [],
@@ -954,6 +958,8 @@
     "NCCOXAUINR2USD-USDT": [],
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
-    "NCSINIFTYBK2USD-USDT": []
+    "NCSINIFTYBK2USD-USDT": [],
+    "NCFXUSD2ILS-USDT": [],
+    "NCFXUSD2RUB-USDT": []
   }
 }
