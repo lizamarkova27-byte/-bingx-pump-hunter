@@ -26,7 +26,8 @@
     "AEVO-USDT": [],
     "AGLD-USDT": [],
     "AGT-USDT": [
-      20
+      20,
+      30
     ],
     "AIA-USDT": [],
     "AIN-USDT": [],
@@ -834,7 +835,9 @@
     "STBL-USDT": [],
     "STEEM-USDT": [],
     "STO-USDT": [],
-    "STONK-USDT": [],
+    "STONK-USDT": [
+      20
+    ],
     "STRK-USDT": [],
     "STX-USDT": [],
     "SUI-USDT": [],
@@ -878,7 +881,9 @@
     "US-USDT": [],
     "USELESS-USDT": [],
     "USUAL-USDT": [],
-    "VANA-USDT": [],
+    "VANA-USDT": [
+      20
+    ],
     "VEIL-USDT": [],
     "VELVET-USDT": [],
     "VET-USDT": [],
@@ -933,7 +938,10 @@
     "CELO-USDT": [],
     "CELR-USDT": [],
     "COOKIE-USDT": [],
-    "DCTY-USDT": [],
+    "DCTY-USDT": [
+      20,
+      30
+    ],
     "DEEP-USDT": [],
     "DEXE-USDT": [],
     "NCCOALUMINIUM2USD-USDT": [],
@@ -942,6 +950,10 @@
     "NCFXUSD2IDR-USDT": [],
     "NCFXUSD2TWD-USDT": [],
     "NCSIDXY2USD-USDT": [],
-    "NEO-USDT": []
+    "NEO-USDT": [],
+    "NCCOXAUINR2USD-USDT": [],
+    "NCFXUSD2INR-USDT": [],
+    "NCSINIFTY52USD-USDT": [],
+    "NCSINIFTYBK2USD-USDT": []
   }
 }
