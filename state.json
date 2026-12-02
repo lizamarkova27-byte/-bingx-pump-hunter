@@ -43,9 +43,12 @@
     "ALPINE-USDT": [],
     "ALT-USDT": [],
     "AMEMECOIN-USDT": [
+      20,
+      30
+    ],
+    "ANIME-USDT": [
       20
     ],
-    "ANIME-USDT": [],
     "ANKR-USDT": [],
     "ANSEM-USDT": [],
     "APE-USDT": [],
@@ -324,7 +327,12 @@
     "ME-USDT": [],
     "MEGA-USDT": [],
     "MELANIA-USDT": [],
-    "MEME-USDT": [],
+    "MEME-USDT": [
+      20,
+      30,
+      50,
+      100
+    ],
     "MERL-USDT": [],
     "METEORA-USDT": [],
     "METIS-USDT": [],
