@@ -25,7 +25,9 @@
     "AERO-USDT": [],
     "AEVO-USDT": [],
     "AGLD-USDT": [],
-    "AGT-USDT": [],
+    "AGT-USDT": [
+      20
+    ],
     "AIA-USDT": [],
     "AIN-USDT": [],
     "AIO-USDT": [],
@@ -39,7 +41,9 @@
     "ALLO-USDT": [],
     "ALPINE-USDT": [],
     "ALT-USDT": [],
-    "AMEMECOIN-USDT": [],
+    "AMEMECOIN-USDT": [
+      20
+    ],
     "ANIME-USDT": [],
     "ANKR-USDT": [],
     "ANSEM-USDT": [],
@@ -208,7 +212,9 @@
     "G-USDT": [],
     "GALA-USDT": [],
     "GAS-USDT": [],
-    "GATO-USDT": [],
+    "GATO-USDT": [
+      20
+    ],
     "GENIUS-USDT": [],
     "GENSYN-USDT": [],
     "GIGGLE-USDT": [],
@@ -244,7 +250,9 @@
     "HYPE-USDT": [],
     "HYPERLANE-USDT": [],
     "ICEBERG-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "ICNT-USDT": [],
     "ICP-USDT": [],
@@ -918,6 +926,22 @@
     "ZKP-USDT": [],
     "ZORA-USDT": [],
     "ZRO-USDT": [],
-    "ZRX-USDT": []
+    "ZRX-USDT": [],
+    "AEONBSC-USDT": [],
+    "BASED-USDT": [],
+    "CARV-USDT": [],
+    "CELO-USDT": [],
+    "CELR-USDT": [],
+    "COOKIE-USDT": [],
+    "DCTY-USDT": [],
+    "DEEP-USDT": [],
+    "DEXE-USDT": [],
+    "NCCOALUMINIUM2USD-USDT": [],
+    "NCCOLEAD2USD-USDT": [],
+    "NCCOZINC2USD-USDT": [],
+    "NCFXUSD2IDR-USDT": [],
+    "NCFXUSD2TWD-USDT": [],
+    "NCSIDXY2USD-USDT": [],
+    "NEO-USDT": []
   }
 }
