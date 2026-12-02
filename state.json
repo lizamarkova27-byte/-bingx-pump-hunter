@@ -906,7 +906,9 @@
     "VELVET-USDT": [],
     "VET-USDT": [],
     "VIRTUAL-USDT": [],
-    "VRAX-USDT": [],
+    "VRAX-USDT": [
+      20
+    ],
     "VTHO-USDT": [],
     "VVV-USDT": [],
     "W-USDT": [],
@@ -958,7 +960,8 @@
     "COOKIE-USDT": [],
     "DCTY-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "DEEP-USDT": [],
     "DEXE-USDT": [],
@@ -976,6 +979,7 @@
     "NCFXUSD2ILS-USDT": [],
     "NCFXUSD2RUB-USDT": [],
     "NCCONICKEL2USD-USDT": [],
-    "NCSIGER2USD-USDT": []
+    "NCSIGER2USD-USDT": [],
+    "NCFXUSD2ARS-USDT": []
   }
 }
