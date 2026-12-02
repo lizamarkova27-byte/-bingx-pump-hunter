@@ -101,7 +101,8 @@
     "BICO-USDT": [],
     "BIGTIME-USDT": [],
     "BILL-USDT": [
-      20
+      20,
+      30
     ],
     "BIO-USDT": [],
     "BIRB-USDT": [],
@@ -232,7 +233,10 @@
     "GENSYN-USDT": [],
     "GIGGLE-USDT": [],
     "GLM-USDT": [],
-    "GMBSC-USDT": [],
+    "GMBSC-USDT": [
+      20,
+      30
+    ],
     "GMT-USDT": [],
     "GMX-USDT": [],
     "GOAT-USDT": [],
