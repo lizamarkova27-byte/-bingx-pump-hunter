@@ -100,7 +100,9 @@
     "BERA-USDT": [],
     "BICO-USDT": [],
     "BIGTIME-USDT": [],
-    "BILL-USDT": [],
+    "BILL-USDT": [
+      20
+    ],
     "BIO-USDT": [],
     "BIRB-USDT": [],
     "BITLIGHT-USDT": [],
@@ -240,14 +242,18 @@
     "GRIFFAIN-USDT": [],
     "GRT-USDT": [],
     "GRVT-USDT": [],
-    "GTA6-USDT": [],
+    "GTA6-USDT": [
+      20
+    ],
     "GTC-USDT": [],
     "GUA-USDT": [],
     "GUN-USDT": [],
     "GWEI-USDT": [],
     "H-USDT": [],
     "HAEDAL-USDT": [],
-    "HAJIMI-USDT": [],
+    "HAJIMI-USDT": [
+      20
+    ],
     "HANA-USDT": [],
     "HBAR-USDT": [],
     "HEI-USDT": [],
@@ -264,7 +270,8 @@
       20,
       30,
       50,
-      100
+      100,
+      150
     ],
     "ICNT-USDT": [],
     "ICP-USDT": [],
@@ -324,7 +331,8 @@
     "MANTA-USDT": [],
     "MANTRA-USDT": [],
     "MARSCOIN-USDT": [
-      20
+      20,
+      30
     ],
     "MASK-USDT": [],
     "MAV-USDT": [],
@@ -861,7 +869,8 @@
     "STO-USDT": [],
     "STONK-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "STRK-USDT": [],
     "STX-USDT": [],
@@ -1344,6 +1353,7 @@
     "NCSKSILJ2USD-USDT": [],
     "NCSKTLN2USD-USDT": [],
     "NCSKTM2USD-USDT": [],
-    "NCSKVWO2USD-USDT": []
+    "NCSKVWO2USD-USDT": [],
+    "NCSKMRNX2USD-USDT": []
   }
 }
