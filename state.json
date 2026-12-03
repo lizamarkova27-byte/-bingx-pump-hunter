@@ -38,7 +38,9 @@
     "AKE-USDT": [],
     "AKT-USDT": [],
     "ALCH-USDT": [],
-    "ALGO-USDT": [],
+    "ALGO-USDT": [
+      20
+    ],
     "ALICE-USDT": [],
     "ALLO-USDT": [],
     "ALPINE-USDT": [],
@@ -833,7 +835,9 @@
     "STONK-USDT": [
       20
     ],
-    "STRK-USDT": [],
+    "STRK-USDT": [
+      20
+    ],
     "STX-USDT": [],
     "SUI-USDT": [],
     "SUN-USDT": [],
@@ -953,6 +957,8 @@
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
     "NCFXUSD2ILS-USDT": [],
-    "NCFXUSD2RUB-USDT": []
+    "NCFXUSD2RUB-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
