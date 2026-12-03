@@ -49,7 +49,9 @@
     "AMEMECOIN-USDT": [],
     "ANIME-USDT": [],
     "ANKR-USDT": [],
-    "ANSEM-USDT": [],
+    "ANSEM-USDT": [
+      20
+    ],
     "APE-USDT": [],
     "APEX-USDT": [],
     "API3-USDT": [],
@@ -545,7 +547,9 @@
     "NCSKKIOXIA2USD-USDT": [],
     "NCSKKLAC2USD-USDT": [],
     "NCSKKODEX2002USD-USDT": [],
-    "NCSKKORU2USD-USDT": [],
+    "NCSKKORU2USD-USDT": [
+      20
+    ],
     "NCSKKR2USD-USDT": [],
     "NCSKKSTR2USD-USDT": [],
     "NCSKKWEB2USD-USDT": [],
@@ -650,7 +654,9 @@
     "NCSKSMH2USD-USDT": [],
     "NCSKSMR2USD-USDT": [],
     "NCSKSMTC2USD-USDT": [],
-    "NCSKSNDK2USD-USDT": [],
+    "NCSKSNDK2USD-USDT": [
+      20
+    ],
     "NCSKSNDQ2USD-USDT": [],
     "NCSKSNOW2USD-USDT": [],
     "NCSKSNPS2USD-USDT": [],
