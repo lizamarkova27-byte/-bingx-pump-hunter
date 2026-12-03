@@ -724,7 +724,9 @@
     "NCSKXOM2USD-USDT": [],
     "NCSKXP2USD-USDT": [],
     "NCSKYPF2USD-USDT": [],
-    "NCSKZCSH2USD-USDT": [],
+    "NCSKZCSH2USD-USDT": [
+      20
+    ],
     "NCSKZM2USD-USDT": [],
     "NCSKZS2USD-USDT": [],
     "NEAR-USDT": [],
@@ -941,7 +943,9 @@
     "YGG-USDT": [],
     "ZAMA-USDT": [],
     "ZBT-USDT": [],
-    "ZEC-USDT": [],
+    "ZEC-USDT": [
+      20
+    ],
     "ZEN-USDT": [],
     "ZEREBRO-USDT": [],
     "ZEST-USDT": [],
@@ -1342,6 +1346,7 @@
     "NCSKSAP2USD-USDT": [],
     "NCSKSOUN2USD-USDT": [],
     "NCSKUDOW2USD-USDT": [],
-    "NCSKUGL2USD-USDT": []
+    "NCSKUGL2USD-USDT": [],
+    "NCSKSTXX2USD-USDT": []
   }
 }
