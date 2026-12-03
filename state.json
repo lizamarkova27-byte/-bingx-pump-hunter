@@ -265,7 +265,9 @@
     "IOTA-USDT": [],
     "IOTX-USDT": [],
     "IRYS-USDT": [],
-    "JACKET-USDT": [],
+    "JACKET-USDT": [
+      20
+    ],
     "JASMY-USDT": [],
     "JCT-USDT": [],
     "JST-USDT": [],
@@ -762,7 +764,9 @@
     "QNT-USDT": [],
     "QTUM-USDT": [],
     "RARE-USDT": [],
-    "RATS-USDT": [],
+    "RATS-USDT": [
+      20
+    ],
     "RAVE-USDT": [],
     "RAY-USDT": [],
     "RE-USDT": [],
@@ -937,6 +941,11 @@
     "NCSKGILD2USD-USDT": [],
     "NCSKGLW2USD-USDT": [],
     "NCSKGLXY2USD-USDT": [],
-    "NCSKLGELE2USD-USDT": []
+    "NCSKLGELE2USD-USDT": [],
+    "NAIWA-USDT": [],
+    "NCCOXAUINR2USD-USDT": [],
+    "NCFXUSD2INR-USDT": [],
+    "NCSINIFTY52USD-USDT": [],
+    "NCSINIFTYBK2USD-USDT": []
   }
 }
