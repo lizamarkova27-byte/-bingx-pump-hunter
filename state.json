@@ -26,7 +26,10 @@
     "AERO-USDT": [],
     "AEVO-USDT": [],
     "AGLD-USDT": [],
-    "AGT-USDT": [],
+    "AGT-USDT": [
+      20,
+      30
+    ],
     "AIA-USDT": [],
     "AIN-USDT": [],
     "AIO-USDT": [],
@@ -333,7 +336,9 @@
     "MOVR-USDT": [],
     "MTL-USDT": [],
     "MYX-USDT": [],
-    "NAORIS-USDT": [],
+    "NAORIS-USDT": [
+      20
+    ],
     "NCCO1OILBRENT2USD-USDT": [],
     "NCCO1OILWTI2USD-USDT": [],
     "NCCO7241NATGAS2USD-USDT": [],
@@ -946,6 +951,8 @@
     "NCCOXAUINR2USD-USDT": [],
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
-    "NCSINIFTYBK2USD-USDT": []
+    "NCSINIFTYBK2USD-USDT": [],
+    "NCFXUSD2ILS-USDT": [],
+    "NCFXUSD2RUB-USDT": []
   }
 }
