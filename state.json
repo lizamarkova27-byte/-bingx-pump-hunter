@@ -198,7 +198,9 @@
     "FHE-USDT": [],
     "FIDA-USDT": [],
     "FIGHTID-USDT": [],
-    "FIONA-USDT": [],
+    "FIONA-USDT": [
+      20
+    ],
     "FLOAT-USDT": [],
     "FLOCK-USDT": [],
     "FLOKI-USDT": [],
@@ -770,7 +772,10 @@
     "RESOLV-USDT": [],
     "REZ-USDT": [],
     "RIF-USDT": [],
-    "RIVER-USDT": [],
+    "RIVER-USDT": [
+      20,
+      30
+    ],
     "RLC-USDT": [],
     "RLS-USDT": [],
     "ROBO-USDT": [],
@@ -816,7 +821,9 @@
     "STBL-USDT": [],
     "STEEM-USDT": [],
     "STO-USDT": [],
-    "STONK-USDT": [],
+    "STONK-USDT": [
+      20
+    ],
     "STRK-USDT": [],
     "STX-USDT": [],
     "SUI-USDT": [],
@@ -908,6 +915,28 @@
     "ZKP-USDT": [],
     "ZORA-USDT": [],
     "ZRO-USDT": [],
-    "ZRX-USDT": []
+    "ZRX-USDT": [],
+    "ERA-USDT": [],
+    "ESP-USDT": [],
+    "FIL-USDT": [],
+    "MONAD-USDT": [],
+    "MUBARAK-USDT": [],
+    "NCCOALUMINIUM2USD-USDT": [],
+    "NCCOLEAD2USD-USDT": [],
+    "NCCOZINC2USD-USDT": [],
+    "NCFXUSD2IDR-USDT": [],
+    "NCFXUSD2MXN-USDT": [],
+    "NCFXUSD2NOK-USDT": [],
+    "NCFXUSD2TWD-USDT": [],
+    "NCSIDXY2USD-USDT": [],
+    "NCSKAAPL2USD-USDT": [],
+    "NCSKEQT2USD-USDT": [],
+    "NCSKFISV2USD-USDT": [],
+    "NCSKGE2USD-USDT": [],
+    "NCSKGEV2USD-USDT": [],
+    "NCSKGILD2USD-USDT": [],
+    "NCSKGLW2USD-USDT": [],
+    "NCSKGLXY2USD-USDT": [],
+    "NCSKLGELE2USD-USDT": []
   }
 }
