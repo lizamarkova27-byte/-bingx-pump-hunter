@@ -138,7 +138,10 @@
     "CHR-USDT": [],
     "CHZ-USDT": [],
     "CITREA-USDT": [],
-    "CKB-USDT": [],
+    "CKB-USDT": [
+      20,
+      30
+    ],
     "CLANKER-USDT": [],
     "CLO-USDT": [],
     "CNPY-USDT": [],
@@ -838,7 +841,8 @@
     ],
     "STRK-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "STX-USDT": [],
     "SUI-USDT": [],
@@ -961,6 +965,7 @@
     "NCFXUSD2ILS-USDT": [],
     "NCFXUSD2RUB-USDT": [],
     "NCCONICKEL2USD-USDT": [],
-    "NCSIGER2USD-USDT": []
+    "NCSIGER2USD-USDT": [],
+    "NCFXUSD2ARS-USDT": []
   }
 }
