@@ -39,7 +39,8 @@
     "AKT-USDT": [],
     "ALCH-USDT": [],
     "ALGO-USDT": [
-      20
+      20,
+      30
     ],
     "ALICE-USDT": [],
     "ALLO-USDT": [],
@@ -836,7 +837,8 @@
       20
     ],
     "STRK-USDT": [
-      20
+      20,
+      30
     ],
     "STX-USDT": [],
     "SUI-USDT": [],
