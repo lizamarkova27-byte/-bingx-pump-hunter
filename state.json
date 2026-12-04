@@ -754,7 +754,10 @@
     "POLYX-USDT": [],
     "PONS-USDT": [],
     "POPCAT-USDT": [],
-    "PORTAL-USDT": [],
+    "PORTAL-USDT": [
+      20,
+      30
+    ],
     "POWER-USDT": [],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
@@ -945,6 +948,7 @@
     "NCCOXAUINR2USD-USDT": [],
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
-    "NCSINIFTYBK2USD-USDT": []
+    "NCSINIFTYBK2USD-USDT": [],
+    "NCFXUSD2ILS-USDT": []
   }
 }
