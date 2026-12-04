@@ -601,7 +601,9 @@
     "NCSKNOK2USD-USDT": [],
     "NCSKNOW2USD-USDT": [],
     "NCSKNU2USD-USDT": [],
-    "NCSKNVD2USD-USDT": [],
+    "NCSKNVD2USD-USDT": [
+      20
+    ],
     "NCSKNVDA2USD-USDT": [],
     "NCSKNVDL2USD-USDT": [],
     "NCSKNVO2USD-USDT": [],
@@ -648,7 +650,9 @@
     "NCSKSHLD2USD-USDT": [],
     "NCSKSHOP2USD-USDT": [],
     "NCSKSIMO2USD-USDT": [],
-    "NCSKSKDD2USD-USDT": [],
+    "NCSKSKDD2USD-USDT": [
+      20
+    ],
     "NCSKSKHYNIX2USD-USDT": [],
     "NCSKSKUU2USD-USDT": [],
     "NCSKSMCI2USD-USDT": [],
