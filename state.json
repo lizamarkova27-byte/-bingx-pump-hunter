@@ -88,7 +88,9 @@
     "BEAT-USDT": [],
     "BERA-USDT": [],
     "BICO-USDT": [],
-    "BIGTIME-USDT": [],
+    "BIGTIME-USDT": [
+      20
+    ],
     "BILL-USDT": [],
     "BIO-USDT": [],
     "BIRB-USDT": [],
@@ -811,7 +813,10 @@
     "SPX-USDT": [],
     "SQD-USDT": [],
     "SSV-USDT": [],
-    "STABLE-USDT": [],
+    "STABLE-USDT": [
+      20,
+      30
+    ],
     "STAR-USDT": [],
     "STBL-USDT": [],
     "STEEM-USDT": [],
