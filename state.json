@@ -722,7 +722,9 @@
     "NES-USDT": [],
     "NIGHT-USDT": [],
     "NIL-USDT": [],
-    "NIUBI-USDT": [],
+    "NIUBI-USDT": [
+      20
+    ],
     "NIULAI-USDT": [],
     "NMR-USDT": [],
     "NOMINA-USDT": [],
