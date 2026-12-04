@@ -117,7 +117,9 @@
     "BSV-USDT": [],
     "BTC-USDT": [],
     "BTR-USDT": [],
-    "BTW-USDT": [],
+    "BTW-USDT": [
+      20
+    ],
     "BULLA-USDT": [
       20,
       30,
