@@ -99,7 +99,9 @@
     "BIRB-USDT": [],
     "BITLIGHT-USDT": [],
     "BLEND-USDT": [],
-    "BLESS-USDT": [],
+    "BLESS-USDT": [
+      20
+    ],
     "BLUAI-USDT": [],
     "BLUR-USDT": [],
     "BMT-USDT": [],
@@ -211,7 +213,8 @@
     "FIL-USDT": [],
     "FIONA-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "FLOAT-USDT": [],
     "FLOCK-USDT": [],
