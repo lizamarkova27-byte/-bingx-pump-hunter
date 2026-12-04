@@ -19,7 +19,9 @@
     "AAVE-USDT": [],
     "ACE-USDT": [],
     "ACH-USDT": [],
-    "ACT-USDT": [],
+    "ACT-USDT": [
+      20
+    ],
     "ACU-USDT": [],
     "ADA-USDT": [],
     "AEONBSC-USDT": [],
@@ -203,7 +205,10 @@
     "FIDA-USDT": [],
     "FIGHTID-USDT": [],
     "FIL-USDT": [],
-    "FIONA-USDT": [],
+    "FIONA-USDT": [
+      20,
+      30
+    ],
     "FLOAT-USDT": [],
     "FLOCK-USDT": [],
     "FLOKI-USDT": [],
@@ -949,6 +954,9 @@
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
-    "NCFXUSD2ILS-USDT": []
+    "NCFXUSD2ILS-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCFXUSD2RUB-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
