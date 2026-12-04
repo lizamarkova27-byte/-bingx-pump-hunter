@@ -116,7 +116,10 @@
     "BTC-USDT": [],
     "BTR-USDT": [],
     "BTW-USDT": [],
-    "BULLA-USDT": [],
+    "BULLA-USDT": [
+      20,
+      30
+    ],
     "C-USDT": [],
     "CAKE-USDT": [],
     "CAP-USDT": [],
@@ -957,6 +960,7 @@
     "NCFXUSD2ILS-USDT": [],
     "NCCONICKEL2USD-USDT": [],
     "NCFXUSD2RUB-USDT": [],
-    "NCSIGER2USD-USDT": []
+    "NCSIGER2USD-USDT": [],
+    "NCSKYINN2USD-USDT": []
   }
 }
