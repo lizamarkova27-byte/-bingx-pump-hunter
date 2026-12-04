@@ -634,7 +634,9 @@
     "NCSKSMR2USD-USDT": [],
     "NCSKSMTC2USD-USDT": [],
     "NCSKSNDK2USD-USDT": [],
-    "NCSKSNDQ2USD-USDT": [],
+    "NCSKSNDQ2USD-USDT": [
+      20
+    ],
     "NCSKSNOW2USD-USDT": [],
     "NCSKSNPS2USD-USDT": [],
     "NCSKSNXX2USD-USDT": [],
@@ -933,6 +935,10 @@
     "XPIN-USDT": [],
     "ZK-USDT": [],
     "ZKP-USDT": [],
-    "ZRO-USDT": []
+    "ZRO-USDT": [],
+    "NCCOXAUINR2USD-USDT": [],
+    "NCFXUSD2INR-USDT": [],
+    "NCSINIFTY52USD-USDT": [],
+    "NCSINIFTYBK2USD-USDT": []
   }
 }
