@@ -723,7 +723,8 @@
     "NIGHT-USDT": [],
     "NIL-USDT": [],
     "NIUBI-USDT": [
-      20
+      20,
+      30
     ],
     "NIULAI-USDT": [],
     "NMR-USDT": [],
@@ -964,6 +965,7 @@
     "NCCONICKEL2USD-USDT": [],
     "NCFXUSD2RUB-USDT": [],
     "NCSIGER2USD-USDT": [],
-    "NCSKYINN2USD-USDT": []
+    "NCSKYINN2USD-USDT": [],
+    "NCFXUSD2ARS-USDT": []
   }
 }
