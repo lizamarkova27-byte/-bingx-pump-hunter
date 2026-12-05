@@ -264,7 +264,9 @@
     "HUMA-USDT": [],
     "HYPE-USDT": [],
     "HYPERLANE-USDT": [],
-    "ICEBERG-USDT": [],
+    "ICEBERG-USDT": [
+      20
+    ],
     "ICNT-USDT": [],
     "ICP-USDT": [],
     "ID-USDT": [],
