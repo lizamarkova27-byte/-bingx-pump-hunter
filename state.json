@@ -335,7 +335,9 @@
     "MOVR-USDT": [],
     "MTL-USDT": [],
     "MUBARAK-USDT": [],
-    "MYX-USDT": [],
+    "MYX-USDT": [
+      20
+    ],
     "NAIWA-USDT": [
       20
     ],
