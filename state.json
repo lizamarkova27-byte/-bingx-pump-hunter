@@ -128,7 +128,8 @@
     "CITREA-USDT": [],
     "CKB-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "CLANKER-USDT": [],
     "CLO-USDT": [],
@@ -883,7 +884,9 @@
       50
     ],
     "ZEST-USDT": [],
-    "ZETA-USDT": [],
+    "ZETA-USDT": [
+      20
+    ],
     "ZIL-USDT": [],
     "ZK-USDT": [],
     "ZKC-USDT": [],
