@@ -929,7 +929,9 @@
     "BROCCOLIF3B-USDT": [],
     "BSV-USDT": [],
     "BTC-USDT": [],
-    "CHOO-USDT": [],
+    "CHOO-USDT": [
+      20
+    ],
     "CHR-USDT": [],
     "CRV-USDT": [],
     "CTK-USDT": [],
