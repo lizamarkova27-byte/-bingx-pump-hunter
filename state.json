@@ -652,7 +652,10 @@
     "NES-USDT": [],
     "NIGHT-USDT": [],
     "NIL-USDT": [],
-    "NIUBI-USDT": [],
+    "NIUBI-USDT": [
+      20,
+      30
+    ],
     "NIULAI-USDT": [],
     "NMR-USDT": [],
     "NOMINA-USDT": [],
@@ -789,7 +792,8 @@
     "TAIKO-USDT": [],
     "TAKE-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "TAO-USDT": [],
     "THE-USDT": [],
