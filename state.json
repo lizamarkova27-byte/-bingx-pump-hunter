@@ -327,7 +327,9 @@
     "LUNC-USDT": [],
     "LYN-USDT": [],
     "M-USDT": [],
-    "MAGIC-USDT": [],
+    "MAGIC-USDT": [
+      20
+    ],
     "MAGMA-USDT": [],
     "MANTA-USDT": [],
     "MANTRA-USDT": [],
