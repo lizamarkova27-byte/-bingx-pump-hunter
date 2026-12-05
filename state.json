@@ -126,7 +126,9 @@
     "CHIP-USDT": [],
     "CHZ-USDT": [],
     "CITREA-USDT": [],
-    "CKB-USDT": [],
+    "CKB-USDT": [
+      20
+    ],
     "CLANKER-USDT": [],
     "CLO-USDT": [],
     "CNPY-USDT": [],
@@ -704,7 +706,9 @@
     "PNUT-USDT": [],
     "POL-USDT": [],
     "POLYX-USDT": [],
-    "POWER-USDT": [],
+    "POWER-USDT": [
+      20
+    ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
     "PRIORS-USDT": [
@@ -864,7 +868,8 @@
     "ZEN-USDT": [],
     "ZEREBRO-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "ZEST-USDT": [],
     "ZETA-USDT": [],
