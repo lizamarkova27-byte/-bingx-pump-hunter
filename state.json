@@ -162,7 +162,9 @@
     "DACITYCOIN-USDT": [],
     "DASH-USDT": [],
     "DATANETWORK-USDT": [],
-    "DCTY-USDT": [],
+    "DCTY-USDT": [
+      20
+    ],
     "DEEP-USDT": [],
     "DEXE-USDT": [],
     "DGAI-USDT": [],
@@ -730,7 +732,8 @@
     "POLYX-USDT": [],
     "POWER-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
@@ -901,7 +904,8 @@
     ],
     "ZEST-USDT": [],
     "ZETA-USDT": [
-      20
+      20,
+      30
     ],
     "ZIL-USDT": [],
     "ZK-USDT": [
