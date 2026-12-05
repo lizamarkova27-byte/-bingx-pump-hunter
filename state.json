@@ -653,7 +653,8 @@
     "NXPC-USDT": [],
     "O-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "OFC-USDT": [],
     "OG-USDT": [],
@@ -693,7 +694,9 @@
     "POWER-USDT": [],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
-    "PRIORS-USDT": [],
+    "PRIORS-USDT": [
+      20
+    ],
     "PRL-USDT": [],
     "PROM-USDT": [],
     "PROVE-USDT": [],
