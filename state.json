@@ -39,7 +39,9 @@
     "AKE-USDT": [],
     "AKT-USDT": [],
     "ALCH-USDT": [],
-    "ALGO-USDT": [],
+    "ALGO-USDT": [
+      20
+    ],
     "ALICE-USDT": [],
     "ALLO-USDT": [],
     "ALPINE-USDT": [],
@@ -129,7 +131,8 @@
     "CKB-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "CLANKER-USDT": [],
     "CLO-USDT": [],
@@ -200,7 +203,9 @@
     "FARTCOIN-USDT": [],
     "FET-USDT": [],
     "FF-USDT": [],
-    "FHE-USDT": [],
+    "FHE-USDT": [
+      20
+    ],
     "FIDA-USDT": [],
     "FIGHTID-USDT": [],
     "FIL-USDT": [],
@@ -260,7 +265,8 @@
     "ICP-USDT": [],
     "ID-USDT": [],
     "IDOL-USDT": [
-      20
+      20,
+      30
     ],
     "ILV-USDT": [],
     "IMX-USDT": [],
@@ -714,7 +720,8 @@
     "POL-USDT": [],
     "POLYX-USDT": [],
     "POWER-USDT": [
-      20
+      20,
+      30
     ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
@@ -888,7 +895,10 @@
       20
     ],
     "ZIL-USDT": [],
-    "ZK-USDT": [],
+    "ZK-USDT": [
+      20,
+      30
+    ],
     "ZKC-USDT": [],
     "ZKP-USDT": [],
     "ZORA-USDT": [],
