@@ -16,7 +16,9 @@
     "AAVE-USDT": [],
     "ACE-USDT": [],
     "ACH-USDT": [],
-    "ACT-USDT": [],
+    "ACT-USDT": [
+      20
+    ],
     "ACU-USDT": [],
     "ADA-USDT": [],
     "AEONBSC-USDT": [],
@@ -321,7 +323,9 @@
     "MTL-USDT": [],
     "MUBARAK-USDT": [],
     "MYX-USDT": [],
-    "NAIWA-USDT": [],
+    "NAIWA-USDT": [
+      20
+    ],
     "NAORIS-USDT": [],
     "NCCO1OILBRENT2USD-USDT": [],
     "NCCO1OILWTI2USD-USDT": [],
@@ -787,7 +791,8 @@
     "TUT-USDT": [],
     "TWT-USDT": [],
     "UAI-USDT": [
-      20
+      20,
+      30
     ],
     "UB-USDT": [],
     "UMA-USDT": [],
@@ -829,7 +834,9 @@
     "ZBT-USDT": [],
     "ZEC-USDT": [],
     "ZEN-USDT": [],
-    "ZEREBRO-USDT": [],
+    "ZEREBRO-USDT": [
+      20
+    ],
     "ZEST-USDT": [],
     "ZETA-USDT": [],
     "ZIL-USDT": [],
