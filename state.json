@@ -785,7 +785,8 @@
     "STO-USDT": [],
     "STONK-USDT": [],
     "STRK-USDT": [
-      20
+      20,
+      30
     ],
     "STX-USDT": [],
     "SUI-USDT": [],
@@ -827,7 +828,8 @@
     "UAI-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "UB-USDT": [],
     "UMA-USDT": [],
