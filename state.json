@@ -25,7 +25,9 @@
       20,
       30
     ],
-    "AIA-USDT": [],
+    "AIA-USDT": [
+      20
+    ],
     "AIN-USDT": [],
     "AIO-USDT": [],
     "AIOT-USDT": [],
@@ -178,7 +180,9 @@
     "EVAA-USDT": [
       20,
       30,
-      50
+      50,
+      100,
+      150
     ],
     "F-USDT": [],
     "FARTCOIN-USDT": [],
@@ -253,7 +257,9 @@
     "IOTA-USDT": [],
     "IOTX-USDT": [],
     "IRYS-USDT": [],
-    "JACKET-USDT": [],
+    "JACKET-USDT": [
+      20
+    ],
     "JASMY-USDT": [],
     "JCT-USDT": [],
     "JST-USDT": [],
@@ -780,7 +786,9 @@
     "TURTLE-USDT": [],
     "TUT-USDT": [],
     "TWT-USDT": [],
-    "UAI-USDT": [],
+    "UAI-USDT": [
+      20
+    ],
     "UB-USDT": [],
     "UMA-USDT": [],
     "UNI-USDT": [],
@@ -883,6 +891,9 @@
     "XAUT-USDT": [],
     "XCN-USDT": [],
     "XDP-USDT": [],
-    "XLM-USDT": []
+    "XLM-USDT": [],
+    "AERO-USDT": [],
+    "AEVO-USDT": [],
+    "ESPORTS-USDT": []
   }
 }
