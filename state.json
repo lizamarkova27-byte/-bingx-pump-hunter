@@ -657,7 +657,9 @@
     "NEAR-USDT": [],
     "NEIROCTO-USDT": [],
     "NEO-USDT": [],
-    "NES-USDT": [],
+    "NES-USDT": [
+      20
+    ],
     "NIGHT-USDT": [],
     "NIL-USDT": [],
     "NIUBI-USDT": [
@@ -787,7 +789,8 @@
     "STONK-USDT": [],
     "STRK-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "STX-USDT": [],
     "SUI-USDT": [],
