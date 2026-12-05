@@ -228,7 +228,11 @@
     "GENSYN-USDT": [],
     "GIGGLE-USDT": [],
     "GLM-USDT": [],
-    "GMBSC-USDT": [],
+    "GMBSC-USDT": [
+      20,
+      30,
+      50
+    ],
     "GMT-USDT": [],
     "GMX-USDT": [],
     "GOAT-USDT": [],
