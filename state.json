@@ -29,7 +29,8 @@
       30
     ],
     "AIA-USDT": [
-      20
+      20,
+      30
     ],
     "AIN-USDT": [],
     "AIO-USDT": [],
@@ -130,7 +131,9 @@
     "CLO-USDT": [],
     "CNPY-USDT": [],
     "COAI-USDT": [],
-    "COLLECT-USDT": [],
+    "COLLECT-USDT": [
+      20
+    ],
     "COMP-USDT": [],
     "COOKIE-USDT": [],
     "CORE-USDT": [],
@@ -234,7 +237,9 @@
     "H-USDT": [],
     "HAEDAL-USDT": [],
     "HAJIMI-USDT": [],
-    "HANA-USDT": [],
+    "HANA-USDT": [
+      20
+    ],
     "HBAR-USDT": [],
     "HEI-USDT": [],
     "HEMI-USDT": [],
@@ -309,7 +314,10 @@
     "ME-USDT": [],
     "MEGA-USDT": [],
     "MELANIA-USDT": [],
-    "MEME-USDT": [],
+    "MEME-USDT": [
+      20,
+      30
+    ],
     "MERL-USDT": [],
     "METEORA-USDT": [],
     "METIS-USDT": [],
@@ -695,7 +703,8 @@
     "POWR-USDT": [],
     "PREDICT-USDT": [],
     "PRIORS-USDT": [
-      20
+      20,
+      30
     ],
     "PRL-USDT": [],
     "PROM-USDT": [],
@@ -804,7 +813,8 @@
     "TWT-USDT": [],
     "UAI-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "UB-USDT": [],
     "UMA-USDT": [],
