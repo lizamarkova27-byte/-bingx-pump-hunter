@@ -17,7 +17,8 @@
     "ACE-USDT": [],
     "ACH-USDT": [],
     "ACT-USDT": [
-      20
+      20,
+      30
     ],
     "ACU-USDT": [],
     "ADA-USDT": [],
@@ -178,7 +179,9 @@
     "ETC-USDT": [],
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
-    "EUL-USDT": [],
+    "EUL-USDT": [
+      20
+    ],
     "EVAA-USDT": [
       20,
       30,
@@ -315,7 +318,9 @@
     "MINA-USDT": [],
     "MIRANETWORK-USDT": [],
     "MMT-USDT": [],
-    "MNT-USDT": [],
+    "MNT-USDT": [
+      20
+    ],
     "MOODENG-USDT": [],
     "MORPHO-USDT": [],
     "MOVE-USDT": [],
@@ -666,7 +671,9 @@
     "OPN-USDT": [],
     "ORCA-USDT": [],
     "ORDER-USDT": [],
-    "PARTI-USDT": [],
+    "PARTI-USDT": [
+      20
+    ],
     "PAXG-USDT": [],
     "PEARL-USDT": [],
     "PENDLE-USDT": [],
@@ -753,7 +760,9 @@
     "STEEM-USDT": [],
     "STO-USDT": [],
     "STONK-USDT": [],
-    "STRK-USDT": [],
+    "STRK-USDT": [
+      20
+    ],
     "STX-USDT": [],
     "SUI-USDT": [],
     "SUN-USDT": [],
@@ -835,7 +844,8 @@
     "ZEC-USDT": [],
     "ZEN-USDT": [],
     "ZEREBRO-USDT": [
-      20
+      20,
+      30
     ],
     "ZEST-USDT": [],
     "ZETA-USDT": [],
