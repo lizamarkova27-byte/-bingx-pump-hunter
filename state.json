@@ -131,7 +131,9 @@
     "BTC-USDT": [],
     "BTR-USDT": [],
     "BTW-USDT": [],
-    "BULLA-USDT": [],
+    "BULLA-USDT": [
+      20
+    ],
     "C-USDT": [],
     "CAKE-USDT": [],
     "CAP-USDT": [],
@@ -206,7 +208,9 @@
     "ENS-USDT": [],
     "ENSO-USDT": [],
     "ERA-USDT": [],
-    "ESP-USDT": [],
+    "ESP-USDT": [
+      20
+    ],
     "ESPORTS-USDT": [
       20,
       30,
@@ -290,7 +294,9 @@
       30,
       50
     ],
-    "ICNT-USDT": [],
+    "ICNT-USDT": [
+      20
+    ],
     "ICP-USDT": [],
     "ID-USDT": [],
     "IDOL-USDT": [],
@@ -299,7 +305,9 @@
     "IN-USDT": [],
     "INIT-USDT": [],
     "INJ-USDT": [],
-    "INX-USDT": [],
+    "INX-USDT": [
+      20
+    ],
     "IO-USDT": [],
     "IOST-USDT": [],
     "IOTA-USDT": [],
@@ -376,7 +384,9 @@
     "MOODENG-USDT": [],
     "MOVR-USDT": [],
     "MTL-USDT": [],
-    "MUBARAK-USDT": [],
+    "MUBARAK-USDT": [
+      20
+    ],
     "MYX-USDT": [],
     "NAIWA-USDT": [],
     "NAORIS-USDT": [
@@ -748,7 +758,8 @@
     "POWER-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
@@ -891,7 +902,9 @@
     ],
     "WOTAMALAILE-USDT": [],
     "XAI-USDT": [],
-    "XAN-USDT": [],
+    "XAN-USDT": [
+      20
+    ],
     "XAUT-USDT": [],
     "XCN-USDT": [],
     "XDP-USDT": [
@@ -953,10 +966,14 @@
     "RATS-USDT": [
       20
     ],
-    "RAVE-USDT": [],
+    "RAVE-USDT": [
+      20
+    ],
     "SAFE-USDT": [],
     "SUPER-USDT": [],
-    "US-USDT": [],
+    "US-USDT": [
+      20
+    ],
     "VANA-USDT": [],
     "VEIL-USDT": [
       20
