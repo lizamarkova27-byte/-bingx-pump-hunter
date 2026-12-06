@@ -28,7 +28,9 @@
     "AERO-USDT": [],
     "AEVO-USDT": [],
     "AGLD-USDT": [],
-    "AGT-USDT": [],
+    "AGT-USDT": [
+      20
+    ],
     "AIA-USDT": [],
     "AIN-USDT": [],
     "AIO-USDT": [],
@@ -49,7 +51,9 @@
     "ANKR-USDT": [],
     "ANSEM-USDT": [],
     "APE-USDT": [],
-    "APEX-USDT": [],
+    "APEX-USDT": [
+      20
+    ],
     "API3-USDT": [],
     "APT-USDT": [],
     "AR-USDT": [],
@@ -245,7 +249,8 @@
     "GIGGLE-USDT": [],
     "GLM-USDT": [],
     "GMBSC-USDT": [
-      20
+      20,
+      30
     ],
     "GMT-USDT": [],
     "GMX-USDT": [],
@@ -322,7 +327,9 @@
     "LINEA-USDT": [],
     "LINK-USDT": [],
     "LISTA-USDT": [],
-    "LONGXIA-USDT": [],
+    "LONGXIA-USDT": [
+      20
+    ],
     "LPT-USDT": [],
     "LQTY-USDT": [],
     "LSK-USDT": [],
@@ -544,7 +551,9 @@
     "NCSKMSFT2USD-USDT": [],
     "NCSKMSFU2USD-USDT": [],
     "NCSKMSTR2USD-USDT": [],
-    "NCSKMSTU2USD-USDT": [],
+    "NCSKMSTU2USD-USDT": [
+      20
+    ],
     "NCSKMU2USD-USDT": [],
     "NCSKMURATA2USD-USDT": [],
     "NCSKMUU2USD-USDT": [],
@@ -728,7 +737,8 @@
     "POPCAT-USDT": [],
     "PORTAL-USDT": [],
     "POWER-USDT": [
-      20
+      20,
+      30
     ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
@@ -743,7 +753,9 @@
     "Q-USDT": [],
     "QNT-USDT": [],
     "QTUM-USDT": [],
-    "RAY-USDT": [],
+    "RAY-USDT": [
+      20
+    ],
     "RE-USDT": [],
     "RECALL-USDT": [],
     "REDSTONE-USDT": [],
@@ -852,7 +864,10 @@
     "WIF-USDT": [],
     "WLD-USDT": [],
     "WLFI-USDT": [],
-    "WOO-USDT": [],
+    "WOO-USDT": [
+      20,
+      30
+    ],
     "WOTAMALAILE-USDT": [],
     "XAI-USDT": [],
     "XAN-USDT": [],
@@ -862,7 +877,9 @@
       20
     ],
     "XLM-USDT": [],
-    "XMR-USDT": [],
+    "XMR-USDT": [
+      20
+    ],
     "XNY-USDT": [],
     "XPIN-USDT": [],
     "XPL-USDT": [],
@@ -920,7 +937,9 @@
     "SUPER-USDT": [],
     "US-USDT": [],
     "VANA-USDT": [],
-    "VEIL-USDT": [],
+    "VEIL-USDT": [
+      20
+    ],
     "VELVET-USDT": [],
     "BEAM-USDT": [],
     "NCSKTWST2USD-USDT": [],
