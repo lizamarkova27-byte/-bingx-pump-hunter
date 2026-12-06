@@ -346,7 +346,9 @@
     "MELANIA-USDT": [],
     "MEME-USDT": [],
     "MERL-USDT": [],
-    "METEORA-USDT": [],
+    "METEORA-USDT": [
+      20
+    ],
     "METIS-USDT": [],
     "MEW-USDT": [],
     "MIHAO-USDT": [
