@@ -62,7 +62,10 @@
     "ATOM-USDT": [],
     "AUCTION-USDT": [],
     "AVA-USDT": [],
-    "AVAAI-USDT": [],
+    "AVAAI-USDT": [
+      20,
+      30
+    ],
     "AVAX-USDT": [],
     "AVNT-USDT": [],
     "AWE-USDT": [],
@@ -246,7 +249,10 @@
     "HUMA-USDT": [],
     "HYPE-USDT": [],
     "HYPERLANE-USDT": [],
-    "ICEBERG-USDT": [],
+    "ICEBERG-USDT": [
+      20,
+      30
+    ],
     "ICNT-USDT": [],
     "ICP-USDT": [],
     "ID-USDT": [],
@@ -851,7 +857,8 @@
     "DOOD-USDT": [],
     "JCT-USDT": [],
     "MONTRA-USDT": [
-      20
+      20,
+      30
     ],
     "MORPHO-USDT": [],
     "MOVE-USDT": [],
@@ -876,6 +883,10 @@
     "US-USDT": [],
     "VANA-USDT": [],
     "VEIL-USDT": [],
-    "VELVET-USDT": []
+    "VELVET-USDT": [],
+    "BEAM-USDT": [],
+    "NCSKTWST2USD-USDT": [],
+    "PLUME-USDT": [],
+    "RARE-USDT": []
   }
 }
