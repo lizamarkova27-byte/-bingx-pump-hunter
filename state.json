@@ -82,7 +82,8 @@
       20,
       30,
       50,
-      100
+      100,
+      150
     ],
     "AVAX-USDT": [],
     "AVNT-USDT": [],
@@ -118,7 +119,9 @@
     "BITLIGHT-USDT": [],
     "BLEND-USDT": [],
     "BLESS-USDT": [],
-    "BLUAI-USDT": [],
+    "BLUAI-USDT": [
+      20
+    ],
     "BLUR-USDT": [],
     "BMT-USDT": [],
     "BNB-USDT": [],
@@ -380,7 +383,9 @@
     "MARSCOIN-USDT": [],
     "MASK-USDT": [],
     "MAV-USDT": [],
-    "MAVIA-USDT": [],
+    "MAVIA-USDT": [
+      20
+    ],
     "ME-USDT": [],
     "MEGA-USDT": [],
     "MELANIA-USDT": [],
