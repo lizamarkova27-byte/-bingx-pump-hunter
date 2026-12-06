@@ -10,7 +10,9 @@
     "1000CHEEMS-USDT": [
       20
     ],
-    "1000PEPE-USDT": [],
+    "1000PEPE-USDT": [
+      20
+    ],
     "1000SHIB-USDT": [],
     "1000XEC-USDT": [
       20,
@@ -34,7 +36,9 @@
       20
     ],
     "AIA-USDT": [],
-    "AIN-USDT": [],
+    "AIN-USDT": [
+      20
+    ],
     "AIO-USDT": [],
     "AIOT-USDT": [],
     "AIXBT-USDT": [],
@@ -132,7 +136,9 @@
     "BTR-USDT": [],
     "BTW-USDT": [],
     "BULLA-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "C-USDT": [],
     "CAKE-USDT": [],
@@ -177,7 +183,9 @@
     "CVC-USDT": [],
     "CVX-USDT": [],
     "CYBER-USDT": [],
-    "CYBERLEEK-USDT": [],
+    "CYBERLEEK-USDT": [
+      20
+    ],
     "CYS-USDT": [],
     "DACITY-USDT": [],
     "DACITYCOIN-USDT": [],
@@ -274,12 +282,16 @@
     "GUA-USDT": [],
     "GUN-USDT": [],
     "GWEI-USDT": [],
-    "H-USDT": [],
+    "H-USDT": [
+      20
+    ],
     "HAEDAL-USDT": [],
     "HAJIMI-USDT": [],
     "HANA-USDT": [],
     "HBAR-USDT": [],
-    "HEI-USDT": [],
+    "HEI-USDT": [
+      20
+    ],
     "HEMI-USDT": [],
     "HIVE-USDT": [],
     "HMSTR-USDT": [],
@@ -314,7 +326,8 @@
     "IOTX-USDT": [],
     "IRYS-USDT": [],
     "JACKET-USDT": [
-      20
+      20,
+      30
     ],
     "JASMY-USDT": [],
     "JST-USDT": [],
@@ -746,8 +759,12 @@
     "PHA-USDT": [],
     "PHAROS-USDT": [],
     "PI-USDT": [],
-    "PIEVERSE-USDT": [],
-    "PIPPIN-USDT": [],
+    "PIEVERSE-USDT": [
+      20
+    ],
+    "PIPPIN-USDT": [
+      20
+    ],
     "PIXEL-USDT": [],
     "PLAYSOUT-USDT": [],
     "POL-USDT": [],
@@ -759,7 +776,8 @@
       20,
       30,
       50,
-      100
+      100,
+      150
     ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
@@ -900,7 +918,9 @@
       20,
       30
     ],
-    "WOTAMALAILE-USDT": [],
+    "WOTAMALAILE-USDT": [
+      20
+    ],
     "XAI-USDT": [],
     "XAN-USDT": [
       20
