@@ -251,7 +251,8 @@
     "HYPERLANE-USDT": [],
     "ICEBERG-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "ICNT-USDT": [],
     "ICP-USDT": [],
@@ -333,7 +334,9 @@
     "MUBARAK-USDT": [],
     "MYX-USDT": [],
     "NAIWA-USDT": [],
-    "NAORIS-USDT": [],
+    "NAORIS-USDT": [
+      20
+    ],
     "NCCO1OILBRENT2USD-USDT": [],
     "NCCO1OILWTI2USD-USDT": [],
     "NCCO7241NATGAS2USD-USDT": [],
