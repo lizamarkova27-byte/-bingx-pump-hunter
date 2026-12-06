@@ -209,7 +209,8 @@
     "ESP-USDT": [],
     "ESPORTS-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "ETC-USDT": [],
     "ETH-USDT": [],
@@ -746,7 +747,8 @@
     "PORTAL-USDT": [],
     "POWER-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
