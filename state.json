@@ -217,7 +217,8 @@
     "ENS-USDT": [],
     "ENSO-USDT": [],
     "ERA-USDT": [
-      20
+      20,
+      30
     ],
     "ESP-USDT": [
       20
@@ -931,7 +932,8 @@
     ],
     "XAI-USDT": [],
     "XAN-USDT": [
-      20
+      20,
+      30
     ],
     "XAUT-USDT": [],
     "XCN-USDT": [],
@@ -1036,6 +1038,10 @@
     "NCFXGBPSGD2USD-USDT": [],
     "NCFXNZD2JPY-USDT": [],
     "NCFXNZD2USD-USDT": [],
-    "NCFXUSD2CAD-USDT": []
+    "NCFXUSD2CAD-USDT": [],
+    "NCFXCHF2JPY-USDT": [],
+    "NCFXUSD2CHF-USDT": [],
+    "NCFXUSD2JPY-USDT": [],
+    "NCFXUSD2MXN-USDT": []
   }
 }
