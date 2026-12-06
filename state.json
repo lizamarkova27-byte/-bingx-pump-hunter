@@ -81,7 +81,8 @@
     "AVAAI-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "AVAX-USDT": [],
     "AVNT-USDT": [],
@@ -215,7 +216,9 @@
     "ENJ-USDT": [],
     "ENS-USDT": [],
     "ENSO-USDT": [],
-    "ERA-USDT": [],
+    "ERA-USDT": [
+      20
+    ],
     "ESP-USDT": [
       20
     ],
@@ -308,7 +311,8 @@
       50
     ],
     "ICNT-USDT": [
-      20
+      20,
+      30
     ],
     "ICP-USDT": [],
     "ID-USDT": [],
@@ -832,7 +836,8 @@
     "SKR-USDT": [],
     "SKY-USDT": [],
     "SKYAI-USDT": [
-      20
+      20,
+      30
     ],
     "SLP-USDT": [],
     "SLX-USDT": [],
@@ -885,7 +890,8 @@
     "TRB-USDT": [],
     "TREE-USDT": [],
     "TRIA-USDT": [
-      20
+      20,
+      30
     ],
     "TRUMPSOL-USDT": [],
     "TRUST-USDT": [],
@@ -1018,6 +1024,18 @@
     "NCFXNZD2CAD-USDT": [],
     "NCFXUSD2THB-USDT": [],
     "NCFXUSD2ZAR-USDT": [],
-    "NCFXUSDSGD2USD-USDT": []
+    "NCFXUSDSGD2USD-USDT": [],
+    "NCFXAUD2USD-USDT": [],
+    "NCFXCAD2JPY-USDT": [],
+    "NCFXEUR2NZD-USDT": [],
+    "NCFXEUR2USD-USDT": [],
+    "NCFXEURSGD2USD-USDT": [],
+    "NCFXGBP2JPY-USDT": [],
+    "NCFXGBP2NZD-USDT": [],
+    "NCFXGBP2USD-USDT": [],
+    "NCFXGBPSGD2USD-USDT": [],
+    "NCFXNZD2JPY-USDT": [],
+    "NCFXNZD2USD-USDT": [],
+    "NCFXUSD2CAD-USDT": []
   }
 }
