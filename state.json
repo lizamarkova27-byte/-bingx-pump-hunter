@@ -778,7 +778,8 @@
       30,
       50,
       100,
-      150
+      150,
+      200
     ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
@@ -963,7 +964,9 @@
     "BERA-USDT": [],
     "CRV-USDT": [],
     "DOOD-USDT": [],
-    "JCT-USDT": [],
+    "JCT-USDT": [
+      20
+    ],
     "MONTRA-USDT": [
       20,
       30
@@ -1003,6 +1006,18 @@
     "BEAM-USDT": [],
     "NCSKTWST2USD-USDT": [],
     "PLUME-USDT": [],
-    "RARE-USDT": []
+    "RARE-USDT": [],
+    "NCFXCAD2CHF-USDT": [],
+    "NCFXEUR2CAD-USDT": [],
+    "NCFXEUR2CHF-USDT": [],
+    "NCFXEUR2GBP-USDT": [],
+    "NCFXEUR2JPY-USDT": [],
+    "NCFXGBP2AUD-USDT": [],
+    "NCFXGBP2CAD-USDT": [],
+    "NCFXGBP2CHF-USDT": [],
+    "NCFXNZD2CAD-USDT": [],
+    "NCFXUSD2THB-USDT": [],
+    "NCFXUSD2ZAR-USDT": [],
+    "NCFXUSDSGD2USD-USDT": []
   }
 }
