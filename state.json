@@ -10,7 +10,10 @@
     "1000CHEEMS-USDT": [],
     "1000PEPE-USDT": [],
     "1000SHIB-USDT": [],
-    "1000XEC-USDT": [],
+    "1000XEC-USDT": [
+      20,
+      30
+    ],
     "1INCH-USDT": [],
     "2Z-USDT": [],
     "4-USDT": [],
@@ -31,7 +34,10 @@
     "AIO-USDT": [],
     "AIOT-USDT": [],
     "AIXBT-USDT": [],
-    "AKE-USDT": [],
+    "AKE-USDT": [
+      20,
+      30
+    ],
     "AKT-USDT": [],
     "ALCH-USDT": [],
     "ALGO-USDT": [],
@@ -110,7 +116,9 @@
     "BROCCOLI-USDT": [],
     "BROCCOLIF3B-USDT": [],
     "BSB-USDT": [],
-    "BSV-USDT": [],
+    "BSV-USDT": [
+      20
+    ],
     "BTC-USDT": [],
     "BTR-USDT": [],
     "BTW-USDT": [],
@@ -130,7 +138,10 @@
     "CGPT-USDT": [],
     "CHILLGUY-USDT": [],
     "CHIP-USDT": [],
-    "CHOO-USDT": [],
+    "CHOO-USDT": [
+      20,
+      30
+    ],
     "CHR-USDT": [],
     "CHZ-USDT": [],
     "CITREA-USDT": [],
@@ -227,7 +238,9 @@
     "GENSYN-USDT": [],
     "GIGGLE-USDT": [],
     "GLM-USDT": [],
-    "GMBSC-USDT": [],
+    "GMBSC-USDT": [
+      20
+    ],
     "GMT-USDT": [],
     "GMX-USDT": [],
     "GOAT-USDT": [],
