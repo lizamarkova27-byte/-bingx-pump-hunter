@@ -79,7 +79,10 @@
     "AXIS-USDT": [],
     "AXL-USDT": [],
     "AXS-USDT": [],
-    "AZTEC-USDT": [],
+    "AZTEC-USDT": [
+      20,
+      30
+    ],
     "B-USDT": [
       20,
       30
@@ -197,7 +200,10 @@
     "ENSO-USDT": [],
     "ERA-USDT": [],
     "ESP-USDT": [],
-    "ESPORTS-USDT": [],
+    "ESPORTS-USDT": [
+      20,
+      30
+    ],
     "ETC-USDT": [],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
@@ -850,7 +856,9 @@
     "XAN-USDT": [],
     "XAUT-USDT": [],
     "XCN-USDT": [],
-    "XDP-USDT": [],
+    "XDP-USDT": [
+      20
+    ],
     "XLM-USDT": [],
     "XMR-USDT": [],
     "XNY-USDT": [],
@@ -902,7 +910,9 @@
     "NMR-USDT": [],
     "ORCA-USDT": [],
     "PNUT-USDT": [],
-    "RATS-USDT": [],
+    "RATS-USDT": [
+      20
+    ],
     "RAVE-USDT": [],
     "SAFE-USDT": [],
     "SUPER-USDT": [],
