@@ -338,7 +338,9 @@
       20,
       30
     ],
-    "JASMY-USDT": [],
+    "JASMY-USDT": [
+      20
+    ],
     "JST-USDT": [],
     "JTO-USDT": [],
     "JUP-USDT": [],
@@ -837,7 +839,9 @@
     "SFP-USDT": [],
     "SHELL-USDT": [],
     "SIGN-USDT": [],
-    "SIREN-USDT": [],
+    "SIREN-USDT": [
+      20
+    ],
     "SKL-USDT": [],
     "SKR-USDT": [],
     "SKY-USDT": [],
