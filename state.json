@@ -64,7 +64,8 @@
     "AVA-USDT": [],
     "AVAAI-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "AVAX-USDT": [],
     "AVNT-USDT": [],
@@ -73,7 +74,10 @@
     "AXL-USDT": [],
     "AXS-USDT": [],
     "AZTEC-USDT": [],
-    "B-USDT": [],
+    "B-USDT": [
+      20,
+      30
+    ],
     "B2-USDT": [],
     "BABY-USDT": [],
     "BANANA-USDT": [],
@@ -201,7 +205,11 @@
     "FIGHTID-USDT": [],
     "FIL-USDT": [],
     "FIONA-USDT": [],
-    "FLOAT-USDT": [],
+    "FLOAT-USDT": [
+      20,
+      30,
+      50
+    ],
     "FLOCK-USDT": [],
     "FLOKI-USDT": [],
     "FLOW-USDT": [],
@@ -322,7 +330,9 @@
     "METEORA-USDT": [],
     "METIS-USDT": [],
     "MEW-USDT": [],
-    "MIHAO-USDT": [],
+    "MIHAO-USDT": [
+      20
+    ],
     "MINA-USDT": [],
     "MIRANETWORK-USDT": [],
     "MMT-USDT": [],
