@@ -265,7 +265,9 @@
     "IOTA-USDT": [],
     "IOTX-USDT": [],
     "IRYS-USDT": [],
-    "JACKET-USDT": [],
+    "JACKET-USDT": [
+      20
+    ],
     "JASMY-USDT": [],
     "JCT-USDT": [],
     "JST-USDT": [],
@@ -710,7 +712,8 @@
     "PHAROS-USDT": [],
     "PI-USDT": [],
     "PIEVERSE-USDT": [
-      20
+      20,
+      30
     ],
     "PIPPIN-USDT": [],
     "PIXEL-USDT": [],
@@ -782,7 +785,9 @@
     "SOLV-USDT": [],
     "SOMI-USDT": [],
     "SOON-USDT": [],
-    "SOPH-USDT": [],
+    "SOPH-USDT": [
+      20
+    ],
     "SPK-USDT": [],
     "SPORTFUN-USDT": [],
     "SQD-USDT": [],
@@ -881,7 +886,8 @@
     "ZEREBRO-USDT": [],
     "ZEST-USDT": [],
     "ZETA-USDT": [
-      20
+      20,
+      30
     ],
     "ZIL-USDT": [],
     "ZK-USDT": [],
