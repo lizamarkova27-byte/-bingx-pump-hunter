@@ -138,7 +138,9 @@
     "CLO-USDT": [],
     "CNPY-USDT": [],
     "COAI-USDT": [],
-    "COLLECT-USDT": [],
+    "COLLECT-USDT": [
+      20
+    ],
     "COMP-USDT": [],
     "COOKIE-USDT": [],
     "CORE-USDT": [],
@@ -707,7 +709,9 @@
     "PHA-USDT": [],
     "PHAROS-USDT": [],
     "PI-USDT": [],
-    "PIEVERSE-USDT": [],
+    "PIEVERSE-USDT": [
+      20
+    ],
     "PIPPIN-USDT": [],
     "PIXEL-USDT": [],
     "PLAYSOUT-USDT": [],
@@ -876,7 +880,9 @@
     "ZEN-USDT": [],
     "ZEREBRO-USDT": [],
     "ZEST-USDT": [],
-    "ZETA-USDT": [],
+    "ZETA-USDT": [
+      20
+    ],
     "ZIL-USDT": [],
     "ZK-USDT": [],
     "ZKC-USDT": [],
