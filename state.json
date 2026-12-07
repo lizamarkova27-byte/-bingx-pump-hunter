@@ -176,11 +176,15 @@
     "EDU-USDT": [],
     "EGLD-USDT": [],
     "EIGEN-USDT": [],
-    "ELSA-USDT": [],
+    "ELSA-USDT": [
+      20
+    ],
     "ENA-USDT": [],
     "ENJ-USDT": [],
     "ENSO-USDT": [],
-    "ESP-USDT": [],
+    "ESP-USDT": [
+      20
+    ],
     "ESPORTS-USDT": [],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
@@ -231,7 +235,9 @@
     "H-USDT": [],
     "HAEDAL-USDT": [],
     "HAJIMI-USDT": [],
-    "HANA-USDT": [],
+    "HANA-USDT": [
+      20
+    ],
     "HBAR-USDT": [],
     "HEI-USDT": [],
     "HEMI-USDT": [],
@@ -322,7 +328,9 @@
     "MOVE-USDT": [],
     "MOVR-USDT": [],
     "MTL-USDT": [],
-    "MUBARAK-USDT": [],
+    "MUBARAK-USDT": [
+      20
+    ],
     "MYX-USDT": [],
     "NAIWA-USDT": [
       20
@@ -955,7 +963,9 @@
     "PROM-USDT": [],
     "REZ-USDT": [],
     "RIF-USDT": [],
-    "RIVER-USDT": [],
+    "RIVER-USDT": [
+      20
+    ],
     "SIREN-USDT": [],
     "SPX-USDT": [],
     "SSV-USDT": [],
