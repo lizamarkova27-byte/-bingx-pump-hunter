@@ -33,7 +33,9 @@
     "AIO-USDT": [],
     "AIOT-USDT": [],
     "AIXBT-USDT": [],
-    "AKE-USDT": [],
+    "AKE-USDT": [
+      20
+    ],
     "AKT-USDT": [],
     "ALCH-USDT": [],
     "ALGO-USDT": [],
@@ -99,7 +101,8 @@
     "BITLIGHT-USDT": [],
     "BLEND-USDT": [],
     "BLESS-USDT": [
-      20
+      20,
+      30
     ],
     "BLUAI-USDT": [],
     "BLUR-USDT": [],
@@ -187,7 +190,8 @@
     "ENJ-USDT": [],
     "ENSO-USDT": [],
     "ESP-USDT": [
-      20
+      20,
+      30
     ],
     "ESPORTS-USDT": [],
     "ETH-USDT": [],
@@ -240,7 +244,8 @@
     "HAEDAL-USDT": [],
     "HAJIMI-USDT": [],
     "HANA-USDT": [
-      20
+      20,
+      30
     ],
     "HBAR-USDT": [],
     "HEI-USDT": [],
@@ -1346,6 +1351,42 @@
     "NCSKXOP2USD-USDT": [],
     "NCSKXRT2USD-USDT": [],
     "NCSKXYZ2USD-USDT": [],
-    "NCSKZETA2USD-USDT": []
+    "NCSKZETA2USD-USDT": [],
+    "NCSKANF2USD-USDT": [],
+    "NCSKANUU2USD-USDT": [],
+    "NCSKAPD2USD-USDT": [],
+    "NCSKBLK2USD-USDT": [],
+    "NCSKBULL2USD-USDT": [],
+    "NCSKCGON2USD-USDT": [],
+    "NCSKCMI2USD-USDT": [],
+    "NCSKCRCG2USD-USDT": [],
+    "NCSKDE2USD-USDT": [],
+    "NCSKDECK2USD-USDT": [],
+    "NCSKDUK2USD-USDT": [],
+    "NCSKDVN2USD-USDT": [],
+    "NCSKDXC2USD-USDT": [],
+    "NCSKERY2USD-USDT": [],
+    "NCSKESTC2USD-USDT": [],
+    "NCSKFFIV2USD-USDT": [],
+    "NCSKGDXJ2USD-USDT": [],
+    "NCSKHAL2USD-USDT": [],
+    "NCSKITA2USD-USDT": [],
+    "NCSKIYR2USD-USDT": [],
+    "NCSKKMI2USD-USDT": [],
+    "NCSKKYMR2USD-USDT": [],
+    "NCSKMS2USD-USDT": [],
+    "NCSKMSI2USD-USDT": [],
+    "NCSKOIH2USD-USDT": [],
+    "NCSKORLY2USD-USDT": [],
+    "NCSKQXL2USD-USDT": [],
+    "NCSKRBRK2USD-USDT": [],
+    "NCSKRSP2USD-USDT": [],
+    "NCSKRTX2USD-USDT": [],
+    "NCSKRY2USD-USDT": [],
+    "NCSKSN2USD-USDT": [],
+    "NCSKU2USD-USDT": [],
+    "NCSKUNG2USD-USDT": [],
+    "NCSKUSHY2USD-USDT": [],
+    "NCSKWELL2USD-USDT": []
   }
 }
