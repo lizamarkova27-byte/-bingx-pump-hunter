@@ -302,7 +302,9 @@
     "LYN-USDT": [
       20
     ],
-    "M-USDT": [],
+    "M-USDT": [
+      20
+    ],
     "MAGIC-USDT": [],
     "MAGMA-USDT": [],
     "MANA-USDT": [],
@@ -606,7 +608,9 @@
     "NCSKSMR2USD-USDT": [],
     "NCSKSMTC2USD-USDT": [],
     "NCSKSNDK2USD-USDT": [],
-    "NCSKSNDQ2USD-USDT": [],
+    "NCSKSNDQ2USD-USDT": [
+      20
+    ],
     "NCSKSNOW2USD-USDT": [],
     "NCSKSNPS2USD-USDT": [],
     "NCSKSNXX2USD-USDT": [],
@@ -887,7 +891,8 @@
     "ZEST-USDT": [],
     "ZETA-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "ZIL-USDT": [],
     "ZK-USDT": [],
