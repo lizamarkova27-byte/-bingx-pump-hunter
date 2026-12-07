@@ -94,7 +94,9 @@
     "BAS-USDT": [],
     "BASED-USDT": [],
     "BAT-USDT": [],
-    "BB-USDT": [],
+    "BB-USDT": [
+      20
+    ],
     "BCH-USDT": [],
     "BEAT-USDT": [],
     "BILL-USDT": [],
@@ -104,7 +106,8 @@
     "BLEND-USDT": [],
     "BLESS-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "BLUAI-USDT": [],
     "BLUR-USDT": [],
@@ -212,7 +215,9 @@
     "FIGHTID-USDT": [],
     "FIL-USDT": [],
     "FIONA-USDT": [],
-    "FLOAT-USDT": [],
+    "FLOAT-USDT": [
+      20
+    ],
     "FLOCK-USDT": [],
     "FLOW-USDT": [],
     "FLUID-USDT": [],
@@ -312,7 +317,8 @@
       20
     ],
     "M-USDT": [
-      20
+      20,
+      30
     ],
     "MAGIC-USDT": [],
     "MAGMA-USDT": [],
@@ -883,7 +889,9 @@
     "XAN-USDT": [],
     "XAUT-USDT": [],
     "XCN-USDT": [],
-    "XDP-USDT": [],
+    "XDP-USDT": [
+      20
+    ],
     "XLM-USDT": [],
     "XMR-USDT": [],
     "XNY-USDT": [],
@@ -915,7 +923,9 @@
     "ZORA-USDT": [],
     "ZRX-USDT": [],
     "10000SATS-USDT": [],
-    "AIA-USDT": [],
+    "AIA-USDT": [
+      20
+    ],
     "APR-USDT": [],
     "AVNT-USDT": [],
     "AWE-USDT": [],
