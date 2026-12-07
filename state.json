@@ -45,7 +45,10 @@
     "ALT-USDT": [],
     "ANIME-USDT": [],
     "ANKR-USDT": [],
-    "ANSEM-USDT": [],
+    "ANSEM-USDT": [
+      20,
+      30
+    ],
     "APE-USDT": [],
     "APEX-USDT": [],
     "API3-USDT": [],
@@ -344,7 +347,8 @@
     "METIS-USDT": [],
     "MEW-USDT": [],
     "MIHAO-USDT": [
-      20
+      20,
+      30
     ],
     "MINA-USDT": [],
     "MIRANETWORK-USDT": [],
