@@ -95,7 +95,9 @@
     "BASED-USDT": [],
     "BAT-USDT": [],
     "BB-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "BCH-USDT": [],
     "BEAT-USDT": [],
@@ -241,7 +243,9 @@
     "GMX-USDT": [],
     "GOAT-USDT": [],
     "GRT-USDT": [],
-    "GRVT-USDT": [],
+    "GRVT-USDT": [
+      20
+    ],
     "GTA6-USDT": [],
     "GTC-USDT": [],
     "GUA-USDT": [],
@@ -264,7 +268,9 @@
     "HOT-USDT": [],
     "HUMA-USDT": [],
     "HYPERLANE-USDT": [],
-    "ICEBERG-USDT": [],
+    "ICEBERG-USDT": [
+      20
+    ],
     "ICNT-USDT": [],
     "ICP-USDT": [],
     "ID-USDT": [],
@@ -337,7 +343,9 @@
     "METEORA-USDT": [],
     "METIS-USDT": [],
     "MEW-USDT": [],
-    "MIHAO-USDT": [],
+    "MIHAO-USDT": [
+      20
+    ],
     "MINA-USDT": [],
     "MIRANETWORK-USDT": [],
     "MMT-USDT": [],
@@ -746,7 +754,9 @@
     "PNUT-USDT": [],
     "POL-USDT": [],
     "POLYX-USDT": [],
-    "PONS-USDT": [],
+    "PONS-USDT": [
+      20
+    ],
     "POPCAT-USDT": [],
     "PORTAL-USDT": [],
     "POWER-USDT": [
