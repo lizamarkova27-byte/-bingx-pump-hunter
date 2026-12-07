@@ -217,7 +217,9 @@
       20
     ],
     "FIDA-USDT": [],
-    "FIGHTID-USDT": [],
+    "FIGHTID-USDT": [
+      20
+    ],
     "FIL-USDT": [],
     "FIONA-USDT": [],
     "FLOAT-USDT": [
@@ -764,7 +766,9 @@
       20
     ],
     "POPCAT-USDT": [],
-    "PORTAL-USDT": [],
+    "PORTAL-USDT": [
+      20
+    ],
     "POWER-USDT": [
       20
     ],
