@@ -52,7 +52,9 @@
     "APT-USDT": [],
     "AR-USDT": [],
     "ARB-USDT": [],
-    "ARC-USDT": [],
+    "ARC-USDT": [
+      20
+    ],
     "ARIA-USDT": [],
     "ARK-USDT": [],
     "ARKM-USDT": [],
@@ -1387,6 +1389,9 @@
     "NCSKU2USD-USDT": [],
     "NCSKUNG2USD-USDT": [],
     "NCSKUSHY2USD-USDT": [],
-    "NCSKWELL2USD-USDT": []
+    "NCSKWELL2USD-USDT": [],
+    "NCSKBBY2USD-USDT": [],
+    "NCSKDKS2USD-USDT": [],
+    "NCSKM2USD-USDT": []
   }
 }
