@@ -61,7 +61,10 @@
     "ATOM-USDT": [],
     "AUCTION-USDT": [],
     "AVA-USDT": [],
-    "AVAAI-USDT": [],
+    "AVAAI-USDT": [
+      20,
+      30
+    ],
     "AVAX-USDT": [],
     "AXIS-USDT": [],
     "AXL-USDT": [],
@@ -117,7 +120,10 @@
     "CHR-USDT": [],
     "CHZ-USDT": [],
     "CITREA-USDT": [],
-    "CKB-USDT": [],
+    "CKB-USDT": [
+      20,
+      30
+    ],
     "CLANKER-USDT": [],
     "CLO-USDT": [],
     "CNPY-USDT": [],
@@ -268,7 +274,9 @@
     "LUMIA-USDT": [],
     "LUNA-USDT": [],
     "LUNC-USDT": [],
-    "LYN-USDT": [],
+    "LYN-USDT": [
+      20
+    ],
     "M-USDT": [],
     "MAGIC-USDT": [],
     "MAGMA-USDT": [],
@@ -301,7 +309,9 @@
     "MTL-USDT": [],
     "MUBARAK-USDT": [],
     "MYX-USDT": [],
-    "NAIWA-USDT": [],
+    "NAIWA-USDT": [
+      20
+    ],
     "NAORIS-USDT": [],
     "NCCO1OILBRENT2USD-USDT": [],
     "NCCO1OILWTI2USD-USDT": [],
@@ -685,7 +695,9 @@
     "PONS-USDT": [],
     "POPCAT-USDT": [],
     "PORTAL-USDT": [],
-    "POWER-USDT": [],
+    "POWER-USDT": [
+      20
+    ],
     "POWR-USDT": [],
     "PRIORS-USDT": [],
     "PROVE-USDT": [],
@@ -794,7 +806,10 @@
     "VELVET-USDT": [],
     "VET-USDT": [],
     "VIRTUAL-USDT": [],
-    "VRAX-USDT": [],
+    "VRAX-USDT": [
+      20,
+      30
+    ],
     "VTHO-USDT": [],
     "W-USDT": [],
     "WAVES-USDT": [],
@@ -921,6 +936,16 @@
     "SSV-USDT": [],
     "TAIKO-USDT": [],
     "VVV-USDT": [],
-    "WAL-USDT": []
+    "WAL-USDT": [],
+    "NCFXEUR2CHF-USDT": [],
+    "NCFXUSD2IDR-USDT": [],
+    "NCFXUSD2INR-USDT": [],
+    "NCSINIFTY52USD-USDT": [],
+    "NCSINIFTYBK2USD-USDT": [],
+    "NCSKGME2USD-USDT": [],
+    "NCSKGOOGL2USD-USDT": [],
+    "NCSKPG2USD-USDT": [],
+    "PREDICT-USDT": [],
+    "ZRO-USDT": []
   }
 }
