@@ -14,7 +14,10 @@
     "1INCH-USDT": [],
     "2Z-USDT": [],
     "4-USDT": [],
-    "A-USDT": [],
+    "A-USDT": [
+      20,
+      30
+    ],
     "AAVE-USDT": [],
     "ACE-USDT": [],
     "ACH-USDT": [],
@@ -69,9 +72,16 @@
     "AXIS-USDT": [],
     "AXL-USDT": [],
     "AXS-USDT": [],
-    "AZTEC-USDT": [],
+    "AZTEC-USDT": [
+      20,
+      30,
+      50
+    ],
     "B-USDT": [],
-    "B2-USDT": [],
+    "B2-USDT": [
+      20,
+      30
+    ],
     "BABY-USDT": [],
     "BANANA-USDT": [],
     "BANANAS31-USDT": [],
@@ -181,7 +191,9 @@
     "FARTCOIN-USDT": [],
     "FET-USDT": [],
     "FF-USDT": [],
-    "FHE-USDT": [],
+    "FHE-USDT": [
+      20
+    ],
     "FIDA-USDT": [],
     "FIGHTID-USDT": [],
     "FIL-USDT": [],
@@ -194,7 +206,10 @@
     "FOLKS-USDT": [],
     "FORM-USDT": [],
     "FRAX-USDT": [],
-    "G-USDT": [],
+    "G-USDT": [
+      20,
+      30
+    ],
     "GALA-USDT": [],
     "GAS-USDT": [],
     "GATO-USDT": [],
@@ -732,7 +747,10 @@
     "SAHARA-USDT": [],
     "SAND-USDT": [],
     "SANTOS-USDT": [],
-    "SAPIEN-USDT": [],
+    "SAPIEN-USDT": [
+      20,
+      30
+    ],
     "SEI-USDT": [],
     "SENT-USDT": [],
     "SFP-USDT": [],
@@ -741,7 +759,10 @@
     "SKL-USDT": [],
     "SKR-USDT": [],
     "SKY-USDT": [],
-    "SKYAI-USDT": [],
+    "SKYAI-USDT": [
+      20,
+      30
+    ],
     "SLP-USDT": [],
     "SLX-USDT": [],
     "SNX-USDT": [],
@@ -774,7 +795,9 @@
     "TAG-USDT": [],
     "TAKE-USDT": [],
     "TAO-USDT": [],
-    "THE-USDT": [],
+    "THE-USDT": [
+      20
+    ],
     "THETA-USDT": [],
     "TIA-USDT": [],
     "TLM-USDT": [],
@@ -829,7 +852,9 @@
     "XLM-USDT": [],
     "XMR-USDT": [],
     "XNY-USDT": [],
-    "XPIN-USDT": [],
+    "XPIN-USDT": [
+      20
+    ],
     "XPL-USDT": [],
     "XRP-USDT": [],
     "XTZ-USDT": [],
@@ -948,6 +973,10 @@
     "PREDICT-USDT": [],
     "ZRO-USDT": [],
     "NCCOXAUCHF2USD-USDT": [],
-    "SPACECOIN-USDT": []
+    "SPACECOIN-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCFXUSD2ILS-USDT": [],
+    "NCFXUSD2RUB-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
