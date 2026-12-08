@@ -815,7 +815,9 @@
       30
     ],
     "RLC-USDT": [],
-    "RLS-USDT": [],
+    "RLS-USDT": [
+      20
+    ],
     "ROBO-USDT": [],
     "RON-USDT": [],
     "ROSE-USDT": [],
@@ -825,7 +827,9 @@
     "RVN-USDT": [],
     "S-USDT": [],
     "SAFE-USDT": [],
-    "SAGA-USDT": [],
+    "SAGA-USDT": [
+      20
+    ],
     "SAHARA-USDT": [],
     "SAND-USDT": [],
     "SANTOS-USDT": [],
