@@ -52,7 +52,9 @@
     ],
     "APEX-USDT": [],
     "API3-USDT": [],
-    "APR-USDT": [],
+    "APR-USDT": [
+      20
+    ],
     "APT-USDT": [],
     "AR-USDT": [],
     "ARB-USDT": [],
@@ -140,7 +142,9 @@
     "CLO-USDT": [
       20
     ],
-    "CNPY-USDT": [],
+    "CNPY-USDT": [
+      20
+    ],
     "COAI-USDT": [],
     "COLLECT-USDT": [],
     "COMP-USDT": [],
@@ -294,7 +298,9 @@
     "LAYER-USDT": [],
     "LDO-USDT": [],
     "LIGHTER-USDT": [],
-    "LINEA-USDT": [],
+    "LINEA-USDT": [
+      20
+    ],
     "LINK-USDT": [],
     "LISTA-USDT": [],
     "LONGXIA-USDT": [],
@@ -496,7 +502,9 @@
     "NCSKFLY2USD-USDT": [],
     "NCSKFN2USD-USDT": [],
     "NCSKFORM2USD-USDT": [],
-    "NCSKFRHC2USD-USDT": [],
+    "NCSKFRHC2USD-USDT": [
+      20
+    ],
     "NCSKFUTU2USD-USDT": [],
     "NCSKFWDI2USD-USDT": [],
     "NCSKGDX2USD-USDT": [],
@@ -767,7 +775,9 @@
     "POL-USDT": [],
     "PONS-USDT": [],
     "POPCAT-USDT": [],
-    "PORTAL-USDT": [],
+    "PORTAL-USDT": [
+      20
+    ],
     "POWER-USDT": [],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
@@ -954,7 +964,10 @@
     "BLUAI-USDT": [],
     "CASHCAT-USDT": [],
     "CC-USDT": [],
-    "DACITYCOIN-USDT": [],
+    "DACITYCOIN-USDT": [
+      20,
+      30
+    ],
     "DASH-USDT": [],
     "EIGEN-USDT": [],
     "ELSA-USDT": [],
@@ -1360,6 +1373,17 @@
     "NCSKXME2USD-USDT": [],
     "NCSKXOP2USD-USDT": [],
     "NCSKXYZ2USD-USDT": [],
-    "NCSKZETA2USD-USDT": []
+    "NCSKZETA2USD-USDT": [],
+    "NCSKCNC2USD-USDT": [],
+    "NCSKCSCL2USD-USDT": [],
+    "NCSKCTAS2USD-USDT": [],
+    "NCSKFSLR2USD-USDT": [],
+    "NCSKSBUX2USD-USDT": [],
+    "NCSKSLB2USD-USDT": [],
+    "NCSKSOXQ2USD-USDT": [],
+    "NCSKSTXX2USD-USDT": [],
+    "NCSKUMAC2USD-USDT": [],
+    "NCSKVCX2USD-USDT": [],
+    "NCSKXRT2USD-USDT": []
   }
 }
