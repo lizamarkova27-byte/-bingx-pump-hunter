@@ -208,7 +208,9 @@
     "FHE-USDT": [],
     "FIDA-USDT": [],
     "FIGHTID-USDT": [],
-    "FIONA-USDT": [],
+    "FIONA-USDT": [
+      20
+    ],
     "FLOAT-USDT": [],
     "FLOCK-USDT": [],
     "FLOKI-USDT": [],
@@ -863,7 +865,9 @@
     "STBL-USDT": [],
     "STEEM-USDT": [],
     "STO-USDT": [],
-    "STONK-USDT": [],
+    "STONK-USDT": [
+      20
+    ],
     "STRK-USDT": [],
     "STX-USDT": [],
     "SUI-USDT": [],
