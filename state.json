@@ -28,7 +28,9 @@
     "AERO-USDT": [],
     "AEVO-USDT": [],
     "AGLD-USDT": [],
-    "AGT-USDT": [],
+    "AGT-USDT": [
+      20
+    ],
     "AIA-USDT": [],
     "AIN-USDT": [],
     "AIO-USDT": [],
@@ -229,7 +231,9 @@
     "GRVT-USDT": [],
     "GTA6-USDT": [],
     "GTC-USDT": [],
-    "GUA-USDT": [],
+    "GUA-USDT": [
+      20
+    ],
     "GUN-USDT": [],
     "GWEI-USDT": [],
     "H-USDT": [
@@ -820,7 +824,10 @@
     "SNX-USDT": [],
     "SOL-USDT": [],
     "SOLV-USDT": [],
-    "SOMI-USDT": [],
+    "SOMI-USDT": [
+      20,
+      30
+    ],
     "SOON-USDT": [],
     "SOPH-USDT": [],
     "SPACECOIN-USDT": [],
@@ -871,7 +878,10 @@
     "TREE-USDT": [],
     "TRIA-USDT": [],
     "TRUMPSOL-USDT": [],
-    "TRUST-USDT": [],
+    "TRUST-USDT": [
+      20,
+      30
+    ],
     "TRUTH-USDT": [],
     "TRX-USDT": [],
     "TST-USDT": [],
@@ -948,7 +958,10 @@
     "GIGGLE-USDT": [],
     "HAEDAL-USDT": [],
     "HANA-USDT": [],
-    "INIT-USDT": [],
+    "INIT-USDT": [
+      20,
+      30
+    ],
     "KMNO-USDT": [],
     "LYN-USDT": [
       20
