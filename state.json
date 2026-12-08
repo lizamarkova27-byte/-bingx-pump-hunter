@@ -43,7 +43,9 @@
     "ANIME-USDT": [],
     "ANKR-USDT": [],
     "ANSEM-USDT": [],
-    "APE-USDT": [],
+    "APE-USDT": [
+      20
+    ],
     "APEX-USDT": [],
     "API3-USDT": [],
     "APR-USDT": [],
@@ -700,7 +702,9 @@
     "NIL-USDT": [],
     "NIUBI-USDT": [],
     "NIULAI-USDT": [],
-    "NMR-USDT": [],
+    "NMR-USDT": [
+      20
+    ],
     "NOMINA-USDT": [],
     "NOT-USDT": [],
     "NULLMASK-USDT": [],
@@ -718,7 +722,8 @@
     "OP-USDT": [],
     "OPENEDEN-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "OPENLEDGER-USDT": [],
     "OPG-USDT": [],
@@ -811,7 +816,10 @@
     "SQD-USDT": [],
     "SSV-USDT": [],
     "STABLE-USDT": [],
-    "STAR-USDT": [],
+    "STAR-USDT": [
+      20,
+      30
+    ],
     "STBL-USDT": [],
     "STEEM-USDT": [],
     "STO-USDT": [],
@@ -944,6 +952,7 @@
     "NCFXUSD2IDR-USDT": [],
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
-    "NCSINIFTYBK2USD-USDT": []
+    "NCSINIFTYBK2USD-USDT": [],
+    "NCFXUSD2ILS-USDT": []
   }
 }
