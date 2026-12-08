@@ -717,7 +717,8 @@
     "ONT-USDT": [],
     "OP-USDT": [],
     "OPENEDEN-USDT": [
-      20
+      20,
+      30
     ],
     "OPENLEDGER-USDT": [],
     "OPG-USDT": [],
@@ -895,7 +896,8 @@
     "ZEST-USDT": [],
     "ZETA-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "ZIL-USDT": [],
     "ZK-USDT": [],
