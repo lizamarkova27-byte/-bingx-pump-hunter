@@ -4,7 +4,9 @@
     "0G-USDT": [],
     "1000000BABYDOGE-USDT": [],
     "1000000MOG-USDT": [],
-    "10000NEX-USDT": [],
+    "10000NEX-USDT": [
+      20
+    ],
     "10000SATS-USDT": [],
     "1000BONK-USDT": [],
     "1000CAT-USDT": [],
@@ -709,7 +711,8 @@
     "NIUBI-USDT": [],
     "NIULAI-USDT": [],
     "NMR-USDT": [
-      20
+      20,
+      30
     ],
     "NOMINA-USDT": [],
     "NOT-USDT": [],
@@ -780,7 +783,9 @@
     "RESOLV-USDT": [],
     "REZ-USDT": [],
     "RIF-USDT": [],
-    "RIVER-USDT": [],
+    "RIVER-USDT": [
+      20
+    ],
     "RLC-USDT": [],
     "RLS-USDT": [],
     "ROBO-USDT": [],
@@ -912,7 +917,9 @@
     "ZEC-USDT": [],
     "ZEN-USDT": [],
     "ZEREBRO-USDT": [],
-    "ZEST-USDT": [],
+    "ZEST-USDT": [
+      20
+    ],
     "ZETA-USDT": [
       20,
       30,
@@ -940,7 +947,9 @@
     "HANA-USDT": [],
     "INIT-USDT": [],
     "KMNO-USDT": [],
-    "LYN-USDT": [],
+    "LYN-USDT": [
+      20
+    ],
     "NCCOALUMINIUM2USD-USDT": [],
     "NCCOLEAD2USD-USDT": [],
     "NCCOXAUINR2USD-USDT": [],
@@ -970,6 +979,7 @@
     "NCFXUSD2ILS-USDT": [],
     "NCCONICKEL2USD-USDT": [],
     "NCFXUSD2RUB-USDT": [],
-    "NCSIGER2USD-USDT": []
+    "NCSIGER2USD-USDT": [],
+    "NCSKDAMD2USD-USDT": []
   }
 }
