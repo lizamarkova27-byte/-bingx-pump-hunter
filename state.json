@@ -886,7 +886,10 @@
     "ZEN-USDT": [],
     "ZEREBRO-USDT": [],
     "ZEST-USDT": [],
-    "ZETA-USDT": [],
+    "ZETA-USDT": [
+      20,
+      30
+    ],
     "ZIL-USDT": [],
     "ZK-USDT": [],
     "ZKC-USDT": [],
@@ -928,6 +931,7 @@
     "VTHO-USDT": [],
     "XDP-USDT": [],
     "XMR-USDT": [],
-    "XNY-USDT": []
+    "XNY-USDT": [],
+    "NCFXUSD2IDR-USDT": []
   }
 }
