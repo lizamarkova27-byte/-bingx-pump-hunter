@@ -157,7 +157,9 @@
     "CYBERLEEK-USDT": [],
     "CYS-USDT": [],
     "DATANETWORK-USDT": [],
-    "DCTY-USDT": [],
+    "DCTY-USDT": [
+      20
+    ],
     "DEEP-USDT": [],
     "DEXE-USDT": [],
     "DGAI-USDT": [],
@@ -228,7 +230,9 @@
     "GUA-USDT": [],
     "GUN-USDT": [],
     "GWEI-USDT": [],
-    "H-USDT": [],
+    "H-USDT": [
+      20
+    ],
     "HAJIMI-USDT": [],
     "HBAR-USDT": [],
     "HEI-USDT": [],
@@ -299,7 +303,9 @@
     "MANA-USDT": [],
     "MANTA-USDT": [],
     "MANTRA-USDT": [],
-    "MARSCOIN-USDT": [],
+    "MARSCOIN-USDT": [
+      20
+    ],
     "MASK-USDT": [],
     "MAV-USDT": [],
     "MAVIA-USDT": [],
@@ -818,7 +824,8 @@
     "STABLE-USDT": [],
     "STAR-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "STBL-USDT": [],
     "STEEM-USDT": [],
@@ -838,7 +845,11 @@
     "TAC-USDT": [],
     "TAG-USDT": [],
     "TAIKO-USDT": [],
-    "TAKE-USDT": [],
+    "TAKE-USDT": [
+      20,
+      30,
+      50
+    ],
     "TAO-USDT": [],
     "THE-USDT": [],
     "THETA-USDT": [],
@@ -905,7 +916,8 @@
     "ZETA-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "ZIL-USDT": [],
     "ZK-USDT": [],
@@ -948,11 +960,16 @@
     "VTHO-USDT": [],
     "XDP-USDT": [],
     "XMR-USDT": [],
-    "XNY-USDT": [],
+    "XNY-USDT": [
+      20
+    ],
     "NCFXUSD2IDR-USDT": [],
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
-    "NCFXUSD2ILS-USDT": []
+    "NCFXUSD2ILS-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCFXUSD2RUB-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
