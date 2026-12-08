@@ -140,7 +140,9 @@
     "CORE-USDT": [],
     "COTI-USDT": [],
     "COW-USDT": [],
-    "CP-USDT": [],
+    "CP-USDT": [
+      20
+    ],
     "CRO-USDT": [],
     "CROSS-USDT": [],
     "CRV-USDT": [],
@@ -714,7 +716,9 @@
     "ONG-USDT": [],
     "ONT-USDT": [],
     "OP-USDT": [],
-    "OPENEDEN-USDT": [],
+    "OPENEDEN-USDT": [
+      20
+    ],
     "OPENLEDGER-USDT": [],
     "OPG-USDT": [],
     "OPN-USDT": [],
@@ -936,6 +940,8 @@
     "XMR-USDT": [],
     "XNY-USDT": [],
     "NCFXUSD2IDR-USDT": [],
-    "NCFXUSD2INR-USDT": []
+    "NCFXUSD2INR-USDT": [],
+    "NCSINIFTY52USD-USDT": [],
+    "NCSINIFTYBK2USD-USDT": []
   }
 }
