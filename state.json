@@ -695,7 +695,9 @@
     "NCSKUNH2USD-USDT": [],
     "NCSKURNM2USD-USDT": [],
     "NCSKUSAR2USD-USDT": [],
-    "NCSKUSDE2USD-USDT": [],
+    "NCSKUSDE2USD-USDT": [
+      20
+    ],
     "NCSKUSO2USD-USDT": [],
     "NCSKUVXY2USD-USDT": [],
     "NCSKV2USD-USDT": [],
