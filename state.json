@@ -237,7 +237,10 @@
     "HUMA-USDT": [],
     "HYPE-USDT": [],
     "HYPERLANE-USDT": [],
-    "ICEBERG-USDT": [],
+    "ICEBERG-USDT": [
+      20,
+      30
+    ],
     "ICNT-USDT": [],
     "ICP-USDT": [],
     "ID-USDT": [],
@@ -932,6 +935,7 @@
     "XDP-USDT": [],
     "XMR-USDT": [],
     "XNY-USDT": [],
-    "NCFXUSD2IDR-USDT": []
+    "NCFXUSD2IDR-USDT": [],
+    "NCFXUSD2INR-USDT": []
   }
 }
