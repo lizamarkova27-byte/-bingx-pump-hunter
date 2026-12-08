@@ -188,7 +188,9 @@
     "EDGEX-USDT": [],
     "EDU-USDT": [],
     "EGLD-USDT": [],
-    "ENA-USDT": [],
+    "ENA-USDT": [
+      20
+    ],
     "ENJ-USDT": [],
     "ENS-USDT": [],
     "ENSO-USDT": [],
