@@ -776,7 +776,9 @@
     "PONS-USDT": [],
     "POPCAT-USDT": [],
     "PORTAL-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "POWER-USDT": [],
     "POWR-USDT": [],
@@ -821,7 +823,10 @@
     "SAHARA-USDT": [],
     "SAND-USDT": [],
     "SANTOS-USDT": [],
-    "SAPIEN-USDT": [],
+    "SAPIEN-USDT": [
+      20,
+      30
+    ],
     "SEI-USDT": [],
     "SENT-USDT": [],
     "SFP-USDT": [],
@@ -1003,7 +1008,8 @@
     "XDP-USDT": [],
     "XMR-USDT": [],
     "XNY-USDT": [
-      20
+      20,
+      30
     ],
     "NCFXUSD2IDR-USDT": [],
     "NCFXUSD2INR-USDT": [],
@@ -1248,7 +1254,9 @@
     "NCSKNUGTUSDT-USDT": [],
     "NCSKNVS2USD-USDT": [],
     "NCSKOIH2USD-USDT": [],
-    "NCSKOKTG2USD-USDT": [],
+    "NCSKOKTG2USD-USDT": [
+      20
+    ],
     "NCSKONON2USD-USDT": [],
     "NCSKOPEN2USD-USDT": [],
     "NCSKORCX2USD-USDT": [],
