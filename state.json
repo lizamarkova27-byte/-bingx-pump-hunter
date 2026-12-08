@@ -292,7 +292,9 @@
     "LINK-USDT": [],
     "LISTA-USDT": [],
     "LONGXIA-USDT": [],
-    "LPT-USDT": [],
+    "LPT-USDT": [
+      20
+    ],
     "LQTY-USDT": [],
     "LSK-USDT": [],
     "LTC-USDT": [],
@@ -784,7 +786,8 @@
     "REZ-USDT": [],
     "RIF-USDT": [],
     "RIVER-USDT": [
-      20
+      20,
+      30
     ],
     "RLC-USDT": [],
     "RLS-USDT": [],
