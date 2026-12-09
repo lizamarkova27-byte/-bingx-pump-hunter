@@ -181,7 +181,9 @@
     "EUL-USDT": [],
     "FARTCOIN-USDT": [],
     "FET-USDT": [],
-    "FF-USDT": [],
+    "FF-USDT": [
+      20
+    ],
     "FHE-USDT": [],
     "FIDA-USDT": [],
     "FIGHTID-USDT": [],
@@ -750,7 +752,9 @@
     "SKL-USDT": [],
     "SKR-USDT": [],
     "SKY-USDT": [],
-    "SKYAI-USDT": [],
+    "SKYAI-USDT": [
+      20
+    ],
     "SLP-USDT": [],
     "SNX-USDT": [],
     "SOL-USDT": [],
@@ -945,6 +949,8 @@
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
     "NCSKXBI2USD-USDT": [],
-    "ALM-USDT": []
+    "ALM-USDT": [],
+    "NCFXUSD2ILS-USDT": [],
+    "NCFXUSD2RUB-USDT": []
   }
 }
