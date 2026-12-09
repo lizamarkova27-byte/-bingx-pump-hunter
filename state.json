@@ -791,7 +791,9 @@
     "TREE-USDT": [],
     "TRIA-USDT": [],
     "TRUMPSOL-USDT": [],
-    "TRUST-USDT": [],
+    "TRUST-USDT": [
+      20
+    ],
     "TRUTH-USDT": [],
     "TRX-USDT": [],
     "TST-USDT": [],
@@ -843,7 +845,8 @@
     "ZEREBRO-USDT": [],
     "ZEST-USDT": [],
     "ZETA-USDT": [
-      20
+      20,
+      30
     ],
     "ZIL-USDT": [],
     "ZK-USDT": [],
@@ -912,7 +915,9 @@
     "NCSKSMCI2USD-USDT": [],
     "NCSKTSMU2USD-USDT": [],
     "OP-USDT": [],
-    "OPENEDEN-USDT": [],
+    "OPENEDEN-USDT": [
+      20
+    ],
     "OPENLEDGER-USDT": [],
     "PIEVERSE-USDT": [],
     "PLAYSOUT-USDT": [],
@@ -928,6 +933,12 @@
     "UB-USDT": [],
     "US-USDT": [],
     "USELESS-USDT": [],
-    "VANA-USDT": []
+    "VANA-USDT": [],
+    "NCCOLEAD2USD-USDT": [],
+    "NCFXUSD2IDR-USDT": [],
+    "NCFXUSD2INR-USDT": [],
+    "NCSINIFTY52USD-USDT": [],
+    "NCSINIFTYBK2USD-USDT": [],
+    "NCSKXBI2USD-USDT": []
   }
 }
