@@ -257,7 +257,12 @@
     "IO-USDT": [],
     "IOST-USDT": [],
     "IOTA-USDT": [],
-    "IOTX-USDT": [],
+    "IOTX-USDT": [
+      20,
+      30,
+      50,
+      100
+    ],
     "IRYS-USDT": [],
     "JACKET-USDT": [],
     "JASMY-USDT": [],
@@ -842,7 +847,8 @@
     "WAXP-USDT": [],
     "WCT-USDT": [],
     "WET-USDT": [
-      20
+      20,
+      30
     ],
     "WIF-USDT": [],
     "WLD-USDT": [],
@@ -974,6 +980,7 @@
     "NCFXUSD2RUB-USDT": [],
     "CLAWDE-USDT": [],
     "NCCONICKEL2USD-USDT": [],
-    "NCSIGER2USD-USDT": []
+    "NCSIGER2USD-USDT": [],
+    "STRN-USDT": []
   }
 }
