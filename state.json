@@ -39,7 +39,8 @@
     "ALGO-USDT": [],
     "ALICE-USDT": [],
     "ALLO-USDT": [
-      20
+      20,
+      30
     ],
     "ALPINE-USDT": [],
     "ALT-USDT": [],
@@ -108,7 +109,9 @@
     "BTR-USDT": [],
     "C-USDT": [],
     "CAKE-USDT": [],
-    "CAP-USDT": [],
+    "CAP-USDT": [
+      20
+    ],
     "CARV-USDT": [],
     "CASHCAT-USDT": [],
     "CATI-USDT": [],
@@ -430,7 +433,9 @@
     "NCSKBITO2USD-USDT": [],
     "NCSKBKNG2USD-USDT": [],
     "NCSKBMNR2USD-USDT": [],
-    "NCSKBMNU2USD-USDT": [],
+    "NCSKBMNU2USD-USDT": [
+      20
+    ],
     "NCSKBNC2USD-USDT": [],
     "NCSKBOT2USD-USDT": [],
     "NCSKBRKB2USD-USDT": [],
@@ -447,7 +452,9 @@
     "NCSKCLSK2USD-USDT": [],
     "NCSKCOHR2USD-USDT": [],
     "NCSKCOIN2USD-USDT": [],
-    "NCSKCONL2USD-USDT": [],
+    "NCSKCONL2USD-USDT": [
+      20
+    ],
     "NCSKCORZ2USD-USDT": [],
     "NCSKCOST2USD-USDT": [],
     "NCSKCRCL2USD-USDT": [],
@@ -541,10 +548,14 @@
     "NCSKMSFT2USD-USDT": [],
     "NCSKMSFU2USD-USDT": [],
     "NCSKMSTR2USD-USDT": [],
-    "NCSKMSTU2USD-USDT": [],
+    "NCSKMSTU2USD-USDT": [
+      20
+    ],
     "NCSKMU2USD-USDT": [],
     "NCSKMURATA2USD-USDT": [],
-    "NCSKMUU2USD-USDT": [],
+    "NCSKMUU2USD-USDT": [
+      20
+    ],
     "NCSKMVLL2USD-USDT": [],
     "NCSKMXL2USD-USDT": [],
     "NCSKNAVER2USD-USDT": [],
@@ -696,7 +707,9 @@
     "NMR-USDT": [],
     "NOMINA-USDT": [],
     "NOT-USDT": [],
-    "NULLMASK-USDT": [],
+    "NULLMASK-USDT": [
+      20
+    ],
     "NXPC-USDT": [],
     "O-USDT": [],
     "OFC-USDT": [],
@@ -1342,6 +1355,24 @@
     "NCSKXME2USD-USDT": [],
     "NCSKXOP2USD-USDT": [],
     "NCSKXRT2USD-USDT": [],
-    "NCSKXYZ2USD-USDT": []
+    "NCSKXYZ2USD-USDT": [],
+    "NCSKADP2USD-USDT": [],
+    "NCSKADSK2USD-USDT": [],
+    "NCSKAUR2USD-USDT": [],
+    "NCSKBATL2USD-USDT": [],
+    "NCSKBULL2USD-USDT": [],
+    "NCSKDLR2USD-USDT": [],
+    "NCSKDLTR2USD-USDT": [],
+    "NCSKDNN2USD-USDT": [],
+    "NCSKEOG2USD-USDT": [],
+    "NCSKFXI2USD-USDT": [],
+    "NCSKGD2USD-USDT": [],
+    "NCSKHUM2USD-USDT": [],
+    "NCSKLEU2USD-USDT": [],
+    "NCSKMRNX2USD-USDT": [],
+    "NCSKNASA2USD-USDT": [],
+    "NCSKPL2USD-USDT": [],
+    "NCSKROP2USD-USDT": [],
+    "NCSKWULF2USD-USDT": []
   }
 }
