@@ -26,7 +26,9 @@
     "AERO-USDT": [],
     "AEVO-USDT": [],
     "AGLD-USDT": [],
-    "AGT-USDT": [],
+    "AGT-USDT": [
+      20
+    ],
     "AIA-USDT": [],
     "AIN-USDT": [],
     "AIO-USDT": [],
@@ -253,7 +255,10 @@
     "JUP-USDT": [],
     "KAIA-USDT": [],
     "KAS-USDT": [],
-    "KAT-USDT": [],
+    "KAT-USDT": [
+      20,
+      30
+    ],
     "KAVA-USDT": [],
     "KERNEL-USDT": [],
     "KGEN-USDT": [],
@@ -939,6 +944,7 @@
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
-    "NCSKXBI2USD-USDT": []
+    "NCSKXBI2USD-USDT": [],
+    "ALM-USDT": []
   }
 }
