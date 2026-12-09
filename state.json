@@ -644,7 +644,9 @@
     "NCSKSOFI2USD-USDT": [],
     "NCSKSOFTBANK2JPY-USDT": [],
     "NCSKSONY2USD-USDT": [],
-    "NCSKSOXL2USD-USDT": [],
+    "NCSKSOXL2USD-USDT": [
+      20
+    ],
     "NCSKSOXS12USD-USDT": [],
     "NCSKSOXX2USD-USDT": [],
     "NCSKSPCH2USD-USDT": [],
@@ -757,7 +759,8 @@
     "POL-USDT": [],
     "POLYX-USDT": [],
     "PONS-USDT": [
-      20
+      20,
+      30
     ],
     "POPCAT-USDT": [],
     "PORTAL-USDT": [],
@@ -824,14 +827,18 @@
     "SPK-USDT": [],
     "SPORTFUN-USDT": [],
     "SPX-USDT": [],
-    "SQD-USDT": [],
+    "SQD-USDT": [
+      20
+    ],
     "SSV-USDT": [],
     "STABLE-USDT": [],
     "STAR-USDT": [],
     "STBL-USDT": [],
     "STEEM-USDT": [],
     "STO-USDT": [],
-    "STONK-USDT": [],
+    "STONK-USDT": [
+      20
+    ],
     "STX-USDT": [],
     "SUI-USDT": [],
     "SUPER-USDT": [],
@@ -876,7 +883,9 @@
     "VET-USDT": [],
     "VIRTUAL-USDT": [],
     "VRAX-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "VTHO-USDT": [],
     "VVV-USDT": [],
@@ -906,7 +915,9 @@
     "XPL-USDT": [],
     "XRP-USDT": [],
     "XTZ-USDT": [],
-    "XVG-USDT": [],
+    "XVG-USDT": [
+      20
+    ],
     "YB-USDT": [],
     "YFI-USDT": [],
     "YGG-USDT": [],
@@ -1017,7 +1028,9 @@
     "ALM-USDT": [],
     "NCFXUSD2ILS-USDT": [],
     "NCFXUSD2RUB-USDT": [],
-    "CLAWDE-USDT": [],
+    "CLAWDE-USDT": [
+      20
+    ],
     "NCCONICKEL2USD-USDT": [],
     "NCSIGER2USD-USDT": [],
     "STRN-USDT": [],
