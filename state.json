@@ -144,7 +144,10 @@
     "CVX-USDT": [],
     "CYBER-USDT": [],
     "CYBERLEEK-USDT": [],
-    "DACITYCOIN-USDT": [],
+    "DACITYCOIN-USDT": [
+      20,
+      30
+    ],
     "DASH-USDT": [],
     "DATANETWORK-USDT": [],
     "DCTY-USDT": [],
@@ -185,8 +188,12 @@
       20
     ],
     "FHE-USDT": [],
-    "FIDA-USDT": [],
-    "FIGHTID-USDT": [],
+    "FIDA-USDT": [
+      20
+    ],
+    "FIGHTID-USDT": [
+      20
+    ],
     "FIL-USDT": [],
     "FIONA-USDT": [],
     "FLOAT-USDT": [],
@@ -224,7 +231,9 @@
     "HAJIMI-USDT": [],
     "HANA-USDT": [],
     "HBAR-USDT": [],
-    "HEI-USDT": [],
+    "HEI-USDT": [
+      20
+    ],
     "HEMI-USDT": [],
     "HIVE-USDT": [],
     "HMSTR-USDT": [],
@@ -951,6 +960,9 @@
     "NCSKXBI2USD-USDT": [],
     "ALM-USDT": [],
     "NCFXUSD2ILS-USDT": [],
-    "NCFXUSD2RUB-USDT": []
+    "NCFXUSD2RUB-USDT": [],
+    "CLAWDE-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
