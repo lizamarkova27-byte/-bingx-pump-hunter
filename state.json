@@ -146,7 +146,8 @@
     "CYBERLEEK-USDT": [],
     "DACITYCOIN-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "DASH-USDT": [],
     "DATANETWORK-USDT": [],
@@ -291,7 +292,9 @@
     "LUMIA-USDT": [],
     "LUNA-USDT": [],
     "LUNC-USDT": [],
-    "LYN-USDT": [],
+    "LYN-USDT": [
+      20
+    ],
     "M-USDT": [],
     "MAGIC-USDT": [],
     "MAGMA-USDT": [],
@@ -675,7 +678,11 @@
     "NES-USDT": [],
     "NIGHT-USDT": [],
     "NIL-USDT": [],
-    "NIUBI-USDT": [],
+    "NIUBI-USDT": [
+      20,
+      30,
+      50
+    ],
     "NIULAI-USDT": [],
     "NMR-USDT": [],
     "NOMINA-USDT": [],
@@ -834,7 +841,9 @@
     "WAVES-USDT": [],
     "WAXP-USDT": [],
     "WCT-USDT": [],
-    "WET-USDT": [],
+    "WET-USDT": [
+      20
+    ],
     "WIF-USDT": [],
     "WLD-USDT": [],
     "WLFI-USDT": [],
@@ -934,7 +943,9 @@
     "NCSKTSMU2USD-USDT": [],
     "OP-USDT": [],
     "OPENEDEN-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "OPENLEDGER-USDT": [],
     "PIEVERSE-USDT": [],
