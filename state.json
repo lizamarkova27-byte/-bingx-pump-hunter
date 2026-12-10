@@ -47,7 +47,9 @@
     "ANSEM-USDT": [],
     "APE-USDT": [],
     "APEX-USDT": [],
-    "API3-USDT": [],
+    "API3-USDT": [
+      20
+    ],
     "APR-USDT": [],
     "APT-USDT": [],
     "AR-USDT": [],
@@ -854,7 +856,11 @@
     "TWT-USDT": [],
     "UAI-USDT": [],
     "UB-USDT": [],
-    "UMA-USDT": [],
+    "UMA-USDT": [
+      20,
+      30,
+      50
+    ],
     "US-USDT": [],
     "USUAL-USDT": [],
     "VANA-USDT": [],
@@ -952,6 +958,7 @@
     "ROBO-USDT": [],
     "NCFXUSD2ILS-USDT": [],
     "NCCONICKEL2USD-USDT": [],
-    "NCFXUSD2RUB-USDT": []
+    "NCFXUSD2RUB-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
