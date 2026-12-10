@@ -704,7 +704,9 @@
     "NIUBI-USDT": [],
     "NIULAI-USDT": [],
     "NMR-USDT": [],
-    "NOMINA-USDT": [],
+    "NOMINA-USDT": [
+      20
+    ],
     "NOT-USDT": [],
     "NULLMASK-USDT": [],
     "NXPC-USDT": [],
@@ -719,7 +721,10 @@
     "ONG-USDT": [],
     "ONT-USDT": [],
     "OP-USDT": [],
-    "OPENEDEN-USDT": [],
+    "OPENEDEN-USDT": [
+      20,
+      30
+    ],
     "OPENLEDGER-USDT": [],
     "OPG-USDT": [],
     "OPN-USDT": [],
@@ -940,6 +945,7 @@
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
-    "ROBO-USDT": []
+    "ROBO-USDT": [],
+    "NCFXUSD2ILS-USDT": []
   }
 }
