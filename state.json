@@ -790,7 +790,9 @@
     "SAHARA-USDT": [],
     "SAND-USDT": [],
     "SANTOS-USDT": [],
-    "SAPIEN-USDT": [],
+    "SAPIEN-USDT": [
+      20
+    ],
     "SEI-USDT": [],
     "SENT-USDT": [],
     "SFP-USDT": [],
@@ -875,7 +877,9 @@
     "WAVES-USDT": [
       20
     ],
-    "WAXP-USDT": [],
+    "WAXP-USDT": [
+      20
+    ],
     "WCT-USDT": [],
     "WIF-USDT": [],
     "WLFI-USDT": [],
