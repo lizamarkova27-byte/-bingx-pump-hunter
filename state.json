@@ -683,7 +683,9 @@
     "NCSKUSAR2USD-USDT": [],
     "NCSKUSDE2USD-USDT": [],
     "NCSKUSO2USD-USDT": [],
-    "NCSKUVXY2USD-USDT": [],
+    "NCSKUVXY2USD-USDT": [
+      20
+    ],
     "NCSKV2USD-USDT": [],
     "NCSKVICR2USD-USDT": [],
     "NCSKVIST2USD-USDT": [],
@@ -816,7 +818,9 @@
     ],
     "SIGN-USDT": [],
     "SIREN-USDT": [],
-    "SKL-USDT": [],
+    "SKL-USDT": [
+      20
+    ],
     "SKR-USDT": [],
     "SKY-USDT": [],
     "SLX-USDT": [],
@@ -903,7 +907,8 @@
     "WIF-USDT": [],
     "WLFI-USDT": [],
     "WOO-USDT": [
-      20
+      20,
+      30
     ],
     "XAI-USDT": [],
     "XAN-USDT": [],
@@ -1302,7 +1307,9 @@
     "NCSKUSD2USD-USDT": [],
     "NCSKUSHY2USD-USDT": [],
     "NCSKUUUU2USD-USDT": [],
-    "NCSKUVIX2USD-USDT": [],
+    "NCSKUVIX2USD-USDT": [
+      20
+    ],
     "NCSKVALE2USD-USDT": [],
     "NCSKVCX2USD-USDT": [],
     "NCSKVEEV2USD-USDT": [],
@@ -1356,6 +1363,7 @@
     "NCSKSBUX2USD-USDT": [],
     "NCSKSWKS2USD-USDT": [],
     "NCSKT2USD-USDT": [],
-    "NCSKTNA2USD-USDT": []
+    "NCSKTNA2USD-USDT": [],
+    "NCSKSTXX2USD-USDT": []
   }
 }
