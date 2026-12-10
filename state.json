@@ -638,7 +638,9 @@
     "NCSKSMR2USD-USDT": [],
     "NCSKSMTC2USD-USDT": [],
     "NCSKSNDK2USD-USDT": [],
-    "NCSKSNDQ2USD-USDT": [],
+    "NCSKSNDQ2USD-USDT": [
+      20
+    ],
     "NCSKSNOW2USD-USDT": [],
     "NCSKSNPS2USD-USDT": [],
     "NCSKSNXX2USD-USDT": [],
@@ -646,7 +648,9 @@
     "NCSKSOFTBANK2JPY-USDT": [],
     "NCSKSONY2USD-USDT": [],
     "NCSKSOXL2USD-USDT": [],
-    "NCSKSOXS12USD-USDT": [],
+    "NCSKSOXS12USD-USDT": [
+      20
+    ],
     "NCSKSOXX2USD-USDT": [],
     "NCSKSPCH2USD-USDT": [],
     "NCSKSPCX2USD-USDT": [],
@@ -713,7 +717,9 @@
     "NEAR-USDT": [],
     "NEIROCTO-USDT": [],
     "NEO-USDT": [],
-    "NES-USDT": [],
+    "NES-USDT": [
+      20
+    ],
     "NIGHT-USDT": [],
     "NIL-USDT": [],
     "NIUBI-USDT": [
