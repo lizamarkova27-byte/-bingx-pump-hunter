@@ -810,7 +810,9 @@
     "STO-USDT": [],
     "STONK-USDT": [],
     "STRK-USDT": [],
-    "STRN-USDT": [],
+    "STRN-USDT": [
+      20
+    ],
     "SUI-USDT": [],
     "SUN-USDT": [],
     "SUPER-USDT": [],
@@ -933,6 +935,11 @@
     "WLD-USDT": [],
     "WOTAMALAILE-USDT": [],
     "ZBT-USDT": [],
-    "ZEN-USDT": []
+    "ZEN-USDT": [],
+    "NCCOXAUINR2USD-USDT": [],
+    "NCFXUSD2INR-USDT": [],
+    "NCSINIFTY52USD-USDT": [],
+    "NCSINIFTYBK2USD-USDT": [],
+    "ROBO-USDT": []
   }
 }
