@@ -107,7 +107,9 @@
     "BSV-USDT": [],
     "BTC-USDT": [],
     "BTR-USDT": [],
-    "BTW-USDT": [],
+    "BTW-USDT": [
+      20
+    ],
     "BULLA-USDT": [],
     "C-USDT": [],
     "CAKE-USDT": [],
@@ -864,7 +866,9 @@
     "VVV-USDT": [],
     "W-USDT": [],
     "WAL-USDT": [],
-    "WAVES-USDT": [],
+    "WAVES-USDT": [
+      20
+    ],
     "WAXP-USDT": [],
     "WCT-USDT": [],
     "WIF-USDT": [],
@@ -946,6 +950,8 @@
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
     "ROBO-USDT": [],
-    "NCFXUSD2ILS-USDT": []
+    "NCFXUSD2ILS-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCFXUSD2RUB-USDT": []
   }
 }
