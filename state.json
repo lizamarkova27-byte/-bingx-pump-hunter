@@ -103,7 +103,9 @@
     "BSV-USDT": [],
     "BTC-USDT": [],
     "BTR-USDT": [],
-    "BTW-USDT": [],
+    "BTW-USDT": [
+      20
+    ],
     "BULLA-USDT": [],
     "C-USDT": [],
     "CAKE-USDT": [],
@@ -805,7 +807,9 @@
     "SYRUP-USDT": [],
     "TA-USDT": [],
     "TAC-USDT": [],
-    "TAG-USDT": [],
+    "TAG-USDT": [
+      20
+    ],
     "TAIKO-USDT": [],
     "TAKE-USDT": [],
     "TAO-USDT": [],
@@ -930,6 +934,13 @@
     "SOMI-USDT": [],
     "STRN-USDT": [],
     "TRADOOR-USDT": [],
-    "TREE-USDT": []
+    "TREE-USDT": [],
+    "ETCHY-USDT": [],
+    "NCFXUSD2INR-USDT": [],
+    "NCSINIFTY52USD-USDT": [],
+    "NCSINIFTYBK2USD-USDT": [],
+    "NCSKAMGN2USD-USDT": [],
+    "RAVE-USDT": [],
+    "TWO-USDT": []
   }
 }
