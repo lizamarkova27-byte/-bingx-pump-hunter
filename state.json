@@ -359,7 +359,8 @@
     "MTL-USDT": [],
     "MUBARAK-USDT": [],
     "MYX-USDT": [
-      20
+      20,
+      30
     ],
     "NAIWA-USDT": [],
     "NAORIS-USDT": [],
@@ -1385,6 +1386,17 @@
     "NCSKXOP2USD-USDT": [],
     "NCSKXRT2USD-USDT": [],
     "NCSKXYZ2USD-USDT": [],
-    "NCSKZETA2USD-USDT": []
+    "NCSKZETA2USD-USDT": [],
+    "NCSKARGT2USD-USDT": [],
+    "NCSKCRWL2USD-USDT": [],
+    "NCSKFRMI2USD-USDT": [],
+    "NCSKFRVO2USD-USDT": [],
+    "NCSKIJR2USD-USDT": [],
+    "NCSKMGM2USD-USDT": [],
+    "NCSKMRNX2USD-USDT": [],
+    "NCSKSOXQ2USD-USDT": [],
+    "NCSKSTXX2USD-USDT": [],
+    "NCSKTCOM2USD-USDT": [],
+    "NCSKXLY2USD-USDT": []
   }
 }
