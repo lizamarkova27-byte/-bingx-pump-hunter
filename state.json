@@ -8,7 +8,9 @@
     "10000SATS-USDT": [],
     "1000BONK-USDT": [],
     "1000CAT-USDT": [],
-    "1000CHEEMS-USDT": [],
+    "1000CHEEMS-USDT": [
+      20
+    ],
     "1000PEPE-USDT": [],
     "1000SHIB-USDT": [],
     "1000XEC-USDT": [],
