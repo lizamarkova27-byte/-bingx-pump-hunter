@@ -59,7 +59,9 @@
     "AT-USDT": [
       20,
       30,
-      50
+      50,
+      100,
+      150
     ],
     "ATH-USDT": [],
     "ATOM-USDT": [],
@@ -192,7 +194,9 @@
     "FET-USDT": [],
     "FF-USDT": [],
     "FIDA-USDT": [],
-    "FIGHTID-USDT": [],
+    "FIGHTID-USDT": [
+      20
+    ],
     "FIL-USDT": [],
     "FIONA-USDT": [],
     "FLOAT-USDT": [],
@@ -823,7 +827,8 @@
     "TAC-USDT": [],
     "TAG-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "TAIKO-USDT": [],
     "TAKE-USDT": [],
@@ -957,6 +962,7 @@
     "NCSKAMGN2USD-USDT": [],
     "RAVE-USDT": [],
     "TWO-USDT": [],
-    "NCFXUSD2ILS-USDT": []
+    "NCFXUSD2ILS-USDT": [],
+    "NCFXUSD2RUB-USDT": []
   }
 }
