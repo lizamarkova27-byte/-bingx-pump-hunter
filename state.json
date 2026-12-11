@@ -56,7 +56,11 @@
     "ARKM-USDT": [],
     "ARX-USDT": [],
     "ASTR-USDT": [],
-    "AT-USDT": [],
+    "AT-USDT": [
+      20,
+      30,
+      50
+    ],
     "ATH-USDT": [],
     "ATOM-USDT": [],
     "AUCTION-USDT": [],
@@ -104,7 +108,8 @@
     "BTC-USDT": [],
     "BTR-USDT": [],
     "BTW-USDT": [
-      20
+      20,
+      30
     ],
     "BULLA-USDT": [],
     "C-USDT": [],
@@ -177,7 +182,11 @@
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
     "EUL-USDT": [],
-    "EVAA-USDT": [],
+    "EVAA-USDT": [
+      20,
+      30,
+      50
+    ],
     "F-USDT": [],
     "FARTCOIN-USDT": [],
     "FET-USDT": [],
@@ -225,7 +234,9 @@
     "HAEDAL-USDT": [],
     "HANA-USDT": [],
     "HEI-USDT": [],
-    "HEMI-USDT": [],
+    "HEMI-USDT": [
+      20
+    ],
     "HIVE-USDT": [],
     "HMSTR-USDT": [],
     "HOLO-USDT": [],
@@ -726,7 +737,10 @@
     "POLYX-USDT": [],
     "PONS-USDT": [],
     "POPCAT-USDT": [],
-    "PORTAL-USDT": [],
+    "PORTAL-USDT": [
+      20,
+      30
+    ],
     "POWER-USDT": [],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
@@ -808,7 +822,8 @@
     "TA-USDT": [],
     "TAC-USDT": [],
     "TAG-USDT": [
-      20
+      20,
+      30
     ],
     "TAIKO-USDT": [],
     "TAKE-USDT": [],
@@ -941,6 +956,7 @@
     "NCSINIFTYBK2USD-USDT": [],
     "NCSKAMGN2USD-USDT": [],
     "RAVE-USDT": [],
-    "TWO-USDT": []
+    "TWO-USDT": [],
+    "NCFXUSD2ILS-USDT": []
   }
 }
