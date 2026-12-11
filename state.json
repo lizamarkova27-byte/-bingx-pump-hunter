@@ -61,7 +61,8 @@
       30,
       50,
       100,
-      150
+      150,
+      200
     ],
     "ATH-USDT": [],
     "ATOM-USDT": [],
@@ -76,10 +77,18 @@
     "AXS-USDT": [],
     "B-USDT": [],
     "B2-USDT": [],
-    "BABY-USDT": [],
+    "BABY-USDT": [
+      20,
+      30,
+      50
+    ],
     "BANANA-USDT": [],
     "BANK-USDT": [],
-    "BARD-USDT": [],
+    "BARD-USDT": [
+      20,
+      30,
+      50
+    ],
     "BAS-USDT": [],
     "BASED-USDT": [],
     "BAT-USDT": [],
@@ -111,7 +120,8 @@
     "BTR-USDT": [],
     "BTW-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "BULLA-USDT": [],
     "C-USDT": [],
@@ -198,7 +208,10 @@
       20
     ],
     "FIL-USDT": [],
-    "FIONA-USDT": [],
+    "FIONA-USDT": [
+      20,
+      30
+    ],
     "FLOAT-USDT": [],
     "FLOCK-USDT": [],
     "FLOKI-USDT": [],
@@ -295,7 +308,9 @@
     "LPT-USDT": [],
     "LSK-USDT": [],
     "LTC-USDT": [],
-    "LUMIA-USDT": [],
+    "LUMIA-USDT": [
+      20
+    ],
     "LUNC-USDT": [],
     "LYN-USDT": [],
     "M-USDT": [],
@@ -963,6 +978,9 @@
     "RAVE-USDT": [],
     "TWO-USDT": [],
     "NCFXUSD2ILS-USDT": [],
-    "NCFXUSD2RUB-USDT": []
+    "NCFXUSD2RUB-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCSIGER2USD-USDT": [],
+    "XTEN-USDT": []
   }
 }
