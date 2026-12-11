@@ -104,7 +104,9 @@
     "BIRB-USDT": [],
     "BITLIGHT-USDT": [],
     "BLEND-USDT": [],
-    "BLUAI-USDT": [],
+    "BLUAI-USDT": [
+      20
+    ],
     "BLUR-USDT": [],
     "BNB-USDT": [],
     "BNLIFE-USDT": [],
@@ -745,7 +747,11 @@
     "PENGU-USDT": [],
     "PEOPLE-USDT": [],
     "PHA-USDT": [],
-    "PHAROS-USDT": [],
+    "PHAROS-USDT": [
+      20,
+      30,
+      50
+    ],
     "PI-USDT": [],
     "PIEVERSE-USDT": [],
     "PIPPIN-USDT": [],
@@ -760,7 +766,10 @@
       20,
       30
     ],
-    "POWER-USDT": [],
+    "POWER-USDT": [
+      20,
+      30
+    ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
     "PRIORS-USDT": [],
@@ -889,7 +898,9 @@
     "WIF-USDT": [],
     "WLD-USDT": [],
     "WLFI-USDT": [],
-    "WOO-USDT": [],
+    "WOO-USDT": [
+      20
+    ],
     "WOTAMALAILE-USDT": [],
     "XAI-USDT": [],
     "XAN-USDT": [],
