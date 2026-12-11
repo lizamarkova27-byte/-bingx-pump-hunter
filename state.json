@@ -280,7 +280,11 @@
     "IOTA-USDT": [],
     "IOTX-USDT": [],
     "IRYS-USDT": [],
-    "JACKET-USDT": [],
+    "JACKET-USDT": [
+      20,
+      30,
+      50
+    ],
     "JASMY-USDT": [],
     "JCT-USDT": [],
     "JST-USDT": [],
@@ -321,7 +325,9 @@
     "MANA-USDT": [],
     "MANTA-USDT": [],
     "MANTRA-USDT": [],
-    "MARSCOIN-USDT": [],
+    "MARSCOIN-USDT": [
+      20
+    ],
     "MASK-USDT": [],
     "MAV-USDT": [],
     "MAVIA-USDT": [],
@@ -771,7 +777,9 @@
       30
     ],
     "POWR-USDT": [],
-    "PREDICT-USDT": [],
+    "PREDICT-USDT": [
+      20
+    ],
     "PRIORS-USDT": [],
     "PRL-USDT": [],
     "PROM-USDT": [],
@@ -817,7 +825,9 @@
     "SKL-USDT": [],
     "SKR-USDT": [],
     "SKY-USDT": [],
-    "SKYAI-USDT": [],
+    "SKYAI-USDT": [
+      20
+    ],
     "SLP-USDT": [],
     "SLX-USDT": [],
     "SNX-USDT": [],
