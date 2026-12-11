@@ -317,7 +317,9 @@
     "LINEA-USDT": [],
     "LINK-USDT": [],
     "LISTA-USDT": [],
-    "LONGXIA-USDT": [],
+    "LONGXIA-USDT": [
+      20
+    ],
     "LPT-USDT": [],
     "LSK-USDT": [],
     "LTC-USDT": [],
