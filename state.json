@@ -724,7 +724,9 @@
     "NIUBI-USDT": [],
     "NIULAI-USDT": [],
     "NMR-USDT": [],
-    "NOMINA-USDT": [],
+    "NOMINA-USDT": [
+      20
+    ],
     "NOT-USDT": [],
     "NULLMASK-USDT": [],
     "NXPC-USDT": [],
@@ -800,7 +802,10 @@
     "RESOLV-USDT": [],
     "REZ-USDT": [],
     "RIF-USDT": [],
-    "RIVER-USDT": [],
+    "RIVER-USDT": [
+      20,
+      30
+    ],
     "RLC-USDT": [],
     "RLS-USDT": [],
     "ROBO-USDT": [],
@@ -877,7 +882,9 @@
     "TRB-USDT": [],
     "TRIA-USDT": [],
     "TRUMPSOL-USDT": [],
-    "TRUST-USDT": [],
+    "TRUST-USDT": [
+      20
+    ],
     "TRUTH-USDT": [],
     "TRX-USDT": [],
     "TST-USDT": [],
@@ -1002,6 +1009,7 @@
     "NCFXUSD2RUB-USDT": [],
     "NCCONICKEL2USD-USDT": [],
     "NCSIGER2USD-USDT": [],
-    "XTEN-USDT": []
+    "XTEN-USDT": [],
+    "NCFXUSD2ARS-USDT": []
   }
 }
