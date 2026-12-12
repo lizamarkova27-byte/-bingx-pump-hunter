@@ -805,7 +805,9 @@
     "STBL-USDT": [],
     "STEEM-USDT": [],
     "STO-USDT": [],
-    "STONK-USDT": [],
+    "STONK-USDT": [
+      20
+    ],
     "STRK-USDT": [],
     "STRN-USDT": [
       20,
