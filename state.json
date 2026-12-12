@@ -75,7 +75,10 @@
     "BANANA-USDT": [],
     "BANANAS31-USDT": [],
     "BANK-USDT": [],
-    "BARD-USDT": [],
+    "BARD-USDT": [
+      20,
+      30
+    ],
     "BAS-USDT": [],
     "BASED-USDT": [],
     "BAT-USDT": [],
