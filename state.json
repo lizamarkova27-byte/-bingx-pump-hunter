@@ -178,7 +178,9 @@
     "DRIFT-USDT": [],
     "DUSK-USDT": [],
     "DYDX-USDT": [],
-    "DYM-USDT": [],
+    "DYM-USDT": [
+      20
+    ],
     "EDGEX-USDT": [],
     "EDU-USDT": [],
     "EGLD-USDT": [],
@@ -329,7 +331,10 @@
     "METEORA-USDT": [],
     "METIS-USDT": [],
     "MEW-USDT": [],
-    "MIHAO-USDT": [],
+    "MIHAO-USDT": [
+      20,
+      30
+    ],
     "MINA-USDT": [],
     "MIRANETWORK-USDT": [],
     "MNT-USDT": [],
@@ -709,7 +714,8 @@
     "POPCAT-USDT": [],
     "PORTAL-USDT": [],
     "POWER-USDT": [
-      20
+      20,
+      30
     ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
