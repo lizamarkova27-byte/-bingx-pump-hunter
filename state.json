@@ -239,7 +239,10 @@
     "HAJIMI-USDT": [],
     "HANA-USDT": [],
     "HBAR-USDT": [],
-    "HEI-USDT": [],
+    "HEI-USDT": [
+      20,
+      30
+    ],
     "HEMI-USDT": [],
     "HIVE-USDT": [],
     "HMSTR-USDT": [],
@@ -740,7 +743,9 @@
     "SEI-USDT": [],
     "SENT-USDT": [],
     "SFP-USDT": [],
-    "SHELL-USDT": [],
+    "SHELL-USDT": [
+      20
+    ],
     "SIGN-USDT": [],
     "SIREN-USDT": [],
     "SKL-USDT": [],
