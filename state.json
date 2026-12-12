@@ -667,7 +667,10 @@
     "ONG-USDT": [],
     "ONT-USDT": [],
     "OP-USDT": [],
-    "OPENEDEN-USDT": [],
+    "OPENEDEN-USDT": [
+      20,
+      30
+    ],
     "OPENLEDGER-USDT": [],
     "OPG-USDT": [],
     "OPN-USDT": [],
@@ -697,7 +700,9 @@
     "POWER-USDT": [],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
-    "PRIORS-USDT": [],
+    "PRIORS-USDT": [
+      20
+    ],
     "PRL-USDT": [],
     "PROM-USDT": [],
     "PROVE-USDT": [],
