@@ -714,7 +714,10 @@
     "PNUT-USDT": [],
     "POL-USDT": [],
     "POLYX-USDT": [],
-    "PONS-USDT": [],
+    "PONS-USDT": [
+      20,
+      30
+    ],
     "POPCAT-USDT": [],
     "PORTAL-USDT": [],
     "POWER-USDT": [
@@ -846,7 +849,11 @@
     "VELVET-USDT": [],
     "VET-USDT": [],
     "VIRTUAL-USDT": [],
-    "VRAX-USDT": [],
+    "VRAX-USDT": [
+      20,
+      30,
+      50
+    ],
     "VTHO-USDT": [],
     "VVV-USDT": [],
     "W-USDT": [],
