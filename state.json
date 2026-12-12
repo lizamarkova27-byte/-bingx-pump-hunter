@@ -170,7 +170,9 @@
     "DOGE-USDT": [],
     "DOGS-USDT": [],
     "DOLO-USDT": [],
-    "DOOD-USDT": [],
+    "DOOD-USDT": [
+      20
+    ],
     "DOS-USDT": [],
     "DOT-USDT": [],
     "DRIFT-USDT": [],
@@ -675,7 +677,8 @@
     "OP-USDT": [],
     "OPENEDEN-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "OPENLEDGER-USDT": [],
     "OPG-USDT": [],
@@ -726,7 +729,10 @@
     "RESOLV-USDT": [],
     "REZ-USDT": [],
     "RIF-USDT": [],
-    "RIVER-USDT": [],
+    "RIVER-USDT": [
+      20,
+      30
+    ],
     "RLC-USDT": [],
     "RLS-USDT": [],
     "ROBO-USDT": [],
