@@ -225,7 +225,9 @@
     "GATO-USDT": [],
     "GENIUS-USDT": [],
     "GENSYN-USDT": [],
-    "GIGGLE-USDT": [],
+    "GIGGLE-USDT": [
+      20
+    ],
     "GLM-USDT": [],
     "GMT-USDT": [],
     "GMX-USDT": [],
@@ -706,7 +708,9 @@
     "PONS-USDT": [],
     "POPCAT-USDT": [],
     "PORTAL-USDT": [],
-    "POWER-USDT": [],
+    "POWER-USDT": [
+      20
+    ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
     "PRIORS-USDT": [
@@ -815,7 +819,9 @@
     "TURBO-USDT": [],
     "TURTLE-USDT": [],
     "TUT-USDT": [],
-    "TWO-USDT": [],
+    "TWO-USDT": [
+      20
+    ],
     "TWT-USDT": [],
     "UAI-USDT": [],
     "UB-USDT": [],
