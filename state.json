@@ -156,7 +156,9 @@
     "CVC-USDT": [],
     "CVX-USDT": [],
     "CYBER-USDT": [],
-    "CYBERLEEK-USDT": [],
+    "CYBERLEEK-USDT": [
+      20
+    ],
     "CYS-USDT": [],
     "DACITYCOIN-USDT": [],
     "DASH-USDT": [],
@@ -179,7 +181,9 @@
     "DUSK-USDT": [],
     "DYDX-USDT": [],
     "DYM-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "EDGEX-USDT": [],
     "EDU-USDT": [],
@@ -792,7 +796,10 @@
     "STO-USDT": [],
     "STONK-USDT": [],
     "STRK-USDT": [],
-    "STRN-USDT": [],
+    "STRN-USDT": [
+      20,
+      30
+    ],
     "STX-USDT": [],
     "SUI-USDT": [],
     "SUN-USDT": [],
