@@ -135,7 +135,8 @@
     "CLAWDE-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "CLO-USDT": [],
     "CNPY-USDT": [],
@@ -198,7 +199,10 @@
     "ESP-USDT": [],
     "ESPORTS-USDT": [],
     "ETC-USDT": [],
-    "ETCHY-USDT": [],
+    "ETCHY-USDT": [
+      20,
+      30
+    ],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
@@ -344,7 +348,9 @@
     "MINA-USDT": [],
     "MIRANETWORK-USDT": [],
     "MNT-USDT": [],
-    "MONAD-USDT": [],
+    "MONAD-USDT": [
+      20
+    ],
     "MOODENG-USDT": [],
     "MORPHO-USDT": [],
     "MOVE-USDT": [],
