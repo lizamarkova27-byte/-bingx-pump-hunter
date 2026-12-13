@@ -711,7 +711,8 @@
     "OP-USDT": [],
     "OPENEDEN-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "OPENLEDGER-USDT": [],
     "OPG-USDT": [],
@@ -967,6 +968,7 @@
     "NCFXUSD2MXN-USDT": [],
     "NCFXUSD2THB-USDT": [],
     "NCFXUSD2ZAR-USDT": [],
-    "NCFXUSDSGD2USD-USDT": []
+    "NCFXUSDSGD2USD-USDT": [],
+    "NCFXEUR2USD-USDT": []
   }
 }
