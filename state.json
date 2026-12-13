@@ -230,7 +230,10 @@
       30,
       50
     ],
-    "FLOAT-USDT": [],
+    "FLOAT-USDT": [
+      20,
+      30
+    ],
     "FLOCK-USDT": [],
     "FLOKI-USDT": [],
     "FLOW-USDT": [],
@@ -978,6 +981,22 @@
     "NCFXUSD2DKK-USDT": [],
     "NCFXUSD2NOK-USDT": [],
     "NCFXUSD2PLN-USDT": [],
-    "NCFXUSD2SEK-USDT": []
+    "NCFXUSD2SEK-USDT": [],
+    "NCCOXAGEUR2USD-USDT": [],
+    "NCCOXAGJPYUSD-USDT": [],
+    "NCCOXAUAUD2USD-USDT": [],
+    "NCCOXAUCAD2USD-USDT": [],
+    "NCCOXAUCHF2USD-USDT": [],
+    "NCCOXAUEUR2USD-USDT": [],
+    "NCCOXAUGBP2USD-USDT": [],
+    "NCCOXAUJPY2USD-USDT": [],
+    "NCCOXAUKRW2USD-USDT": [],
+    "NCCOXAUSGD2USD-USDT": [],
+    "NCCOXAUXAG2USD-USDT": [],
+    "NCCOXAUXPT2USD-USDT": [],
+    "NCCOXAUZAR2USD-USDT": [],
+    "NCFXUSD2TRY-USDT": [],
+    "NCSIDXY2USD-USDT": [],
+    "NCSIRUSSELL20002USD-USDT": []
   }
 }
