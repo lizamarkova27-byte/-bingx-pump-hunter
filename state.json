@@ -28,7 +28,9 @@
     "AERO-USDT": [],
     "AEVO-USDT": [],
     "AGLD-USDT": [],
-    "AGT-USDT": [],
+    "AGT-USDT": [
+      20
+    ],
     "AIA-USDT": [],
     "AIN-USDT": [],
     "AIO-USDT": [],
@@ -206,7 +208,9 @@
     "ETH-USDT": [],
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
-    "EUL-USDT": [],
+    "EUL-USDT": [
+      20
+    ],
     "EVAA-USDT": [],
     "F-USDT": [],
     "FARTCOIN-USDT": [],
