@@ -696,7 +696,9 @@
     "ONG-USDT": [],
     "ONT-USDT": [],
     "OP-USDT": [],
-    "OPENEDEN-USDT": [],
+    "OPENEDEN-USDT": [
+      20
+    ],
     "OPENLEDGER-USDT": [],
     "OPG-USDT": [],
     "OPN-USDT": [],
@@ -772,7 +774,9 @@
     "SEI-USDT": [],
     "SENT-USDT": [],
     "SFP-USDT": [],
-    "SHELL-USDT": [],
+    "SHELL-USDT": [
+      20
+    ],
     "SIGN-USDT": [],
     "SIREN-USDT": [],
     "SKL-USDT": [],
