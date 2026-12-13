@@ -3,7 +3,9 @@
   "sent": {
     "0G-USDT": [],
     "1000000BABYDOGE-USDT": [],
-    "1000000MOG-USDT": [],
+    "1000000MOG-USDT": [
+      20
+    ],
     "10000NEX-USDT": [],
     "1000BONK-USDT": [],
     "1000CAT-USDT": [],
@@ -37,7 +39,9 @@
     "ALGO-USDT": [],
     "ALICE-USDT": [],
     "ALLO-USDT": [],
-    "ALM-USDT": [],
+    "ALM-USDT": [
+      20
+    ],
     "ALPINE-USDT": [],
     "ALT-USDT": [],
     "ANIME-USDT": [],
@@ -155,7 +159,10 @@
     "CYBER-USDT": [],
     "CYBERLEEK-USDT": [],
     "CYS-USDT": [],
-    "DACITYCOIN-USDT": [],
+    "DACITYCOIN-USDT": [
+      20,
+      30
+    ],
     "DASH-USDT": [],
     "DATANETWORK-USDT": [
       20,
@@ -274,7 +281,9 @@
     "JST-USDT": [],
     "JTO-USDT": [],
     "JUP-USDT": [],
-    "KAIA-USDT": [],
+    "KAIA-USDT": [
+      20
+    ],
     "KAITO-USDT": [],
     "KAS-USDT": [],
     "KAT-USDT": [],
@@ -707,7 +716,9 @@
     "PONS-USDT": [],
     "POPCAT-USDT": [],
     "POWER-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
@@ -849,7 +860,9 @@
     "XAN-USDT": [],
     "XAUT-USDT": [],
     "XCN-USDT": [],
-    "XDP-USDT": [],
+    "XDP-USDT": [
+      20
+    ],
     "XLM-USDT": [],
     "XMR-USDT": [],
     "XNY-USDT": [],
