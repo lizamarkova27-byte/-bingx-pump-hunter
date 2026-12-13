@@ -226,7 +226,9 @@
     ],
     "FIL-USDT": [],
     "FIONA-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "FLOAT-USDT": [],
     "FLOCK-USDT": [],
@@ -688,7 +690,10 @@
     "NEAR-USDT": [],
     "NEIROCTO-USDT": [],
     "NEO-USDT": [],
-    "NES-USDT": [],
+    "NES-USDT": [
+      20,
+      30
+    ],
     "NIGHT-USDT": [],
     "NIL-USDT": [],
     "NIUBI-USDT": [],
@@ -969,6 +974,10 @@
     "NCFXUSD2THB-USDT": [],
     "NCFXUSD2ZAR-USDT": [],
     "NCFXUSDSGD2USD-USDT": [],
-    "NCFXEUR2USD-USDT": []
+    "NCFXEUR2USD-USDT": [],
+    "NCFXUSD2DKK-USDT": [],
+    "NCFXUSD2NOK-USDT": [],
+    "NCFXUSD2PLN-USDT": [],
+    "NCFXUSD2SEK-USDT": []
   }
 }
