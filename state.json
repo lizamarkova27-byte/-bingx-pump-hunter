@@ -218,9 +218,13 @@
     "FF-USDT": [],
     "FHE-USDT": [],
     "FIDA-USDT": [],
-    "FIGHTID-USDT": [],
+    "FIGHTID-USDT": [
+      20
+    ],
     "FIL-USDT": [],
-    "FIONA-USDT": [],
+    "FIONA-USDT": [
+      20
+    ],
     "FLOAT-USDT": [],
     "FLOCK-USDT": [],
     "FLOKI-USDT": [],
@@ -269,14 +273,20 @@
     "HYPE-USDT": [],
     "HYPERLANE-USDT": [],
     "ICEBERG-USDT": [],
-    "ICNT-USDT": [],
+    "ICNT-USDT": [
+      20
+    ],
     "ICP-USDT": [],
     "ID-USDT": [],
     "IDOL-USDT": [],
     "ILV-USDT": [],
     "IMX-USDT": [],
     "IN-USDT": [],
-    "INIT-USDT": [],
+    "INIT-USDT": [
+      20,
+      30,
+      50
+    ],
     "INJ-USDT": [],
     "INX-USDT": [],
     "IO-USDT": [],
@@ -697,7 +707,8 @@
     "ONT-USDT": [],
     "OP-USDT": [],
     "OPENEDEN-USDT": [
-      20
+      20,
+      30
     ],
     "OPENLEDGER-USDT": [],
     "OPG-USDT": [],
@@ -795,7 +806,9 @@
     "SPK-USDT": [],
     "SPORTFUN-USDT": [],
     "SPX-USDT": [],
-    "SQD-USDT": [],
+    "SQD-USDT": [
+      20
+    ],
     "SSV-USDT": [],
     "STABLE-USDT": [],
     "STAR-USDT": [],
@@ -905,7 +918,11 @@
     "ZRX-USDT": [],
     "10000SATS-USDT": [],
     "AR-USDT": [],
-    "CHOO-USDT": [],
+    "CHOO-USDT": [
+      20,
+      30,
+      50
+    ],
     "CT-USDT": [],
     "LAYER-USDT": [],
     "MANTA-USDT": [],
