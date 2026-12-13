@@ -4,7 +4,8 @@
     "0G-USDT": [],
     "1000000BABYDOGE-USDT": [],
     "1000000MOG-USDT": [
-      20
+      20,
+      30
     ],
     "10000NEX-USDT": [],
     "1000BONK-USDT": [],
@@ -137,7 +138,8 @@
     "CLANKER-USDT": [],
     "CLAWDE-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "CLO-USDT": [],
     "CNPY-USDT": [],
@@ -842,7 +844,9 @@
     "VELVET-USDT": [],
     "VET-USDT": [],
     "VIRTUAL-USDT": [],
-    "VRAX-USDT": [],
+    "VRAX-USDT": [
+      20
+    ],
     "VTHO-USDT": [],
     "VVV-USDT": [],
     "W-USDT": [],
