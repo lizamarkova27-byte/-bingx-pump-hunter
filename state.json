@@ -204,7 +204,10 @@
     "ESP-USDT": [],
     "ESPORTS-USDT": [],
     "ETC-USDT": [],
-    "ETCHY-USDT": [],
+    "ETCHY-USDT": [
+      20,
+      30
+    ],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
@@ -724,7 +727,9 @@
     "PEOPLE-USDT": [],
     "PHA-USDT": [],
     "PHAROS-USDT": [],
-    "PI-USDT": [],
+    "PI-USDT": [
+      20
+    ],
     "PIEVERSE-USDT": [
       20
     ],
@@ -855,7 +860,11 @@
     "TURBO-USDT": [],
     "TURTLE-USDT": [],
     "TUT-USDT": [],
-    "TWO-USDT": [],
+    "TWO-USDT": [
+      20,
+      30,
+      50
+    ],
     "TWT-USDT": [],
     "UAI-USDT": [],
     "UB-USDT": [],
@@ -931,6 +940,33 @@
     "NCSKBIIB2USD-USDT": [],
     "NCSKIGV2USD-USDT": [],
     "PORTAL-USDT": [],
-    "ZEN-USDT": []
+    "ZEN-USDT": [],
+    "NCFXAUD2USD-USDT": [],
+    "NCFXCAD2CHF-USDT": [],
+    "NCFXCAD2JPY-USDT": [],
+    "NCFXCHF2JPY-USDT": [],
+    "NCFXEUR2CAD-USDT": [],
+    "NCFXEUR2CHF-USDT": [],
+    "NCFXEUR2GBP-USDT": [],
+    "NCFXEUR2JPY-USDT": [],
+    "NCFXEUR2NZD-USDT": [],
+    "NCFXEURSGD2USD-USDT": [],
+    "NCFXGBP2AUD-USDT": [],
+    "NCFXGBP2CAD-USDT": [],
+    "NCFXGBP2CHF-USDT": [],
+    "NCFXGBP2JPY-USDT": [],
+    "NCFXGBP2NZD-USDT": [],
+    "NCFXGBP2USD-USDT": [],
+    "NCFXGBPSGD2USD-USDT": [],
+    "NCFXNZD2CAD-USDT": [],
+    "NCFXNZD2JPY-USDT": [],
+    "NCFXNZD2USD-USDT": [],
+    "NCFXUSD2CAD-USDT": [],
+    "NCFXUSD2CHF-USDT": [],
+    "NCFXUSD2JPY-USDT": [],
+    "NCFXUSD2MXN-USDT": [],
+    "NCFXUSD2THB-USDT": [],
+    "NCFXUSD2ZAR-USDT": [],
+    "NCFXUSDSGD2USD-USDT": []
   }
 }
