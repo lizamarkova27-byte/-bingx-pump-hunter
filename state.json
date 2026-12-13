@@ -131,7 +131,10 @@
     "CITREA-USDT": [],
     "CKB-USDT": [],
     "CLANKER-USDT": [],
-    "CLAWDE-USDT": [],
+    "CLAWDE-USDT": [
+      20,
+      30
+    ],
     "CLO-USDT": [],
     "CNPY-USDT": [],
     "COAI-USDT": [],
@@ -154,7 +157,10 @@
     "CYS-USDT": [],
     "DACITYCOIN-USDT": [],
     "DASH-USDT": [],
-    "DATANETWORK-USDT": [],
+    "DATANETWORK-USDT": [
+      20,
+      30
+    ],
     "DCTY-USDT": [],
     "DEEP-USDT": [],
     "DEXE-USDT": [],
@@ -700,7 +706,9 @@
     "POLYX-USDT": [],
     "PONS-USDT": [],
     "POPCAT-USDT": [],
-    "POWER-USDT": [],
+    "POWER-USDT": [
+      20
+    ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
     "PRIORS-USDT": [],
@@ -866,6 +874,18 @@
     "ZKP-USDT": [],
     "ZORA-USDT": [],
     "ZRO-USDT": [],
-    "ZRX-USDT": []
+    "ZRX-USDT": [],
+    "10000SATS-USDT": [],
+    "AR-USDT": [],
+    "CHOO-USDT": [],
+    "CT-USDT": [],
+    "LAYER-USDT": [],
+    "MANTA-USDT": [],
+    "MANTRA-USDT": [],
+    "NCSINIKKEI2252USD-USDT": [],
+    "NCSKBIIB2USD-USDT": [],
+    "NCSKIGV2USD-USDT": [],
+    "PORTAL-USDT": [],
+    "ZEN-USDT": []
   }
 }
