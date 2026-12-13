@@ -56,7 +56,9 @@
     "ARB-USDT": [],
     "ARC-USDT": [],
     "ARIA-USDT": [],
-    "ARK-USDT": [],
+    "ARK-USDT": [
+      20
+    ],
     "ARKM-USDT": [],
     "ARPA-USDT": [],
     "ARX-USDT": [],
@@ -139,7 +141,8 @@
     "CLAWDE-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "CLO-USDT": [],
     "CNPY-USDT": [],
