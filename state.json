@@ -71,7 +71,9 @@
     "AVAX-USDT": [],
     "AVNT-USDT": [],
     "AWE-USDT": [],
-    "AXL-USDT": [],
+    "AXL-USDT": [
+      20
+    ],
     "AXS-USDT": [],
     "AZTEC-USDT": [],
     "B-USDT": [],
@@ -102,7 +104,10 @@
     "BNB-USDT": [],
     "BNLIFE-USDT": [],
     "BOME-USDT": [],
-    "BR-USDT": [],
+    "BR-USDT": [
+      20,
+      30
+    ],
     "BRETT-USDT": [],
     "BREV-USDT": [],
     "BROCCOLI-USDT": [],
@@ -252,7 +257,9 @@
     "HYPE-USDT": [],
     "HYPERLANE-USDT": [],
     "ICEBERG-USDT": [],
-    "ICNT-USDT": [],
+    "ICNT-USDT": [
+      20
+    ],
     "ICP-USDT": [],
     "ID-USDT": [],
     "IDOL-USDT": [],
@@ -326,7 +333,8 @@
     "MIRANETWORK-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "MMT-USDT": [],
     "MNT-USDT": [],
@@ -834,7 +842,8 @@
     "TNSR-USDT": [],
     "TOSHI-USDT": [],
     "TOWNS-USDT": [
-      20
+      20,
+      30
     ],
     "TRADOOR-USDT": [],
     "TRB-USDT": [],
@@ -848,7 +857,8 @@
     "TWO-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "TWT-USDT": [],
     "UAI-USDT": [],
@@ -904,7 +914,9 @@
     "ZKC-USDT": [],
     "ZKP-USDT": [],
     "ZRX-USDT": [],
-    "1000000MOG-USDT": [],
+    "1000000MOG-USDT": [
+      20
+    ],
     "AIO-USDT": [],
     "APEX-USDT": [],
     "APT-USDT": [],
@@ -1335,6 +1347,40 @@
     "NCSKXOP2USD-USDT": [],
     "NCSKXRT2USD-USDT": [],
     "NCSKXYZ2USD-USDT": [],
-    "NCSKZETA2USD-USDT": []
+    "NCSKZETA2USD-USDT": [],
+    "NCSKAZN2USD-USDT": [],
+    "NCSKBLK2USD-USDT": [],
+    "NCSKCAI2USD-USDT": [],
+    "NCSKCLS2USD-USDT": [],
+    "NCSKDASH2USD-USDT": [],
+    "NCSKDE2USD-USDT": [],
+    "NCSKERY2USD-USDT": [],
+    "NCSKEW2USD-USDT": [],
+    "NCSKFOXA2USD-USDT": [],
+    "NCSKGDXJ2USD-USDT": [],
+    "NCSKGGLL2USD-USDT": [],
+    "NCSKHBAN2USD-USDT": [],
+    "NCSKIEF2USD-USDT": [],
+    "NCSKIEMG2USD-USDT": [],
+    "NCSKITUB2USD-USDT": [],
+    "NCSKIYF2USD-USDT": [],
+    "NCSKIYR2USD-USDT": [],
+    "NCSKLQD2USD-USDT": [],
+    "NCSKMSI2USD-USDT": [],
+    "NCSKNCLH2USD-USDT": [],
+    "NCSKNEE2USD-USDT": [],
+    "NCSKOIH2USD-USDT": [],
+    "NCSKPSX2USD-USDT": [],
+    "NCSKPTC2USD-USDT": [],
+    "NCSKRBLX2USD-USDT": [],
+    "NCSKRCL2USD-USDT": [],
+    "NCSKRTX2USD-USDT": [],
+    "NCSKRY2USD-USDT": [],
+    "NCSKS2USD-USDT": [],
+    "NCSKSHW2USD-USDT": [],
+    "NCSKSIDU2USD-USDT": [],
+    "NCSKSIL2USD-USDT": [],
+    "NCSKSPYM2USD-USDT": [],
+    "NCSKUSD2USD-USDT": []
   }
 }
