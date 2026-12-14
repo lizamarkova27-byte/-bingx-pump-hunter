@@ -180,7 +180,10 @@
     "ESP-USDT": [],
     "ESPORTS-USDT": [],
     "ETC-USDT": [],
-    "ETCHY-USDT": [],
+    "ETCHY-USDT": [
+      20,
+      30
+    ],
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
     "EUL-USDT": [],
@@ -316,7 +319,10 @@
     "MEW-USDT": [],
     "MIHAO-USDT": [],
     "MINA-USDT": [],
-    "MIRANETWORK-USDT": [],
+    "MIRANETWORK-USDT": [
+      20,
+      30
+    ],
     "MMT-USDT": [],
     "MNT-USDT": [],
     "MONAD-USDT": [],
@@ -762,7 +768,8 @@
     "SAND-USDT": [],
     "SANTOS-USDT": [],
     "SAPIEN-USDT": [
-      20
+      20,
+      30
     ],
     "SEI-USDT": [],
     "SENT-USDT": [],
@@ -946,6 +953,9 @@
     "WAXP-USDT": [],
     "ZORA-USDT": [],
     "ZRO-USDT": [],
-    "NCSKRUM2USD-USDT": []
+    "NCSKRUM2USD-USDT": [],
+    "JOE-USDT": [],
+    "NCFXUSD2ILS-USDT": [],
+    "NCFXUSD2RUB-USDT": []
   }
 }
