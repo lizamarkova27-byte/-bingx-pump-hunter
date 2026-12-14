@@ -28,7 +28,10 @@
     "AEVO-USDT": [],
     "AGLD-USDT": [],
     "AGT-USDT": [],
-    "AIA-USDT": [],
+    "AIA-USDT": [
+      20,
+      30
+    ],
     "AIN-USDT": [],
     "AIOT-USDT": [],
     "AIXBT-USDT": [],
@@ -780,7 +783,9 @@
     "SKL-USDT": [],
     "SKR-USDT": [],
     "SKY-USDT": [],
-    "SKYAI-USDT": [],
+    "SKYAI-USDT": [
+      20
+    ],
     "SLP-USDT": [],
     "SLX-USDT": [],
     "SNX-USDT": [],
@@ -833,7 +838,11 @@
     "TRUTH-USDT": [],
     "TRX-USDT": [],
     "TST-USDT": [],
-    "TWO-USDT": [],
+    "TWO-USDT": [
+      20,
+      30,
+      50
+    ],
     "TWT-USDT": [],
     "UAI-USDT": [],
     "UB-USDT": [],
@@ -855,7 +864,9 @@
     "WIF-USDT": [],
     "WLD-USDT": [],
     "WLFI-USDT": [],
-    "WOO-USDT": [],
+    "WOO-USDT": [
+      20
+    ],
     "WOTAMALAILE-USDT": [],
     "XAI-USDT": [],
     "XAN-USDT": [],
@@ -932,7 +943,8 @@
     "NCSKZCSH2USD-USDT": [],
     "O-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "OFC-USDT": [],
     "OG-USDT": [],
@@ -956,6 +968,10 @@
     "NCSKRUM2USD-USDT": [],
     "JOE-USDT": [],
     "NCFXUSD2ILS-USDT": [],
-    "NCFXUSD2RUB-USDT": []
+    "NCFXUSD2RUB-USDT": [],
+    "AGENC-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCFXUSD2ARS-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
