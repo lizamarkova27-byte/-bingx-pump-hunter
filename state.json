@@ -1015,7 +1015,9 @@
     "NCSKAMKR2USD-USDT": [],
     "NCSKAMT2USD-USDT": [],
     "NCSKANF2USD-USDT": [],
-    "NCSKANUU2USD-USDT": [],
+    "NCSKANUU2USD-USDT": [
+      20
+    ],
     "NCSKAPD2USD-USDT": [],
     "NCSKAPH2USD-USDT": [],
     "NCSKAPO2USD-USDT": [],
