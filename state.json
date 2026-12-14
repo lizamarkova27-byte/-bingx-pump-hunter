@@ -18,7 +18,9 @@
     "AAVE-USDT": [],
     "ACE-USDT": [],
     "ACH-USDT": [],
-    "ACT-USDT": [],
+    "ACT-USDT": [
+      20
+    ],
     "ACU-USDT": [],
     "ADA-USDT": [],
     "AEONBSC-USDT": [],
@@ -943,6 +945,7 @@
     "WAVES-USDT": [],
     "WAXP-USDT": [],
     "ZORA-USDT": [],
-    "ZRO-USDT": []
+    "ZRO-USDT": [],
+    "NCSKRUM2USD-USDT": []
   }
 }
