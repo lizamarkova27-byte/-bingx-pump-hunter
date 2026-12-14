@@ -258,7 +258,8 @@
     "HYPERLANE-USDT": [],
     "ICEBERG-USDT": [],
     "ICNT-USDT": [
-      20
+      20,
+      30
     ],
     "ICP-USDT": [],
     "ID-USDT": [],
@@ -707,7 +708,10 @@
     "NMR-USDT": [],
     "NOMINA-USDT": [],
     "NOT-USDT": [],
-    "NULLMASK-USDT": [],
+    "NULLMASK-USDT": [
+      20,
+      30
+    ],
     "NXPC-USDT": [],
     "OGN-USDT": [],
     "OKB-USDT": [],
