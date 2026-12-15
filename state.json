@@ -248,12 +248,16 @@
     "FORM-USDT": [],
     "FRAX-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "G-USDT": [],
     "GALA-USDT": [],
     "GAS-USDT": [],
-    "GATO-USDT": [],
+    "GATO-USDT": [
+      20,
+      30
+    ],
     "GENIUS-USDT": [],
     "GENSYN-USDT": [],
     "GIGGLE-USDT": [],
@@ -369,7 +373,8 @@
     "MNT-USDT": [],
     "MONAD-USDT": [],
     "MONTRA-USDT": [
-      20
+      20,
+      30
     ],
     "MOODENG-USDT": [],
     "MORPHO-USDT": [],
