@@ -22,7 +22,9 @@
     "ADA-USDT": [],
     "AERO-USDT": [],
     "AEVO-USDT": [],
-    "AGENC-USDT": [],
+    "AGENC-USDT": [
+      20
+    ],
     "AGLD-USDT": [],
     "AGT-USDT": [],
     "AIA-USDT": [],
@@ -101,7 +103,10 @@
     "BREV-USDT": [],
     "BROCCOLI-USDT": [],
     "BROCCOLIF3B-USDT": [],
-    "BROK-USDT": [],
+    "BROK-USDT": [
+      20,
+      30
+    ],
     "BSB-USDT": [],
     "BSV-USDT": [],
     "BTC-USDT": [],
@@ -309,7 +314,9 @@
     "ME-USDT": [],
     "MEGA-USDT": [],
     "MELANIA-USDT": [],
-    "MEME-USDT": [],
+    "MEME-USDT": [
+      20
+    ],
     "MERL-USDT": [],
     "METEORA-USDT": [],
     "METIS-USDT": [],
@@ -703,7 +710,9 @@
     "NES-USDT": [],
     "NIGHT-USDT": [],
     "NIL-USDT": [],
-    "NIUBI-USDT": [],
+    "NIUBI-USDT": [
+      20
+    ],
     "NIULAI-USDT": [],
     "NMR-USDT": [],
     "NOMINA-USDT": [],
@@ -853,7 +862,9 @@
     "TURBO-USDT": [],
     "TURTLE-USDT": [],
     "TUT-USDT": [],
-    "TWO-USDT": [],
+    "TWO-USDT": [
+      20
+    ],
     "TWT-USDT": [],
     "UAI-USDT": [],
     "UB-USDT": [],
@@ -908,6 +919,29 @@
     "ZKP-USDT": [],
     "ZORA-USDT": [],
     "ZRO-USDT": [],
-    "ZRX-USDT": []
+    "ZRX-USDT": [],
+    "1000000MOG-USDT": [],
+    "ACU-USDT": [],
+    "AEONBSC-USDT": [],
+    "ANIME-USDT": [],
+    "AT-USDT": [],
+    "ATOM-USDT": [],
+    "BR-USDT": [],
+    "HEMI-USDT": [],
+    "INX-USDT": [],
+    "IO-USDT": [],
+    "IOST-USDT": [],
+    "NCCOALUMINIUM2USD-USDT": [],
+    "NCCOLEAD2USD-USDT": [],
+    "NCCOZINC2USD-USDT": [],
+    "NCFXUSD2CHF-USDT": [],
+    "NCFXUSD2IDR-USDT": [],
+    "NCFXUSD2TWD-USDT": [],
+    "NCSIDXY2USD-USDT": [],
+    "NCSKMSTU2USD-USDT": [],
+    "SIGN-USDT": [],
+    "SSV-USDT": [],
+    "WAVES-USDT": [],
+    "XRP-USDT": []
   }
 }
