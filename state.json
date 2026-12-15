@@ -234,7 +234,10 @@
     "FIGHTID-USDT": [],
     "FIL-USDT": [],
     "FIONA-USDT": [],
-    "FLOAT-USDT": [],
+    "FLOAT-USDT": [
+      20,
+      30
+    ],
     "FLOCK-USDT": [],
     "FLOKI-USDT": [],
     "FLOW-USDT": [],
@@ -365,7 +368,9 @@
     "MMT-USDT": [],
     "MNT-USDT": [],
     "MONAD-USDT": [],
-    "MONTRA-USDT": [],
+    "MONTRA-USDT": [
+      20
+    ],
     "MOODENG-USDT": [],
     "MORPHO-USDT": [],
     "MOVE-USDT": [],
