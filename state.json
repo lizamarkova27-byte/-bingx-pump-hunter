@@ -28,7 +28,9 @@
     ],
     "AGLD-USDT": [],
     "AGT-USDT": [],
-    "AIA-USDT": [],
+    "AIA-USDT": [
+      20
+    ],
     "AIN-USDT": [],
     "AIO-USDT": [],
     "AIOT-USDT": [],
@@ -109,7 +111,9 @@
     "BROCCOLIF3B-USDT": [],
     "BROK-USDT": [
       20,
-      30
+      30,
+      50,
+      100
     ],
     "BSB-USDT": [],
     "BSV-USDT": [],
@@ -195,7 +199,9 @@
     "ESP-USDT": [],
     "ESPORTS-USDT": [],
     "ETC-USDT": [],
-    "ETCHY-USDT": [],
+    "ETCHY-USDT": [
+      20
+    ],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
@@ -960,6 +966,8 @@
     "NCSINIFTYBK2USD-USDT": [],
     "NCFXEUR2PLN-USDT": [],
     "NCFXUSD2ILS-USDT": [],
-    "NCFXUSD2RUB-USDT": []
+    "NCFXUSD2RUB-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
