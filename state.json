@@ -118,7 +118,8 @@
       30,
       50,
       100,
-      150
+      150,
+      200
     ],
     "BSB-USDT": [],
     "BSV-USDT": [],
@@ -1368,6 +1369,9 @@
     "NCSKXOP2USD-USDT": [],
     "NCSKXRT2USD-USDT": [],
     "NCSKXYZ2USD-USDT": [],
-    "NCSKZETA2USD-USDT": []
+    "NCSKZETA2USD-USDT": [],
+    "NCSKAPD2USD-USDT": [],
+    "NCSKBHP2USD-USDT": [],
+    "NCSKQS2USD-USDT": []
   }
 }
