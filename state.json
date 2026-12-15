@@ -235,7 +235,10 @@
     "FOGO-USDT": [],
     "FOLKS-USDT": [],
     "FORM-USDT": [],
-    "FRAX-USDT": [],
+    "FRAX-USDT": [
+      20,
+      30
+    ],
     "G-USDT": [],
     "GALA-USDT": [],
     "GAS-USDT": [],
@@ -275,7 +278,9 @@
     "ICNT-USDT": [],
     "ICP-USDT": [],
     "ID-USDT": [],
-    "IDOL-USDT": [],
+    "IDOL-USDT": [
+      20
+    ],
     "ILV-USDT": [],
     "IMX-USDT": [],
     "IN-USDT": [],
@@ -952,7 +957,9 @@
     "ACU-USDT": [],
     "AEONBSC-USDT": [],
     "ANIME-USDT": [],
-    "AT-USDT": [],
+    "AT-USDT": [
+      20
+    ],
     "ATOM-USDT": [],
     "BR-USDT": [],
     "HEMI-USDT": [],
