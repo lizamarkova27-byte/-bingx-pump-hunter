@@ -23,7 +23,8 @@
     "AERO-USDT": [],
     "AEVO-USDT": [],
     "AGENC-USDT": [
-      20
+      20,
+      30
     ],
     "AGLD-USDT": [],
     "AGT-USDT": [],
@@ -75,7 +76,9 @@
     "BABY-USDT": [],
     "BANANA-USDT": [],
     "BANANAS31-USDT": [],
-    "BANK-USDT": [],
+    "BANK-USDT": [
+      20
+    ],
     "BARD-USDT": [],
     "BAS-USDT": [],
     "BASED-USDT": [],
@@ -201,7 +204,9 @@
     "FARTCOIN-USDT": [],
     "FET-USDT": [],
     "FF-USDT": [],
-    "FHE-USDT": [],
+    "FHE-USDT": [
+      20
+    ],
     "FIDA-USDT": [],
     "FIGHTID-USDT": [],
     "FIL-USDT": [],
@@ -315,7 +320,8 @@
     "MEGA-USDT": [],
     "MELANIA-USDT": [],
     "MEME-USDT": [
-      20
+      20,
+      30
     ],
     "MERL-USDT": [],
     "METEORA-USDT": [],
@@ -863,7 +869,8 @@
     "TURTLE-USDT": [],
     "TUT-USDT": [],
     "TWO-USDT": [
-      20
+      20,
+      30
     ],
     "TWT-USDT": [],
     "UAI-USDT": [],
@@ -942,6 +949,10 @@
     "SIGN-USDT": [],
     "SSV-USDT": [],
     "WAVES-USDT": [],
-    "XRP-USDT": []
+    "XRP-USDT": [],
+    "NCCOXAUINR2USD-USDT": [],
+    "NCFXUSD2INR-USDT": [],
+    "NCSINIFTY52USD-USDT": [],
+    "NCSINIFTYBK2USD-USDT": []
   }
 }
