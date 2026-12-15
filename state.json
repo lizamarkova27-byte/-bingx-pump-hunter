@@ -77,7 +77,8 @@
     "BANANA-USDT": [],
     "BANANAS31-USDT": [],
     "BANK-USDT": [
-      20
+      20,
+      30
     ],
     "BARD-USDT": [],
     "BAS-USDT": [],
@@ -311,7 +312,9 @@
     "MAGMA-USDT": [],
     "MANA-USDT": [],
     "MANTA-USDT": [],
-    "MANTRA-USDT": [],
+    "MANTRA-USDT": [
+      20
+    ],
     "MARSCOIN-USDT": [],
     "MASK-USDT": [],
     "MAV-USDT": [],
