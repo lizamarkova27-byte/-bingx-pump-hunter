@@ -113,7 +113,8 @@
       20,
       30,
       50,
-      100
+      100,
+      150
     ],
     "BSB-USDT": [],
     "BSV-USDT": [],
@@ -139,13 +140,19 @@
     "CGPT-USDT": [],
     "CHILLGUY-USDT": [],
     "CHIP-USDT": [],
-    "CHOO-USDT": [],
+    "CHOO-USDT": [
+      20,
+      30,
+      50
+    ],
     "CHR-USDT": [],
     "CHZ-USDT": [],
     "CITREA-USDT": [],
     "CKB-USDT": [],
     "CLANKER-USDT": [],
-    "CLAWDE-USDT": [],
+    "CLAWDE-USDT": [
+      20
+    ],
     "CLO-USDT": [],
     "CNPY-USDT": [],
     "COAI-USDT": [],
@@ -200,7 +207,8 @@
     "ESPORTS-USDT": [],
     "ETC-USDT": [],
     "ETCHY-USDT": [
-      20
+      20,
+      30
     ],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
@@ -309,7 +317,9 @@
     "LQTY-USDT": [],
     "LSK-USDT": [],
     "LTC-USDT": [],
-    "LUMIA-USDT": [],
+    "LUMIA-USDT": [
+      20
+    ],
     "LUNA-USDT": [],
     "LUNC-USDT": [],
     "LYN-USDT": [],
@@ -880,7 +890,8 @@
     "TWO-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "TWT-USDT": [],
     "UAI-USDT": [],
@@ -968,6 +979,7 @@
     "NCFXUSD2ILS-USDT": [],
     "NCFXUSD2RUB-USDT": [],
     "NCCONICKEL2USD-USDT": [],
-    "NCSIGER2USD-USDT": []
+    "NCSIGER2USD-USDT": [],
+    "NCFXEUR2HUF-USDT": []
   }
 }
