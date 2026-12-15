@@ -88,7 +88,9 @@
     ],
     "BARD-USDT": [],
     "BAS-USDT": [],
-    "BASED-USDT": [],
+    "BASED-USDT": [
+      20
+    ],
     "BAT-USDT": [],
     "BB-USDT": [],
     "BCH-USDT": [],
