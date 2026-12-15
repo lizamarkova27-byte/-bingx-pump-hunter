@@ -55,7 +55,11 @@
     "ARB-USDT": [],
     "ARC-USDT": [],
     "ARIA-USDT": [],
-    "ARK-USDT": [],
+    "ARK-USDT": [
+      20,
+      30,
+      50
+    ],
     "ARKM-USDT": [],
     "ARPA-USDT": [],
     "ARX-USDT": [],
@@ -151,7 +155,8 @@
     "CKB-USDT": [],
     "CLANKER-USDT": [],
     "CLAWDE-USDT": [
-      20
+      20,
+      30
     ],
     "CLO-USDT": [],
     "CNPY-USDT": [],
@@ -741,7 +746,8 @@
     "NIGHT-USDT": [],
     "NIL-USDT": [],
     "NIUBI-USDT": [
-      20
+      20,
+      30
     ],
     "NIULAI-USDT": [],
     "NMR-USDT": [],
@@ -987,6 +993,7 @@
     "NCFXUSD2RUB-USDT": [],
     "NCCONICKEL2USD-USDT": [],
     "NCSIGER2USD-USDT": [],
-    "NCFXEUR2HUF-USDT": []
+    "NCFXEUR2HUF-USDT": [],
+    "NCFXUSD2ARS-USDT": []
   }
 }
