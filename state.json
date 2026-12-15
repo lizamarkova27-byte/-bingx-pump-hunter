@@ -873,7 +873,8 @@
     "TUT-USDT": [],
     "TWO-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "TWT-USDT": [],
     "UAI-USDT": [],
@@ -956,6 +957,9 @@
     "NCCOXAUINR2USD-USDT": [],
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
-    "NCSINIFTYBK2USD-USDT": []
+    "NCSINIFTYBK2USD-USDT": [],
+    "NCFXEUR2PLN-USDT": [],
+    "NCFXUSD2ILS-USDT": [],
+    "NCFXUSD2RUB-USDT": []
   }
 }
