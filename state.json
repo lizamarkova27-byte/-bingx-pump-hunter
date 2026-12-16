@@ -81,7 +81,9 @@
     "BANANA-USDT": [],
     "BANANAS31-USDT": [],
     "BANK-USDT": [],
-    "BARD-USDT": [],
+    "BARD-USDT": [
+      20
+    ],
     "BASED-USDT": [],
     "BCH-USDT": [],
     "BEAM-USDT": [],
@@ -769,7 +771,9 @@
     "RAY-USDT": [],
     "RE-USDT": [],
     "RECALL-USDT": [],
-    "REDSTONE-USDT": [],
+    "REDSTONE-USDT": [
+      20
+    ],
     "RENDER-USDT": [],
     "RESOLV-USDT": [],
     "REZ-USDT": [],
