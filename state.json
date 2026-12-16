@@ -207,7 +207,9 @@
     "FLOCK-USDT": [],
     "FLOKI-USDT": [],
     "FLOW-USDT": [],
-    "FLUID-USDT": [],
+    "FLUID-USDT": [
+      20
+    ],
     "FLUX-USDT": [],
     "FOGO-USDT": [],
     "FOLKS-USDT": [],
@@ -332,7 +334,8 @@
     "MUBARAK-USDT": [],
     "MYX-USDT": [],
     "NAIWA-USDT": [
-      20
+      20,
+      30
     ],
     "NAORIS-USDT": [],
     "NCCO1OILBRENT2USD-USDT": [],
@@ -714,7 +717,9 @@
     "ONG-USDT": [],
     "ONT-USDT": [],
     "OP-USDT": [],
-    "OPENEDEN-USDT": [],
+    "OPENEDEN-USDT": [
+      20
+    ],
     "OPENLEDGER-USDT": [],
     "OPG-USDT": [],
     "OPN-USDT": [],
@@ -956,6 +961,8 @@
     "NCFXUSD2MXN-USDT": [],
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
-    "NCSINIFTYBK2USD-USDT": []
+    "NCSINIFTYBK2USD-USDT": [],
+    "NCFXUSD2ILS-USDT": [],
+    "NCFXUSD2RUB-USDT": []
   }
 }
