@@ -727,7 +727,9 @@
     "NOT-USDT": [],
     "NULLMASK-USDT": [],
     "NXPC-USDT": [],
-    "O-USDT": [],
+    "O-USDT": [
+      20
+    ],
     "OFC-USDT": [],
     "OG-USDT": [],
     "OGN-USDT": [],
