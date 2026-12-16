@@ -27,7 +27,8 @@
     "AEVO-USDT": [],
     "AGENC-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "AGLD-USDT": [],
     "AGT-USDT": [],
@@ -108,7 +109,8 @@
     "BROK-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "BSB-USDT": [],
     "BSV-USDT": [],
@@ -751,7 +753,8 @@
     "POPCAT-USDT": [],
     "PORTAL-USDT": [],
     "POWER-USDT": [
-      20
+      20,
+      30
     ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
