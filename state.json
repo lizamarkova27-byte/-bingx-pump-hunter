@@ -100,7 +100,10 @@
     "BREV-USDT": [],
     "BROCCOLI-USDT": [],
     "BROCCOLIF3B-USDT": [],
-    "BROK-USDT": [],
+    "BROK-USDT": [
+      20,
+      30
+    ],
     "BSB-USDT": [],
     "BSV-USDT": [],
     "BTC-USDT": [],
@@ -236,7 +239,9 @@
     "HUMA-USDT": [],
     "HYPE-USDT": [],
     "HYPERLANE-USDT": [],
-    "ICEBERG-USDT": [],
+    "ICEBERG-USDT": [
+      20
+    ],
     "ICNT-USDT": [],
     "ICP-USDT": [],
     "ID-USDT": [],
@@ -930,6 +935,9 @@
     "NCSKMUU2USD-USDT": [],
     "NCSKSPCX2USD-USDT": [],
     "NCSKYINN2USD-USDT": [],
-    "UAI-USDT": []
+    "UAI-USDT": [],
+    "NCFXUSD2DKK-USDT": [],
+    "NCFXUSD2IDR-USDT": [],
+    "NCFXUSD2MXN-USDT": []
   }
 }
