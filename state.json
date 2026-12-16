@@ -25,7 +25,10 @@
     "AEONBSC-USDT": [],
     "AERO-USDT": [],
     "AEVO-USDT": [],
-    "AGENC-USDT": [],
+    "AGENC-USDT": [
+      20,
+      30
+    ],
     "AGLD-USDT": [],
     "AGT-USDT": [],
     "AIA-USDT": [],
@@ -859,7 +862,8 @@
     "VIRTUAL-USDT": [],
     "VRAX-USDT": [],
     "VTHO-USDT": [
-      20
+      20,
+      30
     ],
     "VVV-USDT": [],
     "W-USDT": [],
