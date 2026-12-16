@@ -28,7 +28,8 @@
     "AGENC-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "AGLD-USDT": [],
     "AGT-USDT": [],
@@ -141,7 +142,12 @@
     "CKB-USDT": [],
     "CLANKER-USDT": [],
     "CLAWDE-USDT": [],
-    "CLO-USDT": [],
+    "CLO-USDT": [
+      20,
+      30,
+      50,
+      100
+    ],
     "CNPY-USDT": [],
     "COAI-USDT": [],
     "COLLECT-USDT": [],
