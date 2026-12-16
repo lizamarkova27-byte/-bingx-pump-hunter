@@ -629,7 +629,9 @@
     "NCSKQCOM2USD-USDT": [],
     "NCSKQNT2USD-USDT": [],
     "NCSKQQQ2USD-USDT": [],
-    "NCSKRAM12USD-USDT": [],
+    "NCSKRAM12USD-USDT": [
+      20
+    ],
     "NCSKRBLX2USD-USDT": [],
     "NCSKRDDT2USD-USDT": [],
     "NCSKRDW2USD-USDT": [],
@@ -1006,7 +1008,9 @@
     "NCSKEBAY2USD-USDT": [],
     "NCSKGS2USD-USDT": [],
     "NCSKJD2USD-USDT": [],
-    "NCSKMUU2USD-USDT": [],
+    "NCSKMUU2USD-USDT": [
+      20
+    ],
     "NCSKSPCX2USD-USDT": [],
     "NCSKYINN2USD-USDT": [],
     "UAI-USDT": [],
