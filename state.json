@@ -112,7 +112,9 @@
     "BSV-USDT": [],
     "BTC-USDT": [],
     "BTR-USDT": [],
-    "BTW-USDT": [],
+    "BTW-USDT": [
+      20
+    ],
     "BULLA-USDT": [],
     "C-USDT": [],
     "CAKE-USDT": [],
@@ -335,7 +337,8 @@
     "MYX-USDT": [],
     "NAIWA-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "NAORIS-USDT": [],
     "NCCO1OILBRENT2USD-USDT": [],
@@ -745,7 +748,9 @@
     "PONS-USDT": [],
     "POPCAT-USDT": [],
     "PORTAL-USDT": [],
-    "POWER-USDT": [],
+    "POWER-USDT": [
+      20
+    ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
     "PRIORS-USDT": [],
@@ -963,6 +968,8 @@
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
     "NCFXUSD2ILS-USDT": [],
-    "NCFXUSD2RUB-USDT": []
+    "NCFXUSD2RUB-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
