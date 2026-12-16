@@ -505,7 +505,9 @@
     "NCSKETN2USD-USDT": [],
     "NCSKFISV2USD-USDT": [],
     "NCSKFLEX2USD-USDT": [],
-    "NCSKFLNC2USD-USDT": [],
+    "NCSKFLNC2USD-USDT": [
+      20
+    ],
     "NCSKFLY2USD-USDT": [],
     "NCSKFN2USD-USDT": [],
     "NCSKFORM2USD-USDT": [],
