@@ -88,7 +88,9 @@
     "BARD-USDT": [
       20
     ],
-    "BASED-USDT": [],
+    "BASED-USDT": [
+      20
+    ],
     "BCH-USDT": [],
     "BEAM-USDT": [],
     "BEAT-USDT": [],
@@ -436,7 +438,9 @@
     "NCSKAMAT2USD-USDT": [],
     "NCSKAMC2USD-USDT": [],
     "NCSKAMD2USD-USDT": [],
-    "NCSKAMDL2USD-USDT": [],
+    "NCSKAMDL2USD-USDT": [
+      20
+    ],
     "NCSKAMGN2USD-USDT": [],
     "NCSKAMZN2USD-USDT": [],
     "NCSKAMZU2USD-USDT": [],
@@ -639,7 +643,9 @@
     "NCSKSIMO2USD-USDT": [],
     "NCSKSKDD2USD-USDT": [],
     "NCSKSKHYNIX2USD-USDT": [],
-    "NCSKSKUU2USD-USDT": [],
+    "NCSKSKUU2USD-USDT": [
+      20
+    ],
     "NCSKSMCI2USD-USDT": [],
     "NCSKSMH2USD-USDT": [],
     "NCSKSMR2USD-USDT": [],
@@ -654,7 +660,9 @@
     "NCSKSOFI2USD-USDT": [],
     "NCSKSOFTBANK2JPY-USDT": [],
     "NCSKSONY2USD-USDT": [],
-    "NCSKSOXL2USD-USDT": [],
+    "NCSKSOXL2USD-USDT": [
+      20
+    ],
     "NCSKSOXS12USD-USDT": [],
     "NCSKSPCH2USD-USDT": [],
     "NCSKSPOT2USD-USDT": [],
@@ -768,7 +776,9 @@
     "POLYX-USDT": [],
     "PONS-USDT": [],
     "POPCAT-USDT": [],
-    "PORTAL-USDT": [],
+    "PORTAL-USDT": [
+      20
+    ],
     "POWER-USDT": [
       20,
       30,
