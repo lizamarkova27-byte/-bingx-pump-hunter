@@ -105,7 +105,8 @@
     "BROCCOLIF3B-USDT": [],
     "BROK-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "BSB-USDT": [],
     "BSV-USDT": [],
@@ -186,7 +187,8 @@
     "ESPORTS-USDT": [],
     "ETC-USDT": [],
     "ETCHY-USDT": [
-      20
+      20,
+      30
     ],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
@@ -329,7 +331,9 @@
     "MTL-USDT": [],
     "MUBARAK-USDT": [],
     "MYX-USDT": [],
-    "NAIWA-USDT": [],
+    "NAIWA-USDT": [
+      20
+    ],
     "NAORIS-USDT": [],
     "NCCO1OILBRENT2USD-USDT": [],
     "NCCO1OILWTI2USD-USDT": [],
