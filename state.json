@@ -182,7 +182,9 @@
     "ESP-USDT": [],
     "ESPORTS-USDT": [],
     "ETC-USDT": [],
-    "ETCHY-USDT": [],
+    "ETCHY-USDT": [
+      20
+    ],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
@@ -832,7 +834,9 @@
     "TRIA-USDT": [],
     "TRUMPSOL-USDT": [],
     "TRUST-USDT": [],
-    "TRUTH-USDT": [],
+    "TRUTH-USDT": [
+      20
+    ],
     "TRX-USDT": [],
     "TST-USDT": [],
     "TURBO-USDT": [],
@@ -854,7 +858,9 @@
     "VET-USDT": [],
     "VIRTUAL-USDT": [],
     "VRAX-USDT": [],
-    "VTHO-USDT": [],
+    "VTHO-USDT": [
+      20
+    ],
     "VVV-USDT": [],
     "W-USDT": [],
     "WAL-USDT": [],
@@ -939,6 +945,7 @@
     "UAI-USDT": [],
     "NCFXUSD2DKK-USDT": [],
     "NCFXUSD2IDR-USDT": [],
-    "NCFXUSD2MXN-USDT": []
+    "NCFXUSD2MXN-USDT": [],
+    "NCFXUSD2INR-USDT": []
   }
 }
