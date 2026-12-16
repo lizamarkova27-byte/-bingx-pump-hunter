@@ -22,7 +22,9 @@
     "ACT-USDT": [],
     "ACU-USDT": [],
     "ADA-USDT": [],
-    "AEONBSC-USDT": [],
+    "AEONBSC-USDT": [
+      20
+    ],
     "AERO-USDT": [],
     "AEVO-USDT": [],
     "AGENC-USDT": [
@@ -252,7 +254,9 @@
     "GRASS-USDT": [],
     "GRIFFAIN-USDT": [],
     "GRT-USDT": [],
-    "GRVT-USDT": [],
+    "GRVT-USDT": [
+      20
+    ],
     "GTA6-USDT": [],
     "GTC-USDT": [],
     "GUN-USDT": [],
@@ -639,7 +643,9 @@
     "NCSKSAMSUNGEM2USD-USDT": [],
     "NCSKSDGR2USD-USDT": [],
     "NCSKSECZ2USD-USDT": [],
-    "NCSKSHAZ2USD-USDT": [],
+    "NCSKSHAZ2USD-USDT": [
+      20
+    ],
     "NCSKSHLD2USD-USDT": [],
     "NCSKSHOP2USD-USDT": [],
     "NCSKSIMO2USD-USDT": [],
@@ -657,7 +663,8 @@
     "NCSKSNOW2USD-USDT": [],
     "NCSKSNPS2USD-USDT": [],
     "NCSKSNXX2USD-USDT": [
-      20
+      20,
+      30
     ],
     "NCSKSOFI2USD-USDT": [],
     "NCSKSOFTBANK2JPY-USDT": [],
@@ -829,7 +836,9 @@
     "SANTOS-USDT": [],
     "SAPIEN-USDT": [],
     "SEI-USDT": [],
-    "SENT-USDT": [],
+    "SENT-USDT": [
+      20
+    ],
     "SFP-USDT": [],
     "SHELL-USDT": [],
     "SIGN-USDT": [],
