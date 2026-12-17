@@ -25,7 +25,9 @@
     "AEONBSC-USDT": [],
     "AERO-USDT": [],
     "AEVO-USDT": [],
-    "AGENC-USDT": [],
+    "AGENC-USDT": [
+      20
+    ],
     "AGLD-USDT": [],
     "AGT-USDT": [],
     "AIA-USDT": [],
@@ -40,7 +42,8 @@
     "ALICE-USDT": [],
     "ALLO-USDT": [],
     "ALM-USDT": [
-      20
+      20,
+      30
     ],
     "ALPINE-USDT": [],
     "ALT-USDT": [],
@@ -193,7 +196,9 @@
     "ESP-USDT": [],
     "ESPORTS-USDT": [],
     "ETC-USDT": [],
-    "ETCHY-USDT": [],
+    "ETCHY-USDT": [
+      20
+    ],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
@@ -743,7 +748,9 @@
     "PONS-USDT": [],
     "POPCAT-USDT": [],
     "PORTAL-USDT": [],
-    "POWER-USDT": [],
+    "POWER-USDT": [
+      20
+    ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
     "PRIORS-USDT": [],
@@ -904,6 +911,31 @@
     "ZKP-USDT": [],
     "ZORA-USDT": [],
     "ZRO-USDT": [],
-    "ZRX-USDT": []
+    "ZRX-USDT": [],
+    "GMT-USDT": [],
+    "MINA-USDT": [],
+    "MIRANETWORK-USDT": [],
+    "NCCOALUMINIUM2USD-USDT": [],
+    "NCCOLEAD2USD-USDT": [],
+    "NCCOXAUINR2USD-USDT": [],
+    "NCCOZINC2USD-USDT": [],
+    "NCFXUSD2DKK-USDT": [],
+    "NCFXUSD2TWD-USDT": [],
+    "NCSIDXY2USD-USDT": [],
+    "NCSKANET2USD-USDT": [],
+    "NCSKANTHROPIC2USD-USDT": [],
+    "NCSKBKNG2USD-USDT": [],
+    "NCSKCIEN2USD-USDT": [],
+    "NCSKCIFR2USD-USDT": [],
+    "NCSKCLSK2USD-USDT": [],
+    "NCSKCOHR2USD-USDT": [],
+    "NCSKDKNG2USD-USDT": [],
+    "NCSKMSTU2USD-USDT": [],
+    "NCSKNVO2USD-USDT": [],
+    "NCSKOKLO2USD-USDT": [],
+    "NCSKOKTA2USD-USDT": [],
+    "PROVE-USDT": [],
+    "TURBO-USDT": [],
+    "TURTLE-USDT": []
   }
 }
