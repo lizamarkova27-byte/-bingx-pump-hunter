@@ -226,7 +226,9 @@
     "FIDA-USDT": [],
     "FIGHTID-USDT": [],
     "FIL-USDT": [],
-    "FIONA-USDT": [],
+    "FIONA-USDT": [
+      20
+    ],
     "FLOAT-USDT": [],
     "FLOCK-USDT": [],
     "FLOKI-USDT": [],
@@ -898,7 +900,10 @@
     "VELVET-USDT": [],
     "VET-USDT": [],
     "VIRTUAL-USDT": [],
-    "VRAX-USDT": [],
+    "VRAX-USDT": [
+      20,
+      30
+    ],
     "VTHO-USDT": [],
     "VVV-USDT": [],
     "W-USDT": [],
