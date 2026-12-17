@@ -88,7 +88,9 @@
     "AXS-USDT": [],
     "AZTEC-USDT": [],
     "B-USDT": [],
-    "B2-USDT": [],
+    "B2-USDT": [
+      20
+    ],
     "BABY-USDT": [],
     "BANANA-USDT": [],
     "BANANAS31-USDT": [],
@@ -234,7 +236,9 @@
     "FHE-USDT": [],
     "FIDA-USDT": [],
     "FIGHTID-USDT": [],
-    "FIL-USDT": [],
+    "FIL-USDT": [
+      20
+    ],
     "FIONA-USDT": [
       20
     ],
@@ -363,7 +367,9 @@
     "METEORA-USDT": [],
     "METIS-USDT": [],
     "MEW-USDT": [],
-    "MIHAO-USDT": [],
+    "MIHAO-USDT": [
+      20
+    ],
     "MMT-USDT": [],
     "MNT-USDT": [],
     "MONAD-USDT": [],
@@ -620,7 +626,9 @@
     "NCSKNU2USD-USDT": [],
     "NCSKNVD2USD-USDT": [],
     "NCSKNVDA2USD-USDT": [],
-    "NCSKNVDL2USD-USDT": [],
+    "NCSKNVDL2USD-USDT": [
+      20
+    ],
     "NCSKNXPI2USD-USDT": [],
     "NCSKON2USD-USDT": [],
     "NCSKONDS2USD-USDT": [],
@@ -681,7 +689,9 @@
     "NCSKSOFI2USD-USDT": [],
     "NCSKSOFTBANK2JPY-USDT": [],
     "NCSKSONY2USD-USDT": [],
-    "NCSKSOXL2USD-USDT": [],
+    "NCSKSOXL2USD-USDT": [
+      20
+    ],
     "NCSKSOXS12USD-USDT": [],
     "NCSKSPCH2USD-USDT": [],
     "NCSKSPCX2USD-USDT": [],
@@ -831,7 +841,9 @@
     "RESOLV-USDT": [],
     "REZ-USDT": [],
     "RIF-USDT": [],
-    "RIVER-USDT": [],
+    "RIVER-USDT": [
+      20
+    ],
     "RLC-USDT": [],
     "RLS-USDT": [],
     "ROBO-USDT": [],
@@ -893,7 +905,9 @@
     "TAC-USDT": [],
     "TAG-USDT": [],
     "TAIKO-USDT": [],
-    "TAKE-USDT": [],
+    "TAKE-USDT": [
+      20
+    ],
     "TAO-USDT": [],
     "THE-USDT": [],
     "THETA-USDT": [],
