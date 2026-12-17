@@ -39,7 +39,8 @@
     "AIOT-USDT": [],
     "AIXBT-USDT": [],
     "AKE-USDT": [
-      20
+      20,
+      30
     ],
     "AKT-USDT": [],
     "ALCH-USDT": [],
@@ -218,7 +219,8 @@
     ],
     "ETC-USDT": [],
     "ETCHY-USDT": [
-      20
+      20,
+      30
     ],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
@@ -754,7 +756,9 @@
     "NIL-USDT": [],
     "NIUBI-USDT": [],
     "NIULAI-USDT": [],
-    "NMR-USDT": [],
+    "NMR-USDT": [
+      20
+    ],
     "NOMINA-USDT": [],
     "NOT-USDT": [
       20,
