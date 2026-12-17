@@ -194,7 +194,10 @@
     "DYM-USDT": [],
     "EDGEX-USDT": [],
     "EDU-USDT": [],
-    "EGLD-USDT": [],
+    "EGLD-USDT": [
+      20,
+      30
+    ],
     "EIGEN-USDT": [],
     "ELSA-USDT": [],
     "ENA-USDT": [],
@@ -203,7 +206,9 @@
     "ENSO-USDT": [],
     "ERA-USDT": [],
     "ESP-USDT": [],
-    "ESPORTS-USDT": [],
+    "ESPORTS-USDT": [
+      20
+    ],
     "ETC-USDT": [],
     "ETCHY-USDT": [
       20
@@ -231,7 +236,9 @@
     "FOGO-USDT": [],
     "FOLKS-USDT": [],
     "FORM-USDT": [],
-    "FRAX-USDT": [],
+    "FRAX-USDT": [
+      20
+    ],
     "G-USDT": [],
     "GALA-USDT": [],
     "GAS-USDT": [],
@@ -966,6 +973,9 @@
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
     "NCFXUSD2ILS-USDT": [],
-    "NCFXUSD2RUB-USDT": []
+    "NCFXUSD2RUB-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCSIGER2USD-USDT": [],
+    "NCSKIVV2USD-USDT": []
   }
 }
