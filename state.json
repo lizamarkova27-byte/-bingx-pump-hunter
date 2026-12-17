@@ -140,7 +140,9 @@
     "CGPT-USDT": [],
     "CHILLGUY-USDT": [],
     "CHIP-USDT": [],
-    "CHOO-USDT": [],
+    "CHOO-USDT": [
+      20
+    ],
     "CHR-USDT": [],
     "CHZ-USDT": [],
     "CITREA-USDT": [],
