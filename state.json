@@ -259,7 +259,10 @@
     "HUMA-USDT": [],
     "HYPE-USDT": [],
     "HYPERLANE-USDT": [],
-    "ICEBERG-USDT": [],
+    "ICEBERG-USDT": [
+      20,
+      30
+    ],
     "ICNT-USDT": [],
     "ICP-USDT": [],
     "ID-USDT": [],
@@ -333,7 +336,9 @@
     "MMT-USDT": [],
     "MNT-USDT": [],
     "MONAD-USDT": [],
-    "MONTRA-USDT": [],
+    "MONTRA-USDT": [
+      20
+    ],
     "MOODENG-USDT": [],
     "MORPHO-USDT": [],
     "MOVE-USDT": [],
@@ -710,7 +715,11 @@
     "NIULAI-USDT": [],
     "NMR-USDT": [],
     "NOMINA-USDT": [],
-    "NOT-USDT": [],
+    "NOT-USDT": [
+      20,
+      30,
+      50
+    ],
     "NULLMASK-USDT": [],
     "NXPC-USDT": [],
     "O-USDT": [],
@@ -939,6 +948,7 @@
     "NCSKOKTA2USD-USDT": [],
     "PROVE-USDT": [],
     "TURBO-USDT": [],
-    "TURTLE-USDT": []
+    "TURTLE-USDT": [],
+    "NCFXUSD2IDR-USDT": []
   }
 }
