@@ -295,7 +295,8 @@
     "IMX-USDT": [],
     "IN-USDT": [],
     "INIT-USDT": [
-      20
+      20,
+      30
     ],
     "INJ-USDT": [],
     "INX-USDT": [],
@@ -484,7 +485,9 @@
       20
     ],
     "NCSKBNC2USD-USDT": [],
-    "NCSKBOT2USD-USDT": [],
+    "NCSKBOT2USD-USDT": [
+      20
+    ],
     "NCSKBRKB2USD-USDT": [],
     "NCSKBSP2USD-USDT": [],
     "NCSKBTDR2USD-USDT": [],
@@ -929,7 +932,9 @@
     "WCT-USDT": [],
     "WET-USDT": [],
     "WIF-USDT": [],
-    "WLD-USDT": [],
+    "WLD-USDT": [
+      20
+    ],
     "WLFI-USDT": [],
     "WOO-USDT": [],
     "WOTAMALAILE-USDT": [],
@@ -1348,6 +1353,37 @@
     "NCSKXME2USD-USDT": [],
     "NCSKXOP2USD-USDT": [],
     "NCSKXRT2USD-USDT": [],
-    "NCSKXYZ2USD-USDT": []
+    "NCSKXYZ2USD-USDT": [],
+    "NCSKAVUV2USD-USDT": [],
+    "NCSKAXONUSDT-USDT": [],
+    "NCSKBITX2USD-USDT": [],
+    "NCSKBUDUSDT-USDT": [],
+    "NCSKBULL2USD-USDT": [],
+    "NCSKBURL2USD-USDT": [],
+    "NCSKCRCD2USD-USDT": [],
+    "NCSKDLTR2USD-USDT": [],
+    "NCSKDNN2USD-USDT": [],
+    "NCSKDUK2USD-USDT": [],
+    "NCSKGD2USD-USDT": [],
+    "NCSKGDDY2USD-USDT": [],
+    "NCSKGDXJ2USD-USDT": [],
+    "NCSKHAL2USD-USDT": [],
+    "NCSKHYG2USD-USDT": [],
+    "NCSKIOVA2USD-USDT": [],
+    "NCSKKMB2USD-USDT": [],
+    "NCSKMAR2USD-USDT": [],
+    "NCSKMS2USD-USDT": [],
+    "NCSKP2USD-USDT": [],
+    "NCSKPLTU2USD-USDT": [],
+    "NCSKRACE2USD-USDT": [],
+    "NCSKRSP2USD-USDT": [],
+    "NCSKSHEL2USD-USDT": [],
+    "NCSKSN2USD-USDT": [],
+    "NCSKTCOM2USD-USDT": [],
+    "NCSKTE2USD-USDT": [],
+    "NCSKTECL2USD-USDT": [],
+    "NCSKTT2USD-USDT": [],
+    "NCSKURA2USD-USDT": [],
+    "NCSKZETA2USD-USDT": []
   }
 }
