@@ -180,7 +180,9 @@
     "DIA-USDT": [],
     "DNA-USDT": [],
     "DOGE-USDT": [],
-    "DOGS-USDT": [],
+    "DOGS-USDT": [
+      20
+    ],
     "DOLO-USDT": [],
     "DOOD-USDT": [],
     "DOS-USDT": [],
@@ -962,6 +964,7 @@
     "NCFXUSD2IDR-USDT": [],
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
-    "NCSINIFTYBK2USD-USDT": []
+    "NCSINIFTYBK2USD-USDT": [],
+    "NCFXUSD2ILS-USDT": []
   }
 }
