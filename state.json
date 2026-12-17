@@ -65,7 +65,9 @@
     "ARK-USDT": [],
     "ARKM-USDT": [],
     "ARPA-USDT": [],
-    "ARX-USDT": [],
+    "ARX-USDT": [
+      20
+    ],
     "ASR-USDT": [],
     "ASTER-USDT": [],
     "ASTR-USDT": [],
@@ -239,7 +241,8 @@
     "FOLKS-USDT": [],
     "FORM-USDT": [],
     "FRAX-USDT": [
-      20
+      20,
+      30
     ],
     "G-USDT": [],
     "GALA-USDT": [],
@@ -578,7 +581,10 @@
     "NCSKMP2USD-USDT": [],
     "NCSKMPWR2USD-USDT": [],
     "NCSKMRK2USD-USDT": [],
-    "NCSKMRNA2USD-USDT": [],
+    "NCSKMRNA2USD-USDT": [
+      20,
+      30
+    ],
     "NCSKMRVL2USD-USDT": [],
     "NCSKMSFT2USD-USDT": [],
     "NCSKMSFU2USD-USDT": [],
