@@ -141,7 +141,9 @@
     "CITREA-USDT": [],
     "CKB-USDT": [],
     "CLANKER-USDT": [],
-    "CLAWDE-USDT": [],
+    "CLAWDE-USDT": [
+      20
+    ],
     "CLO-USDT": [],
     "CNPY-USDT": [],
     "COAI-USDT": [],
@@ -749,7 +751,8 @@
     "POPCAT-USDT": [],
     "PORTAL-USDT": [],
     "POWER-USDT": [
-      20
+      20,
+      30
     ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
