@@ -22,7 +22,9 @@
     "ACT-USDT": [],
     "ACU-USDT": [],
     "ADA-USDT": [],
-    "AEONBSC-USDT": [],
+    "AEONBSC-USDT": [
+      20
+    ],
     "AERO-USDT": [],
     "AEVO-USDT": [],
     "AGENC-USDT": [
@@ -149,7 +151,9 @@
     "COAI-USDT": [],
     "COLLECT-USDT": [],
     "COMP-USDT": [],
-    "COOKIE-USDT": [],
+    "COOKIE-USDT": [
+      20
+    ],
     "CORE-USDT": [],
     "COTI-USDT": [],
     "COW-USDT": [],
@@ -718,7 +722,8 @@
     "NOT-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "NULLMASK-USDT": [],
     "NXPC-USDT": [],
