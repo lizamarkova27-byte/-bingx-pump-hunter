@@ -185,7 +185,9 @@
     "DACITYCOIN-USDT": [],
     "DASH-USDT": [],
     "DATANETWORK-USDT": [],
-    "DCTY-USDT": [],
+    "DCTY-USDT": [
+      20
+    ],
     "DEEP-USDT": [],
     "DEXE-USDT": [],
     "DGAI-USDT": [],
@@ -851,7 +853,8 @@
     "REZ-USDT": [],
     "RIF-USDT": [],
     "RIVER-USDT": [
-      20
+      20,
+      30
     ],
     "RLC-USDT": [],
     "RLS-USDT": [],
