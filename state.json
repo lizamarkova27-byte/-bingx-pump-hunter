@@ -156,7 +156,8 @@
     "CLANKER-USDT": [],
     "CLAWDE-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "CLO-USDT": [],
     "CNPY-USDT": [],
@@ -371,7 +372,9 @@
     "MIHAO-USDT": [
       20
     ],
-    "MMT-USDT": [],
+    "MMT-USDT": [
+      20
+    ],
     "MNT-USDT": [],
     "MONAD-USDT": [],
     "MONTRA-USDT": [
@@ -466,7 +469,9 @@
     "NCSKAMAT2USD-USDT": [],
     "NCSKAMC2USD-USDT": [],
     "NCSKAMD2USD-USDT": [],
-    "NCSKAMDL2USD-USDT": [],
+    "NCSKAMDL2USD-USDT": [
+      20
+    ],
     "NCSKAMGN2USD-USDT": [],
     "NCSKAMZN2USD-USDT": [],
     "NCSKAMZU2USD-USDT": [],
@@ -493,7 +498,8 @@
     "NCSKBITO2USD-USDT": [],
     "NCSKBMNR2USD-USDT": [],
     "NCSKBMNU2USD-USDT": [
-      20
+      20,
+      30
     ],
     "NCSKBNC2USD-USDT": [],
     "NCSKBOT2USD-USDT": [
@@ -614,7 +620,9 @@
     "NCSKMU2USD-USDT": [],
     "NCSKMURATA2USD-USDT": [],
     "NCSKMUU2USD-USDT": [],
-    "NCSKMVLL2USD-USDT": [],
+    "NCSKMVLL2USD-USDT": [
+      20
+    ],
     "NCSKMXL2USD-USDT": [],
     "NCSKNAVER2USD-USDT": [],
     "NCSKNBIS2USD-USDT": [],
@@ -983,7 +991,9 @@
     "ZEREBRO-USDT": [],
     "ZEST-USDT": [],
     "ZETA-USDT": [],
-    "ZIL-USDT": [],
+    "ZIL-USDT": [
+      20
+    ],
     "ZK-USDT": [],
     "ZKC-USDT": [],
     "ZKP-USDT": [],
