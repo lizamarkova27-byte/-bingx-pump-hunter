@@ -147,7 +147,8 @@
     "CKB-USDT": [],
     "CLANKER-USDT": [],
     "CLAWDE-USDT": [
-      20
+      20,
+      30
     ],
     "CLO-USDT": [],
     "CNPY-USDT": [],
@@ -987,6 +988,7 @@
     "NCFXUSD2RUB-USDT": [],
     "NCCONICKEL2USD-USDT": [],
     "NCSIGER2USD-USDT": [],
-    "NCSKIVV2USD-USDT": []
+    "NCSKIVV2USD-USDT": [],
+    "NCFXUSD2ARS-USDT": []
   }
 }
