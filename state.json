@@ -892,7 +892,10 @@
     "VELVET-USDT": [],
     "VET-USDT": [],
     "VIRTUAL-USDT": [],
-    "VRAX-USDT": [],
+    "VRAX-USDT": [
+      20,
+      30
+    ],
     "VTHO-USDT": [],
     "VVV-USDT": [],
     "W-USDT": [],
