@@ -346,7 +346,9 @@
     "MIHAO-USDT": [],
     "MINA-USDT": [],
     "MIRANETWORK-USDT": [],
-    "MMT-USDT": [],
+    "MMT-USDT": [
+      20
+    ],
     "MONAD-USDT": [],
     "MONTRA-USDT": [],
     "MOODENG-USDT": [],
