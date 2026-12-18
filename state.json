@@ -217,7 +217,9 @@
     "FIONA-USDT": [],
     "FLOAT-USDT": [],
     "FLOCK-USDT": [],
-    "FLOKI-USDT": [],
+    "FLOKI-USDT": [
+      20
+    ],
     "FLOW-USDT": [],
     "FLUID-USDT": [],
     "FLUX-USDT": [],
@@ -845,7 +847,9 @@
     "TURBO-USDT": [],
     "TURTLE-USDT": [],
     "TUT-USDT": [],
-    "TWO-USDT": [],
+    "TWO-USDT": [
+      20
+    ],
     "TWT-USDT": [],
     "UAI-USDT": [],
     "UB-USDT": [],
@@ -949,6 +953,8 @@
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
     "NCFXUSD2ILS-USDT": [],
-    "NCFXUSD2RUB-USDT": []
+    "NCFXUSD2RUB-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
