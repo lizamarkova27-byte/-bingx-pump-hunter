@@ -308,7 +308,8 @@
     "LINEA-USDT": [],
     "LINK-USDT": [],
     "LISTA-USDT": [
-      20
+      20,
+      30
     ],
     "LONGXIA-USDT": [],
     "LPT-USDT": [],
@@ -961,6 +962,7 @@
     "NCFXUSD2ILS-USDT": [],
     "NCFXUSD2RUB-USDT": [],
     "NCCONICKEL2USD-USDT": [],
-    "NCSIGER2USD-USDT": []
+    "NCSIGER2USD-USDT": [],
+    "NCFXUSD2ARS-USDT": []
   }
 }
