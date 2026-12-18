@@ -150,7 +150,9 @@
     "COOKIE-USDT": [],
     "CORE-USDT": [],
     "COTI-USDT": [],
-    "CP-USDT": [],
+    "CP-USDT": [
+      20
+    ],
     "CRO-USDT": [],
     "CROSS-USDT": [],
     "CRV-USDT": [],
@@ -196,7 +198,8 @@
     "ESPORTS-USDT": [],
     "ETC-USDT": [],
     "ETCHY-USDT": [
-      20
+      20,
+      30
     ],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
@@ -941,6 +944,7 @@
     "NCFXUSD2IDR-USDT": [],
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
-    "NCSINIFTYBK2USD-USDT": []
+    "NCSINIFTYBK2USD-USDT": [],
+    "NCFXUSD2ILS-USDT": []
   }
 }
