@@ -621,7 +621,9 @@
     "NCSKPYPL2USD-USDT": [],
     "NCSKQBTS2USD-USDT": [],
     "NCSKQCOM2USD-USDT": [],
-    "NCSKQNT2USD-USDT": [],
+    "NCSKQNT2USD-USDT": [
+      20
+    ],
     "NCSKQQQ2USD-USDT": [],
     "NCSKRAM12USD-USDT": [],
     "NCSKRBLX2USD-USDT": [],
