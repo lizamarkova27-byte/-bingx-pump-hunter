@@ -179,7 +179,9 @@
     "DOOD-USDT": [],
     "DOS-USDT": [],
     "DOT-USDT": [],
-    "DRIFT-USDT": [],
+    "DRIFT-USDT": [
+      20
+    ],
     "DRV-USDT": [],
     "DUSK-USDT": [],
     "DYDX-USDT": [],
@@ -722,7 +724,8 @@
     "ONT-USDT": [],
     "OP-USDT": [],
     "OPENEDEN-USDT": [
-      20
+      20,
+      30
     ],
     "OPENLEDGER-USDT": [],
     "OPG-USDT": [],
@@ -855,7 +858,8 @@
     "TURTLE-USDT": [],
     "TUT-USDT": [],
     "TWO-USDT": [
-      20
+      20,
+      30
     ],
     "TWT-USDT": [],
     "UAI-USDT": [],
