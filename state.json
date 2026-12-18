@@ -951,7 +951,10 @@
     "NCFXUSD2TWD-USDT": [],
     "NCSIDXY2USD-USDT": [],
     "NCSKACN2USD-USDT": [],
-    "NCSKANUU2USD-USDT": [],
+    "NCSKANUU2USD-USDT": [
+      20,
+      30
+    ],
     "NCSKAPP2USD-USDT": [],
     "NCSKBMNR2USD-USDT": [],
     "NCSKCLSK2USD-USDT": [],
