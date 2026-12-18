@@ -774,7 +774,9 @@
     "SFP-USDT": [],
     "SHELL-USDT": [],
     "SIGN-USDT": [],
-    "SIREN-USDT": [],
+    "SIREN-USDT": [
+      20
+    ],
     "SKL-USDT": [],
     "SKR-USDT": [],
     "SKY-USDT": [],
@@ -930,6 +932,8 @@
     "REZ-USDT": [],
     "ROBO-USDT": [],
     "STO-USDT": [],
-    "THE-USDT": []
+    "THE-USDT": [],
+    "NCCOZINC2USD-USDT": [],
+    "NCFXUSD2IDR-USDT": []
   }
 }
