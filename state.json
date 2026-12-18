@@ -263,7 +263,9 @@
     "HYPE-USDT": [],
     "HYPERLANE-USDT": [],
     "ICEBERG-USDT": [],
-    "ICNT-USDT": [],
+    "ICNT-USDT": [
+      20
+    ],
     "ICP-USDT": [],
     "ID-USDT": [],
     "IDOL-USDT": [],
