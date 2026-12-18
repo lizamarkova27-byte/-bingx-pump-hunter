@@ -59,7 +59,9 @@
     "ARK-USDT": [],
     "ARKM-USDT": [],
     "ARPA-USDT": [],
-    "ARX-USDT": [],
+    "ARX-USDT": [
+      20
+    ],
     "ASR-USDT": [],
     "ASTER-USDT": [],
     "ASTR-USDT": [],
