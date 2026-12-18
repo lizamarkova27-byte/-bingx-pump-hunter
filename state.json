@@ -141,7 +141,9 @@
     "CITREA-USDT": [],
     "CKB-USDT": [],
     "CLANKER-USDT": [],
-    "CLAWDE-USDT": [],
+    "CLAWDE-USDT": [
+      20
+    ],
     "CLO-USDT": [],
     "CNPY-USDT": [],
     "COAI-USDT": [],
@@ -727,7 +729,8 @@
     "OP-USDT": [],
     "OPENEDEN-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "OPENLEDGER-USDT": [],
     "OPG-USDT": [],
@@ -774,7 +777,9 @@
     "RENDER-USDT": [],
     "RESOLV-USDT": [],
     "RIF-USDT": [],
-    "RIVER-USDT": [],
+    "RIVER-USDT": [
+      20
+    ],
     "RLC-USDT": [],
     "RLS-USDT": [],
     "RON-USDT": [],
@@ -1352,6 +1357,8 @@
     "NCSKSYK2USD-USDT": [],
     "NCSKUDOW2USD-USDT": [],
     "NCSKVEEV2USD-USDT": [],
-    "NCSKWFC2USD-USDT": []
+    "NCSKWFC2USD-USDT": [],
+    "NCSKCOF2USD-USDT": [],
+    "NCSKLYG2USD-USDT": []
   }
 }
