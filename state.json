@@ -803,7 +803,10 @@
     "SQD-USDT": [],
     "SSV-USDT": [],
     "STABLE-USDT": [],
-    "STAR-USDT": [],
+    "STAR-USDT": [
+      20,
+      30
+    ],
     "STBL-USDT": [],
     "STEEM-USDT": [],
     "STONK-USDT": [],
@@ -945,6 +948,7 @@
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
-    "NCFXUSD2ILS-USDT": []
+    "NCFXUSD2ILS-USDT": [],
+    "NCFXUSD2RUB-USDT": []
   }
 }
