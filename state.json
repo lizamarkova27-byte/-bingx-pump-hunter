@@ -39,7 +39,9 @@
     "ALGO-USDT": [],
     "ALICE-USDT": [],
     "ALLO-USDT": [],
-    "ALM-USDT": [],
+    "ALM-USDT": [
+      20
+    ],
     "ALPINE-USDT": [],
     "ALT-USDT": [],
     "ANIME-USDT": [],
@@ -193,7 +195,9 @@
     "ESP-USDT": [],
     "ESPORTS-USDT": [],
     "ETC-USDT": [],
-    "ETCHY-USDT": [],
+    "ETCHY-USDT": [
+      20
+    ],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
