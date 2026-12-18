@@ -145,7 +145,8 @@
     "CLANKER-USDT": [],
     "CLAWDE-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "CLO-USDT": [],
     "CNPY-USDT": [],
@@ -347,7 +348,8 @@
     "MINA-USDT": [],
     "MIRANETWORK-USDT": [],
     "MMT-USDT": [
-      20
+      20,
+      30
     ],
     "MONAD-USDT": [],
     "MONTRA-USDT": [],
@@ -913,7 +915,9 @@
     "XPIN-USDT": [],
     "XPL-USDT": [],
     "XRP-USDT": [],
-    "XTEN-USDT": [],
+    "XTEN-USDT": [
+      20
+    ],
     "XTZ-USDT": [],
     "XVG-USDT": [],
     "YB-USDT": [],
@@ -1356,7 +1360,9 @@
     "NCSKRGTI2USD-USDT": [],
     "NCSKRKLX2USD-USDT": [],
     "NCSKSAP2USD-USDT": [],
-    "NCSKSATLUSDT-USDT": [],
+    "NCSKSATLUSDT-USDT": [
+      20
+    ],
     "NCSKSCHD2USD-USDT": [],
     "NCSKSOXQ2USD-USDT": [],
     "NCSKSYK2USD-USDT": [],
