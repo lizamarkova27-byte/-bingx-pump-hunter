@@ -305,7 +305,9 @@
     "LIGHTER-USDT": [],
     "LINEA-USDT": [],
     "LINK-USDT": [],
-    "LISTA-USDT": [],
+    "LISTA-USDT": [
+      20
+    ],
     "LONGXIA-USDT": [],
     "LPT-USDT": [],
     "LQTY-USDT": [],
@@ -716,7 +718,9 @@
     "ONG-USDT": [],
     "ONT-USDT": [],
     "OP-USDT": [],
-    "OPENEDEN-USDT": [],
+    "OPENEDEN-USDT": [
+      20
+    ],
     "OPENLEDGER-USDT": [],
     "OPG-USDT": [],
     "OPN-USDT": [],
