@@ -686,7 +686,9 @@
     "RESOLV-USDT": [],
     "REZ-USDT": [],
     "RIF-USDT": [],
-    "RIVER-USDT": [],
+    "RIVER-USDT": [
+      20
+    ],
     "RLC-USDT": [],
     "RLS-USDT": [],
     "RON-USDT": [],
@@ -850,6 +852,12 @@
     "THE-USDT": [],
     "TURTLE-USDT": [],
     "TWT-USDT": [],
-    "XTEN-USDT": []
+    "XTEN-USDT": [],
+    "EDGEX-USDT": [],
+    "H-USDT": [],
+    "HAJIMI-USDT": [],
+    "NCSKXOM2USD-USDT": [],
+    "OG-USDT": [],
+    "ROBO-USDT": []
   }
 }
