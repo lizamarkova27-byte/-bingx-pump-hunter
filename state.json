@@ -94,7 +94,9 @@
     "BIGTIME-USDT": [],
     "BILL-USDT": [],
     "BIO-USDT": [],
-    "BIRB-USDT": [],
+    "BIRB-USDT": [
+      20
+    ],
     "BLEND-USDT": [],
     "BLESS-USDT": [],
     "BLUR-USDT": [],
