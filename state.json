@@ -794,7 +794,9 @@
     "UMA-USDT": [],
     "UNI-USDT": [],
     "US-USDT": [],
-    "USELESS-USDT": [],
+    "USELESS-USDT": [
+      20
+    ],
     "USUAL-USDT": [],
     "VANA-USDT": [],
     "VELVET-USDT": [],
