@@ -132,7 +132,8 @@
     "CLANKER-USDT": [],
     "CLAWDE-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "CLO-USDT": [],
     "CNPY-USDT": [],
@@ -245,7 +246,9 @@
     "ILV-USDT": [],
     "IMX-USDT": [],
     "IN-USDT": [],
-    "INIT-USDT": [],
+    "INIT-USDT": [
+      20
+    ],
     "INJ-USDT": [],
     "INX-USDT": [],
     "IOST-USDT": [],
