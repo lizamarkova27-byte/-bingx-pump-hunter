@@ -24,7 +24,10 @@
     "AEONBSC-USDT": [],
     "AERO-USDT": [],
     "AEVO-USDT": [],
-    "AGENC-USDT": [],
+    "AGENC-USDT": [
+      20,
+      30
+    ],
     "AGLD-USDT": [],
     "AGT-USDT": [],
     "AIA-USDT": [],
@@ -311,7 +314,9 @@
     ],
     "MINA-USDT": [],
     "MIRANETWORK-USDT": [],
-    "MMT-USDT": [],
+    "MMT-USDT": [
+      20
+    ],
     "MNT-USDT": [],
     "MONAD-USDT": [],
     "MONTRA-USDT": [],
@@ -321,7 +326,9 @@
     "MTL-USDT": [],
     "MUBARAK-USDT": [],
     "MYX-USDT": [],
-    "NAIWA-USDT": [],
+    "NAIWA-USDT": [
+      20
+    ],
     "NAORIS-USDT": [],
     "NCCO1OILBRENT2USD-USDT": [],
     "NCCO1OILWTI2USD-USDT": [],
@@ -717,7 +724,8 @@
     "SKR-USDT": [],
     "SKY-USDT": [],
     "SKYAI-USDT": [
-      20
+      20,
+      30
     ],
     "SLP-USDT": [],
     "SLX-USDT": [],
@@ -838,7 +846,9 @@
     "EDU-USDT": [],
     "FET-USDT": [],
     "GENIUS-USDT": [],
-    "HANA-USDT": [],
+    "HANA-USDT": [
+      20
+    ],
     "HEMI-USDT": [],
     "IO-USDT": [],
     "LTC-USDT": [],
