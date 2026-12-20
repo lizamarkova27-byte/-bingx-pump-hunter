@@ -151,7 +151,9 @@
     "CVX-USDT": [],
     "CYBER-USDT": [],
     "CYBERLEEK-USDT": [],
-    "CYS-USDT": [],
+    "CYS-USDT": [
+      20
+    ],
     "DATANETWORK-USDT": [],
     "DEEP-USDT": [],
     "DEXE-USDT": [],
