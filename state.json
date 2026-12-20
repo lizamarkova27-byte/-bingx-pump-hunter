@@ -886,6 +886,17 @@
     "EGLD-USDT": [
       20
     ],
-    "KII-USDT": []
+    "KII-USDT": [],
+    "NCFXAUD2USD-USDT": [],
+    "NCFXCAD2CHF-USDT": [],
+    "NCFXEUR2CHF-USDT": [],
+    "NCFXEUR2GBP-USDT": [],
+    "NCFXEUR2JPY-USDT": [],
+    "NCFXGBP2AUD-USDT": [],
+    "NCFXGBP2CHF-USDT": [],
+    "NCFXGBP2NZD-USDT": [],
+    "NCFXNZD2JPY-USDT": [],
+    "NCFXUSD2THB-USDT": [],
+    "NCFXUSDSGD2USD-USDT": []
   }
 }
