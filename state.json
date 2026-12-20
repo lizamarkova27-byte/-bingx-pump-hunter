@@ -48,7 +48,9 @@
     "APE-USDT": [],
     "APEX-USDT": [],
     "API3-USDT": [],
-    "APR-USDT": [],
+    "APR-USDT": [
+      20
+    ],
     "APT-USDT": [],
     "AR-USDT": [],
     "ARB-USDT": [],
@@ -751,7 +753,8 @@
     "SKY-USDT": [],
     "SKYAI-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "SLP-USDT": [],
     "SLX-USDT": [],
