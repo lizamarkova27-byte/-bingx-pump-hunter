@@ -128,7 +128,9 @@
     "CITREA-USDT": [],
     "CKB-USDT": [],
     "CLANKER-USDT": [],
-    "CLAWDE-USDT": [],
+    "CLAWDE-USDT": [
+      20
+    ],
     "CLO-USDT": [],
     "CNPY-USDT": [],
     "COAI-USDT": [],
