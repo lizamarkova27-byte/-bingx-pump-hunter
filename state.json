@@ -302,7 +302,9 @@
     "LSK-USDT": [],
     "LTC-USDT": [],
     "LUMIA-USDT": [],
-    "LUNA-USDT": [],
+    "LUNA-USDT": [
+      20
+    ],
     "LUNC-USDT": [],
     "M-USDT": [],
     "MAGIC-USDT": [],
