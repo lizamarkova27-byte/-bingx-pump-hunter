@@ -152,7 +152,8 @@
     "CYBER-USDT": [],
     "CYBERLEEK-USDT": [],
     "CYS-USDT": [
-      20
+      20,
+      30
     ],
     "DATANETWORK-USDT": [],
     "DEEP-USDT": [],
@@ -865,7 +866,9 @@
     "CARV-USDT": [],
     "DASH-USDT": [],
     "EDGEX-USDT": [],
-    "EGLD-USDT": [],
+    "EGLD-USDT": [
+      20
+    ],
     "KII-USDT": []
   }
 }
