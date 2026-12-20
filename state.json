@@ -779,7 +779,9 @@
     "STEEM-USDT": [],
     "STO-USDT": [],
     "STONK-USDT": [],
-    "STRK-USDT": [],
+    "STRK-USDT": [
+      20
+    ],
     "STRN-USDT": [],
     "STX-USDT": [],
     "SUI-USDT": [],
