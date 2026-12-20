@@ -744,7 +744,9 @@
     "SKL-USDT": [],
     "SKR-USDT": [],
     "SKY-USDT": [],
-    "SKYAI-USDT": [],
+    "SKYAI-USDT": [
+      20
+    ],
     "SLP-USDT": [],
     "SLX-USDT": [],
     "SNX-USDT": [],
