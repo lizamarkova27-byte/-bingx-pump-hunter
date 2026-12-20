@@ -181,7 +181,8 @@
     "ETCHY-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
@@ -847,6 +848,16 @@
     "ZKP-USDT": [],
     "ZORA-USDT": [],
     "ZRO-USDT": [],
-    "ZRX-USDT": []
+    "ZRX-USDT": [],
+    "AAVE-USDT": [],
+    "ASR-USDT": [],
+    "BLESS-USDT": [],
+    "CAKE-USDT": [],
+    "CAP-USDT": [],
+    "CARV-USDT": [],
+    "DASH-USDT": [],
+    "EDGEX-USDT": [],
+    "EGLD-USDT": [],
+    "KII-USDT": []
   }
 }
