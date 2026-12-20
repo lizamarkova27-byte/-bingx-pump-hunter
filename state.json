@@ -40,7 +40,8 @@
     "ALLO-USDT": [],
     "ALM-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "ALPINE-USDT": [],
     "ALT-USDT": [],
@@ -902,6 +903,17 @@
     "NCFXEUR2USD-USDT": [],
     "NCFXGBP2CAD-USDT": [],
     "NCFXNZD2CAD-USDT": [],
-    "NCFXUSD2ZAR-USDT": []
+    "NCFXUSD2ZAR-USDT": [],
+    "NCFXCAD2JPY-USDT": [],
+    "NCFXCHF2JPY-USDT": [],
+    "NCFXEUR2NZD-USDT": [],
+    "NCFXEURSGD2USD-USDT": [],
+    "NCFXGBP2JPY-USDT": [],
+    "NCFXGBP2USD-USDT": [],
+    "NCFXNZD2USD-USDT": [],
+    "NCFXUSD2CAD-USDT": [],
+    "NCFXUSD2CHF-USDT": [],
+    "NCFXUSD2JPY-USDT": [],
+    "NCFXUSD2MXN-USDT": []
   }
 }
