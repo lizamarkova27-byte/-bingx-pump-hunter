@@ -707,7 +707,10 @@
     "RECALL-USDT": [],
     "REDSTONE-USDT": [],
     "RENDER-USDT": [],
-    "RESOLV-USDT": [],
+    "RESOLV-USDT": [
+      20,
+      30
+    ],
     "REZ-USDT": [],
     "RIF-USDT": [],
     "RIVER-USDT": [],
