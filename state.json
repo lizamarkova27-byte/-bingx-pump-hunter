@@ -200,7 +200,9 @@
     "GPS-USDT": [],
     "GRAMTON-USDT": [],
     "GRASS-USDT": [],
-    "GRIFFAIN-USDT": [],
+    "GRIFFAIN-USDT": [
+      20
+    ],
     "GRT-USDT": [],
     "GRVT-USDT": [],
     "GTA6-USDT": [],
@@ -255,7 +257,10 @@
     "KAIA-USDT": [],
     "KAITO-USDT": [],
     "KAS-USDT": [],
-    "KAT-USDT": [],
+    "KAT-USDT": [
+      20,
+      30
+    ],
     "KAVA-USDT": [],
     "KERNEL-USDT": [],
     "KGEN-USDT": [],
@@ -1310,6 +1315,32 @@
     "NCSKXOP2USD-USDT": [],
     "NCSKXRT2USD-USDT": [],
     "NCSKXYZ2USD-USDT": [],
-    "NCSKZETA2USD-USDT": []
+    "NCSKZETA2USD-USDT": [],
+    "NCSKAZN2USD-USDT": [],
+    "NCSKCB2USD-USDT": [],
+    "NCSKCRWG2USD-USDT": [],
+    "NCSKFPS2USD-USDT": [],
+    "NCSKGH2USD-USDT": [],
+    "NCSKHL2USD-USDT": [],
+    "NCSKIEMG2USD-USDT": [],
+    "NCSKIXUS2USD-USDT": [],
+    "NCSKIYF2USD-USDT": [],
+    "NCSKLQD2USD-USDT": [],
+    "NCSKMSTZ2USD-USDT": [],
+    "NCSKOKTG2USD-USDT": [],
+    "NCSKPCG2USD-USDT": [],
+    "NCSKPCVX2USD-USDT": [],
+    "NCSKREMX2USD-USDT": [],
+    "NCSKRY2USD-USDT": [],
+    "NCSKS2USD-USDT": [],
+    "NCSKSHW2USD-USDT": [],
+    "NCSKSIDU2USD-USDT": [],
+    "NCSKSILJ2USD-USDT": [],
+    "NCSKSO2USD-USDT": [],
+    "NCSKTM2USD-USDT": [],
+    "NCSKU2USD-USDT": [],
+    "NCSKUCO2USD-USDT": [],
+    "NCSKVWO2USD-USDT": [],
+    "NCSKVXUS2USD-USDT": []
   }
 }
