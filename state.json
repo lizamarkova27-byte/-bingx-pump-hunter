@@ -312,7 +312,9 @@
     "MTL-USDT": [],
     "MUBARAK-USDT": [],
     "MYX-USDT": [],
-    "NAIWA-USDT": [],
+    "NAIWA-USDT": [
+      20
+    ],
     "NAORIS-USDT": [],
     "NCCO1OILBRENT2USD-USDT": [],
     "NCCO1OILWTI2USD-USDT": [],
