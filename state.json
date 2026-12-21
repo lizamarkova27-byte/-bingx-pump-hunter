@@ -146,7 +146,9 @@
     "DOOD-USDT": [],
     "DOS-USDT": [],
     "DOT-USDT": [],
-    "DRIFT-USDT": [],
+    "DRIFT-USDT": [
+      20
+    ],
     "DRV-USDT": [],
     "DUSK-USDT": [],
     "DYDX-USDT": [],
@@ -212,7 +214,10 @@
     "HUMA-USDT": [],
     "HYPE-USDT": [],
     "HYPERLANE-USDT": [],
-    "ICEBERG-USDT": [],
+    "ICEBERG-USDT": [
+      20,
+      30
+    ],
     "ICNT-USDT": [],
     "ICP-USDT": [],
     "ID-USDT": [],
