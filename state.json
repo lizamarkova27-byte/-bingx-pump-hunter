@@ -176,7 +176,9 @@
     "FOGO-USDT": [],
     "FOLKS-USDT": [],
     "FORM-USDT": [],
-    "FRAX-USDT": [],
+    "FRAX-USDT": [
+      20
+    ],
     "G-USDT": [],
     "GALA-USDT": [],
     "GAS-USDT": [],
@@ -910,6 +912,8 @@
     "DYM-USDT": [],
     "FARTCOIN-USDT": [],
     "GENIUS-USDT": [],
-    "PHAROS-USDT": []
+    "PHAROS-USDT": [],
+    "NCFXUSD2INR-USDT": [],
+    "NCSINIFTY52USD-USDT": []
   }
 }
