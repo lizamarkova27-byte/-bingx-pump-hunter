@@ -209,14 +209,19 @@
     "HBAR-USDT": [],
     "HIVE-USDT": [],
     "HOLO-USDT": [],
-    "HOME-USDT": [],
+    "HOME-USDT": [
+      20,
+      30,
+      50
+    ],
     "HOT-USDT": [],
     "HUMA-USDT": [],
     "HYPE-USDT": [],
     "HYPERLANE-USDT": [],
     "ICEBERG-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "ICNT-USDT": [],
     "ICP-USDT": [],
@@ -927,6 +932,7 @@
     "NCSINIFTYBK2USD-USDT": [],
     "NCCONICKEL2USD-USDT": [],
     "NCFXUSD2RUB-USDT": [],
-    "NCSIGER2USD-USDT": []
+    "NCSIGER2USD-USDT": [],
+    "NCSKVT2USD-USDT": []
   }
 }
