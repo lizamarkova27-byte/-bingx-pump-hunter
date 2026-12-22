@@ -424,7 +424,9 @@
     "NCSKBKNG2USD-USDT": [],
     "NCSKBMNR2USD-USDT": [],
     "NCSKBMNU2USD-USDT": [],
-    "NCSKBNC2USD-USDT": [],
+    "NCSKBNC2USD-USDT": [
+      20
+    ],
     "NCSKBOT2USD-USDT": [],
     "NCSKBRKB2USD-USDT": [],
     "NCSKBSP2USD-USDT": [],
@@ -820,7 +822,10 @@
     "TLM-USDT": [],
     "TNSR-USDT": [],
     "TOSHI-USDT": [],
-    "TOWNS-USDT": [],
+    "TOWNS-USDT": [
+      20,
+      30
+    ],
     "TRADOOR-USDT": [],
     "TRB-USDT": [],
     "TREE-USDT": [],
