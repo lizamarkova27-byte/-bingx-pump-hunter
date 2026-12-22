@@ -71,7 +71,9 @@
     "BABY-USDT": [],
     "BANANA-USDT": [],
     "BANANAS31-USDT": [],
-    "BANK-USDT": [],
+    "BANK-USDT": [
+      20
+    ],
     "BARD-USDT": [],
     "BAS-USDT": [],
     "BASED-USDT": [],
@@ -736,7 +738,8 @@
     "SKR-USDT": [],
     "SKY-USDT": [],
     "SKYAI-USDT": [
-      20
+      20,
+      30
     ],
     "SLP-USDT": [],
     "SLX-USDT": [],
