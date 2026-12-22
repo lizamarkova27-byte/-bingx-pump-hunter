@@ -272,7 +272,8 @@
     "LIGHTER-USDT": [],
     "LINK-USDT": [],
     "LONGXIA-USDT": [
-      20
+      20,
+      30
     ],
     "LPT-USDT": [],
     "LQTY-USDT": [],
@@ -951,6 +952,7 @@
     "NCFXUSD2ILS-USDT": [],
     "NCFXUSD2RUB-USDT": [],
     "NCSIGER2USD-USDT": [],
-    "NCCONICKEL2USD-USDT": []
+    "NCCONICKEL2USD-USDT": [],
+    "NCFXUSD2ARS-USDT": []
   }
 }
