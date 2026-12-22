@@ -446,7 +446,9 @@
     "NCSKCRCL2USD-USDT": [],
     "NCSKCRDO2USD-USDT": [],
     "NCSKCRM2USD-USDT": [],
-    "NCSKCRML2USD-USDT": [],
+    "NCSKCRML2USD-USDT": [
+      20
+    ],
     "NCSKCVNA2USD-USDT": [],
     "NCSKCVX2USD-USDT": [],
     "NCSKDAMD2USD-USDT": [],
