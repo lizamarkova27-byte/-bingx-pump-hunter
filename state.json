@@ -92,7 +92,9 @@
     "BLESS-USDT": [],
     "BLUAI-USDT": [],
     "BLUR-USDT": [],
-    "BMT-USDT": [],
+    "BMT-USDT": [
+      20
+    ],
     "BNB-USDT": [],
     "BNLIFE-USDT": [],
     "BOME-USDT": [],
@@ -694,7 +696,9 @@
     "PONS-USDT": [],
     "POPCAT-USDT": [],
     "PORTAL-USDT": [],
-    "POWER-USDT": [],
+    "POWER-USDT": [
+      20
+    ],
     "POWR-USDT": [],
     "PREDICT-USDT": [],
     "PRL-USDT": [],
@@ -743,7 +747,8 @@
     "SKY-USDT": [],
     "SKYAI-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "SLP-USDT": [],
     "SLX-USDT": [],
