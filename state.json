@@ -995,7 +995,10 @@
     "NCSKAXONUSDT-USDT": [],
     "NCSKAZN2USD-USDT": [],
     "NCSKAZO2USD-USDT": [],
-    "NCSKBATL2USD-USDT": [],
+    "NCSKBATL2USD-USDT": [
+      20,
+      30
+    ],
     "NCSKBBAI2USD-USDT": [],
     "NCSKBBY2USD-USDT": [],
     "NCSKBHP2USD-USDT": [],
