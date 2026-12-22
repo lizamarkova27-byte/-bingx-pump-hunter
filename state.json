@@ -129,7 +129,9 @@
     "CKB-USDT": [],
     "CLANKER-USDT": [],
     "CLAWDE-USDT": [],
-    "CLO-USDT": [],
+    "CLO-USDT": [
+      20
+    ],
     "CNPY-USDT": [],
     "COAI-USDT": [],
     "COLLECT-USDT": [],
