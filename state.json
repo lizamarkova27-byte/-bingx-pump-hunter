@@ -276,7 +276,8 @@
     "LINK-USDT": [],
     "LONGXIA-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "LPT-USDT": [],
     "LQTY-USDT": [],
@@ -664,7 +665,9 @@
     "NCSKXP2USD-USDT": [],
     "NCSKYINN2USD-USDT": [],
     "NCSKYPF2USD-USDT": [],
-    "NCSKZCSH2USD-USDT": [],
+    "NCSKZCSH2USD-USDT": [
+      20
+    ],
     "NCSKZM2USD-USDT": [],
     "NCSKZS2USD-USDT": [],
     "NEAR-USDT": [],
@@ -874,7 +877,9 @@
     "YGG-USDT": [],
     "ZAMA-USDT": [],
     "ZBT-USDT": [],
-    "ZEC-USDT": [],
+    "ZEC-USDT": [
+      20
+    ],
     "ZEN-USDT": [],
     "ZEREBRO-USDT": [],
     "ZEST-USDT": [
