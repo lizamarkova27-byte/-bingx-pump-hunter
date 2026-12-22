@@ -853,7 +853,9 @@
     "ZEC-USDT": [],
     "ZEN-USDT": [],
     "ZEREBRO-USDT": [],
-    "ZEST-USDT": [],
+    "ZEST-USDT": [
+      20
+    ],
     "ZETA-USDT": [],
     "ZIL-USDT": [],
     "ZK-USDT": [],
@@ -929,6 +931,8 @@
     "NCCOXAUINR2USD-USDT": [],
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
-    "NCSINIFTYBK2USD-USDT": []
+    "NCSINIFTYBK2USD-USDT": [],
+    "NCFXUSD2ILS-USDT": [],
+    "NCFXUSD2RUB-USDT": []
   }
 }
