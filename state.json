@@ -771,7 +771,9 @@
     "STAR-USDT": [],
     "STBL-USDT": [],
     "STEEM-USDT": [],
-    "STO-USDT": [],
+    "STO-USDT": [
+      20
+    ],
     "STONK-USDT": [],
     "STRK-USDT": [],
     "STRN-USDT": [],
@@ -937,6 +939,7 @@
     "NCSINIFTYBK2USD-USDT": [],
     "NCFXUSD2ILS-USDT": [],
     "NCFXUSD2RUB-USDT": [],
-    "NCSIGER2USD-USDT": []
+    "NCSIGER2USD-USDT": [],
+    "NCCONICKEL2USD-USDT": []
   }
 }
