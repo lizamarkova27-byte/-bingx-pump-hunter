@@ -184,7 +184,9 @@
     "ERA-USDT": [],
     "ESP-USDT": [],
     "ESPORTS-USDT": [],
-    "ETCHY-USDT": [],
+    "ETCHY-USDT": [
+      20
+    ],
     "ETH-USDT": [],
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
@@ -315,7 +317,9 @@
     "MMT-USDT": [],
     "MNT-USDT": [],
     "MONAD-USDT": [],
-    "MONTRA-USDT": [],
+    "MONTRA-USDT": [
+      20
+    ],
     "MOODENG-USDT": [],
     "MORPHO-USDT": [],
     "MOVE-USDT": [],
