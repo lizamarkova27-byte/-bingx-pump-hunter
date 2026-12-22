@@ -221,7 +221,9 @@
     "HIVE-USDT": [],
     "HMSTR-USDT": [],
     "HOLO-USDT": [],
-    "HOME-USDT": [],
+    "HOME-USDT": [
+      20
+    ],
     "HOT-USDT": [],
     "HYPE-USDT": [],
     "ICEBERG-USDT": [],
@@ -231,7 +233,9 @@
     "ILV-USDT": [],
     "IMX-USDT": [],
     "IN-USDT": [],
-    "INIT-USDT": [],
+    "INIT-USDT": [
+      20
+    ],
     "INJ-USDT": [],
     "INX-USDT": [],
     "IO-USDT": [],
@@ -916,6 +920,10 @@
     "SIGN-USDT": [],
     "WAVES-USDT": [],
     "WAXP-USDT": [],
-    "NCFXUSD2IDR-USDT": []
+    "NCFXUSD2IDR-USDT": [],
+    "NCCOXAUINR2USD-USDT": [],
+    "NCFXUSD2INR-USDT": [],
+    "NCSINIFTY52USD-USDT": [],
+    "NCSINIFTYBK2USD-USDT": []
   }
 }
