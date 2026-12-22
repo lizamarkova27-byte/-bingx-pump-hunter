@@ -139,7 +139,9 @@
     "COAI-USDT": [],
     "COLLECT-USDT": [],
     "COMP-USDT": [],
-    "COOKIE-USDT": [],
+    "COOKIE-USDT": [
+      20
+    ],
     "CORE-USDT": [],
     "COTI-USDT": [],
     "COW-USDT": [],
@@ -538,7 +540,9 @@
     "NCSKMSFT2USD-USDT": [],
     "NCSKMSFU2USD-USDT": [],
     "NCSKMSTR2USD-USDT": [],
-    "NCSKMSTU2USD-USDT": [],
+    "NCSKMSTU2USD-USDT": [
+      20
+    ],
     "NCSKMU2USD-USDT": [],
     "NCSKMURATA2USD-USDT": [],
     "NCSKMUU2USD-USDT": [],
@@ -668,7 +672,8 @@
     "NCSKYINN2USD-USDT": [],
     "NCSKYPF2USD-USDT": [],
     "NCSKZCSH2USD-USDT": [
-      20
+      20,
+      30
     ],
     "NCSKZM2USD-USDT": [],
     "NCSKZS2USD-USDT": [],
@@ -682,7 +687,9 @@
     "NMR-USDT": [],
     "NOMINA-USDT": [],
     "NOT-USDT": [],
-    "NULLMASK-USDT": [],
+    "NULLMASK-USDT": [
+      20
+    ],
     "NXPC-USDT": [],
     "O-USDT": [],
     "OFC-USDT": [],
@@ -824,7 +831,8 @@
     "TOSHI-USDT": [],
     "TOWNS-USDT": [
       20,
-      30
+      30,
+      50
     ],
     "TRADOOR-USDT": [],
     "TRB-USDT": [],
@@ -883,7 +891,8 @@
     "ZAMA-USDT": [],
     "ZBT-USDT": [],
     "ZEC-USDT": [
-      20
+      20,
+      30
     ],
     "ZEN-USDT": [],
     "ZEREBRO-USDT": [],
