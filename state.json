@@ -93,7 +93,8 @@
     "BLUAI-USDT": [],
     "BLUR-USDT": [],
     "BMT-USDT": [
-      20
+      20,
+      30
     ],
     "BNB-USDT": [],
     "BNLIFE-USDT": [],
@@ -289,7 +290,9 @@
     "METEORA-USDT": [],
     "METIS-USDT": [],
     "MEW-USDT": [],
-    "MIHAO-USDT": [],
+    "MIHAO-USDT": [
+      20
+    ],
     "MINA-USDT": [],
     "MIRANETWORK-USDT": [],
     "MMT-USDT": [],
@@ -933,6 +936,7 @@
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
     "NCFXUSD2ILS-USDT": [],
-    "NCFXUSD2RUB-USDT": []
+    "NCFXUSD2RUB-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
