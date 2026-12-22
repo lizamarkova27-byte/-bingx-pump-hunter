@@ -101,7 +101,9 @@
     "BOME-USDT": [],
     "BR-USDT": [],
     "BREV-USDT": [],
-    "BROK-USDT": [],
+    "BROK-USDT": [
+      20
+    ],
     "BSB-USDT": [],
     "BSV-USDT": [],
     "BTC-USDT": [],
@@ -269,7 +271,9 @@
     "LDO-USDT": [],
     "LIGHTER-USDT": [],
     "LINK-USDT": [],
-    "LONGXIA-USDT": [],
+    "LONGXIA-USDT": [
+      20
+    ],
     "LPT-USDT": [],
     "LQTY-USDT": [],
     "LSK-USDT": [],
@@ -297,7 +301,10 @@
       30
     ],
     "MINA-USDT": [],
-    "MIRANETWORK-USDT": [],
+    "MIRANETWORK-USDT": [
+      20,
+      30
+    ],
     "MMT-USDT": [],
     "MNT-USDT": [],
     "MONAD-USDT": [],
