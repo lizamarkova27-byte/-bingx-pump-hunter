@@ -735,7 +735,9 @@
     "SKL-USDT": [],
     "SKR-USDT": [],
     "SKY-USDT": [],
-    "SKYAI-USDT": [],
+    "SKYAI-USDT": [
+      20
+    ],
     "SLP-USDT": [],
     "SLX-USDT": [],
     "SNX-USDT": [],
@@ -910,6 +912,7 @@
     "SHELL-USDT": [],
     "SIGN-USDT": [],
     "WAVES-USDT": [],
-    "WAXP-USDT": []
+    "WAXP-USDT": [],
+    "NCFXUSD2IDR-USDT": []
   }
 }
