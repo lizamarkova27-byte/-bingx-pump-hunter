@@ -501,7 +501,10 @@
     "NCSKGLXY2USD-USDT": [],
     "NCSKGME2USD-USDT": [],
     "NCSKGOOGL2USD-USDT": [],
-    "NCSKGPRO2USD-USDT": [],
+    "NCSKGPRO2USD-USDT": [
+      20,
+      30
+    ],
     "NCSKGRAL2USD-USDT": [],
     "NCSKGS2USD-USDT": [],
     "NCSKGTLB2USD-USDT": [],
@@ -732,7 +735,10 @@
     "PUMP-USDT": [],
     "PUNDIX-USDT": [],
     "PYTH-USDT": [],
-    "Q-USDT": [],
+    "Q-USDT": [
+      20,
+      30
+    ],
     "QNT-USDT": [],
     "QTUM-USDT": [],
     "RARE-USDT": [],
@@ -831,7 +837,8 @@
     "TURTLE-USDT": [],
     "TUT-USDT": [],
     "TWO-USDT": [
-      20
+      20,
+      30
     ],
     "UAI-USDT": [],
     "UB-USDT": [],
