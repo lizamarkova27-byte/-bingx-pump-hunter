@@ -235,7 +235,9 @@
     "HEMI-USDT": [],
     "HMSTR-USDT": [],
     "HOLO-USDT": [],
-    "HOME-USDT": [],
+    "HOME-USDT": [
+      20
+    ],
     "HOT-USDT": [],
     "HUMA-USDT": [],
     "HYPE-USDT": [],
