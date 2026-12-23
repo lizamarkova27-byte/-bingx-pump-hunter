@@ -30,7 +30,9 @@
     "AIA-USDT": [],
     "AIN-USDT": [],
     "AIO-USDT": [],
-    "AIOT-USDT": [],
+    "AIOT-USDT": [
+      20
+    ],
     "AIXBT-USDT": [],
     "AKE-USDT": [],
     "AKT-USDT": [],
@@ -911,7 +913,9 @@
     "NCSKREGN2USD-USDT": [],
     "NCSKSMCI2USD-USDT": [],
     "NCSKSNDK2USD-USDT": [],
-    "NCSKUSAR2USD-USDT": [],
+    "NCSKUSAR2USD-USDT": [
+      20
+    ],
     "NCSKUSO2USD-USDT": [],
     "NCSKZM2USD-USDT": [],
     "NCSKZS2USD-USDT": [],
@@ -1302,6 +1306,18 @@
     "NCSKXLB2USD-USDT": [],
     "NCSKXLY2USD-USDT": [],
     "NCSKXME2USD-USDT": [],
-    "NCSKZETA2USD-USDT": []
+    "NCSKZETA2USD-USDT": [],
+    "NCSKDUK2USD-USDT": [],
+    "NCSKDVN2USD-USDT": [],
+    "NCSKSHEL2USD-USDT": [],
+    "NCSKSILJ2USD-USDT": [],
+    "NCSKSTXX2USD-USDT": [],
+    "NCSKUVIX2USD-USDT": [],
+    "NCSKVXUS2USD-USDT": [],
+    "NCSKVXX2USD-USDT": [],
+    "NCSKWAT2USD-USDT": [],
+    "NCSKXOP2USD-USDT": [],
+    "NCSKXRT2USD-USDT": [],
+    "NCSKXYZ2USD-USDT": []
   }
 }
