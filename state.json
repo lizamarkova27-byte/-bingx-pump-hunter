@@ -150,7 +150,12 @@
     "DEEP-USDT": [],
     "DEXE-USDT": [],
     "DGAI-USDT": [],
-    "DIA-USDT": [],
+    "DIA-USDT": [
+      20,
+      30,
+      50,
+      100
+    ],
     "DNA-USDT": [],
     "DOGE-USDT": [],
     "DOGS-USDT": [],
@@ -792,7 +797,8 @@
     "TNSR-USDT": [],
     "TOSHI-USDT": [],
     "TOWNS-USDT": [
-      20
+      20,
+      30
     ],
     "TRADOOR-USDT": [],
     "TRB-USDT": [],
@@ -909,6 +915,10 @@
     "XVG-USDT": [],
     "YFI-USDT": [],
     "ZAMA-USDT": [],
-    "MIRANETWORK-USDT": []
+    "MIRANETWORK-USDT": [],
+    "NCFXAUD2USD-USDT": [],
+    "NCFXUSD2ILS-USDT": [],
+    "NCFXUSD2RUB-USDT": [],
+    "YB-USDT": []
   }
 }
