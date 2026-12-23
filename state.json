@@ -812,7 +812,9 @@
     "TURBO-USDT": [],
     "TURTLE-USDT": [],
     "TUT-USDT": [],
-    "TWO-USDT": [],
+    "TWO-USDT": [
+      20
+    ],
     "UAI-USDT": [],
     "UB-USDT": [],
     "UNI-USDT": [],
@@ -919,6 +921,8 @@
     "NCFXAUD2USD-USDT": [],
     "NCFXUSD2ILS-USDT": [],
     "NCFXUSD2RUB-USDT": [],
-    "YB-USDT": []
+    "YB-USDT": [],
+    "NCCONICKEL2USD-USDT": [],
+    "NCSIGER2USD-USDT": []
   }
 }
