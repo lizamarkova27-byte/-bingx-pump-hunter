@@ -52,7 +52,9 @@
     "ARIA-USDT": [],
     "ARK-USDT": [],
     "ARKM-USDT": [],
-    "ARPA-USDT": [],
+    "ARPA-USDT": [
+      20
+    ],
     "ARX-USDT": [],
     "ASR-USDT": [],
     "ASTER-USDT": [],
@@ -856,7 +858,8 @@
     "ZEST-USDT": [],
     "ZETA-USDT": [],
     "ZIL-USDT": [
-      20
+      20,
+      30
     ],
     "ZKC-USDT": [],
     "ZKP-USDT": [],
@@ -925,6 +928,7 @@
     "NCSINIFTYBK2USD-USDT": [],
     "NCFXUSD2ILS-USDT": [],
     "NCFXUSD2RUB-USDT": [],
-    "NCCONICKEL2USD-USDT": []
+    "NCCONICKEL2USD-USDT": [],
+    "NCFXUSD2ARS-USDT": []
   }
 }
