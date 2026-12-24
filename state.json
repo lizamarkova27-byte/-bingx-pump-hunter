@@ -217,7 +217,9 @@
     "FORM-USDT": [],
     "FRAX-USDT": [],
     "G-USDT": [],
-    "GALA-USDT": [],
+    "GALA-USDT": [
+      20
+    ],
     "GAS-USDT": [],
     "GENIUS-USDT": [],
     "GENSYN-USDT": [],
