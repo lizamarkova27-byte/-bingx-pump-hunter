@@ -1043,7 +1043,9 @@
     "NCSKENPH2USD-USDT": [],
     "NCSKENVX2USD-USDT": [],
     "NCSKEOG2USD-USDT": [],
-    "NCSKEOSE2USD-USDT": [],
+    "NCSKEOSE2USD-USDT": [
+      20
+    ],
     "NCSKEQIX2USD-USDT": [],
     "NCSKERAS2USD-USDT": [],
     "NCSKERY2USD-USDT": [],
