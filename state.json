@@ -94,7 +94,9 @@
     "BLEND-USDT": [],
     "BLESS-USDT": [],
     "BLUAI-USDT": [],
-    "BMT-USDT": [],
+    "BMT-USDT": [
+      20
+    ],
     "BNLIFE-USDT": [],
     "BOME-USDT": [],
     "BR-USDT": [],
@@ -918,6 +920,7 @@
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
     "NCFXUSD2ILS-USDT": [],
-    "NCFXUSD2RUB-USDT": []
+    "NCFXUSD2RUB-USDT": [],
+    "NCCONICKEL2USD-USDT": []
   }
 }
