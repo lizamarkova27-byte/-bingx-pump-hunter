@@ -121,7 +121,9 @@
     "BULLA-USDT": [],
     "C-USDT": [],
     "CAKE-USDT": [],
-    "CAP-USDT": [],
+    "CAP-USDT": [
+      20
+    ],
     "CARV-USDT": [],
     "CASHCAT-USDT": [],
     "CATI-USDT": [],
