@@ -773,7 +773,9 @@
     "STEEM-USDT": [],
     "STO-USDT": [],
     "STONK-USDT": [],
-    "STRK-USDT": [],
+    "STRK-USDT": [
+      20
+    ],
     "STRN-USDT": [],
     "STX-USDT": [],
     "SUI-USDT": [],
@@ -1043,7 +1045,9 @@
     "NCSKEME2USD-USDT": [],
     "NCSKEMR2USD-USDT": [],
     "NCSKENPH2USD-USDT": [],
-    "NCSKENVX2USD-USDT": [],
+    "NCSKENVX2USD-USDT": [
+      20
+    ],
     "NCSKEOG2USD-USDT": [],
     "NCSKEOSE2USD-USDT": [
       20
