@@ -14,7 +14,9 @@
     "1000XEC-USDT": [],
     "1INCH-USDT": [],
     "2Z-USDT": [],
-    "4-USDT": [],
+    "4-USDT": [
+      20
+    ],
     "A-USDT": [],
     "AAVE-USDT": [],
     "ACE-USDT": [],
