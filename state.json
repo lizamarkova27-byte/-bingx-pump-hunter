@@ -855,7 +855,9 @@
     "ZEREBRO-USDT": [],
     "ZEST-USDT": [],
     "ZETA-USDT": [],
-    "ZIL-USDT": [],
+    "ZIL-USDT": [
+      20
+    ],
     "ZKC-USDT": [],
     "ZKP-USDT": [],
     "ZORA-USDT": [],
