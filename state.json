@@ -775,7 +775,9 @@
     "SYN-USDT": [],
     "SYRUP-USDT": [],
     "TA-USDT": [],
-    "TAC-USDT": [],
+    "TAC-USDT": [
+      20
+    ],
     "TAG-USDT": [],
     "TAKE-USDT": [],
     "TAO-USDT": [],
@@ -915,6 +917,7 @@
     "NCFXUSD2INR-USDT": [],
     "NCSINIFTY52USD-USDT": [],
     "NCSINIFTYBK2USD-USDT": [],
-    "NCFXUSD2ILS-USDT": []
+    "NCFXUSD2ILS-USDT": [],
+    "NCFXUSD2RUB-USDT": []
   }
 }
