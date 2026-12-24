@@ -782,7 +782,10 @@
     "TIA-USDT": [],
     "TLM-USDT": [],
     "TNSR-USDT": [],
-    "TOSHI-USDT": [],
+    "TOSHI-USDT": [
+      20,
+      30
+    ],
     "TOWNS-USDT": [],
     "TRADOOR-USDT": [],
     "TRB-USDT": [],
