@@ -38,7 +38,9 @@
     "ALCH-USDT": [],
     "ALICE-USDT": [],
     "ALLO-USDT": [],
-    "ALM-USDT": [],
+    "ALM-USDT": [
+      20
+    ],
     "ALPINE-USDT": [],
     "ALT-USDT": [],
     "ANIME-USDT": [],
