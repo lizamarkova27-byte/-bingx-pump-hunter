@@ -181,7 +181,9 @@
     "ENSO-USDT": [],
     "ERA-USDT": [],
     "ESP-USDT": [],
-    "ESPORTS-USDT": [],
+    "ESPORTS-USDT": [
+      20
+    ],
     "ETC-USDT": [],
     "ETCHY-USDT": [],
     "ETH-USDT": [],
@@ -916,6 +918,7 @@
     "NCSKNTSK2USD-USDT": [],
     "NCFXUSD2IDR-USDT": [],
     "NCFXUSD2ILS-USDT": [],
-    "NCFXUSD2RUB-USDT": []
+    "NCFXUSD2RUB-USDT": [],
+    "NCCONICKEL2USD-USDT": []
   }
 }
