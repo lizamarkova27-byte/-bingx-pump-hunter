@@ -233,7 +233,9 @@
     "GTA6-USDT": [],
     "GTC-USDT": [],
     "GUN-USDT": [],
-    "GWEI-USDT": [],
+    "GWEI-USDT": [
+      20
+    ],
     "H-USDT": [],
     "HAEDAL-USDT": [],
     "HAJIMI-USDT": [],
@@ -717,7 +719,9 @@
     "PIEVERSE-USDT": [],
     "PIPPIN-USDT": [],
     "PIXEL-USDT": [],
-    "PLAYSOUT-USDT": [],
+    "PLAYSOUT-USDT": [
+      20
+    ],
     "PLUME-USDT": [],
     "POL-USDT": [],
     "POLYX-USDT": [],
@@ -888,7 +892,8 @@
     "ALGO-USDT": [],
     "BLUR-USDT": [],
     "CATI-USDT": [
-      20
+      20,
+      30
     ],
     "COMP-USDT": [],
     "FIGHTID-USDT": [],
