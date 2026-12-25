@@ -748,7 +748,9 @@
     "RAVE-USDT": [],
     "RAY-USDT": [],
     "RE-USDT": [],
-    "RECALL-USDT": [],
+    "RECALL-USDT": [
+      20
+    ],
     "REDSTONE-USDT": [],
     "RENDER-USDT": [],
     "RESOLV-USDT": [],
