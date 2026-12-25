@@ -789,7 +789,10 @@
     "STX-USDT": [],
     "SUI-USDT": [],
     "SUN-USDT": [],
-    "SUPER-USDT": [],
+    "SUPER-USDT": [
+      20,
+      30
+    ],
     "SUSHI-USDT": [],
     "SWARMS-USDT": [],
     "SXT-USDT": [],
@@ -910,6 +913,8 @@
     "YB-USDT": [],
     "NCFXUSD2TWD-USDT": [],
     "NCSKCIBR2USD-USDT": [],
-    "NCSKNTSK2USD-USDT": []
+    "NCSKNTSK2USD-USDT": [],
+    "NCFXUSD2IDR-USDT": [],
+    "NCFXUSD2ILS-USDT": []
   }
 }
