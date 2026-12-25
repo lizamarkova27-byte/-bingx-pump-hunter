@@ -895,7 +895,10 @@
     "PHAROS-USDT": [],
     "ROSE-USDT": [],
     "SKY-USDT": [],
-    "SKYAI-USDT": [],
+    "SKYAI-USDT": [
+      20,
+      30
+    ],
     "THE-USDT": [],
     "THETA-USDT": [],
     "TIA-USDT": [],
