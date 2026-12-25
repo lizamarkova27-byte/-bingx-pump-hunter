@@ -887,7 +887,9 @@
     "ZRX-USDT": [],
     "ALGO-USDT": [],
     "BLUR-USDT": [],
-    "CATI-USDT": [],
+    "CATI-USDT": [
+      20
+    ],
     "COMP-USDT": [],
     "FIGHTID-USDT": [],
     "HOLO-USDT": [],
