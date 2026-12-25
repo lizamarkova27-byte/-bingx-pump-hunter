@@ -144,7 +144,9 @@
     "COLLECT-USDT": [],
     "COOKIE-USDT": [],
     "CORE-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "COTI-USDT": [],
     "COW-USDT": [],
