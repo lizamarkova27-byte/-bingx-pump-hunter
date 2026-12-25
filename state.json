@@ -195,7 +195,9 @@
     "ETHFI-USDT": [],
     "ETHW-USDT": [],
     "EUL-USDT": [],
-    "EVAA-USDT": [],
+    "EVAA-USDT": [
+      20
+    ],
     "F-USDT": [],
     "FARTCOIN-USDT": [],
     "FET-USDT": [],
