@@ -177,7 +177,9 @@
     "DRV-USDT": [],
     "DUSK-USDT": [],
     "DYDX-USDT": [],
-    "DYM-USDT": [],
+    "DYM-USDT": [
+      20
+    ],
     "EDGEX-USDT": [],
     "EDU-USDT": [],
     "EGLD-USDT": [],
