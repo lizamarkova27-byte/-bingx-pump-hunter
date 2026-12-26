@@ -771,7 +771,10 @@
     "STO-USDT": [],
     "STONK-USDT": [],
     "STRK-USDT": [],
-    "STRN-USDT": [],
+    "STRN-USDT": [
+      20,
+      30
+    ],
     "STX-USDT": [],
     "SUI-USDT": [],
     "SUN-USDT": [],
