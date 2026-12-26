@@ -305,7 +305,9 @@
     "MASK-USDT": [],
     "MAV-USDT": [],
     "MAVIA-USDT": [],
-    "ME-USDT": [],
+    "ME-USDT": [
+      20
+    ],
     "MEGA-USDT": [],
     "MELANIA-USDT": [],
     "MEME-USDT": [],
