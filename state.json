@@ -251,7 +251,9 @@
     "ICEBERG-USDT": [],
     "ICNT-USDT": [],
     "ICP-USDT": [],
-    "ID-USDT": [],
+    "ID-USDT": [
+      20
+    ],
     "IDOL-USDT": [],
     "ILV-USDT": [],
     "IMX-USDT": [],
