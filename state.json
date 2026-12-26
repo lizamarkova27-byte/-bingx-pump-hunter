@@ -321,7 +321,9 @@
     "MONAD-USDT": [],
     "MOODENG-USDT": [],
     "MORPHO-USDT": [],
-    "MOVE-USDT": [],
+    "MOVE-USDT": [
+      20
+    ],
     "MTL-USDT": [],
     "MUBARAK-USDT": [],
     "MYX-USDT": [],
