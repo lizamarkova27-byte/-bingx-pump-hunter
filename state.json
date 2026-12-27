@@ -31,7 +31,9 @@
     "AIA-USDT": [],
     "AIN-USDT": [],
     "AIO-USDT": [],
-    "AIOT-USDT": [],
+    "AIOT-USDT": [
+      20
+    ],
     "AIXBT-USDT": [],
     "AKE-USDT": [],
     "AKT-USDT": [],
