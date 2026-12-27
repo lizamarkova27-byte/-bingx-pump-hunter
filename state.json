@@ -253,7 +253,9 @@
     "HIVE-USDT": [],
     "HMSTR-USDT": [],
     "HOLO-USDT": [],
-    "HOME-USDT": [],
+    "HOME-USDT": [
+      20
+    ],
     "HOT-USDT": [],
     "HUMA-USDT": [],
     "HYPE-USDT": [],
@@ -886,6 +888,14 @@
     "NCFXGBP2AUD-USDT": [],
     "NCFXGBP2CAD-USDT": [],
     "NCFXGBP2CHF-USDT": [],
-    "NCFXUSD2ZAR-USDT": []
+    "NCFXUSD2ZAR-USDT": [],
+    "NCFXAUD2USD-USDT": [],
+    "NCFXEUR2CHF-USDT": [],
+    "NCFXEUR2USD-USDT": [],
+    "NCFXGBP2NZD-USDT": [],
+    "NCFXNZD2CAD-USDT": [],
+    "NCFXNZD2JPY-USDT": [],
+    "NCFXUSD2THB-USDT": [],
+    "NCFXUSDSGD2USD-USDT": []
   }
 }
