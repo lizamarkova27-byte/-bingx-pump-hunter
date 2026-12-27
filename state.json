@@ -155,7 +155,9 @@
     "COLLECT-USDT": [],
     "COMP-USDT": [],
     "COOKIE-USDT": [],
-    "CORE-USDT": [],
+    "CORE-USDT": [
+      20
+    ],
     "COTI-USDT": [],
     "COW-USDT": [],
     "CP-USDT": [],
@@ -797,7 +799,8 @@
     "TAKE-USDT": [],
     "TAO-USDT": [],
     "THE-USDT": [
-      20
+      20,
+      30
     ],
     "THETA-USDT": [],
     "TIA-USDT": [],
