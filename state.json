@@ -302,7 +302,8 @@
     "MAGMA-USDT": [
       20,
       30,
-      50
+      50,
+      100
     ],
     "MANA-USDT": [],
     "MANTA-USDT": [],
@@ -682,7 +683,9 @@
     "PI-USDT": [],
     "PIEVERSE-USDT": [],
     "PIPPIN-USDT": [],
-    "PIXEL-USDT": [],
+    "PIXEL-USDT": [
+      20
+    ],
     "PLAYSOUT-USDT": [],
     "PLUME-USDT": [],
     "POL-USDT": [],
