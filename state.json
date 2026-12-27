@@ -116,7 +116,8 @@
     "BROCCOLI-USDT": [],
     "BROCCOLIF3B-USDT": [],
     "BROK-USDT": [
-      20
+      20,
+      30
     ],
     "BSB-USDT": [],
     "BSV-USDT": [],
@@ -689,7 +690,9 @@
     "PHAROS-USDT": [],
     "PI-USDT": [],
     "PIEVERSE-USDT": [],
-    "PIPPIN-USDT": [],
+    "PIPPIN-USDT": [
+      20
+    ],
     "PIXEL-USDT": [
       20
     ],
