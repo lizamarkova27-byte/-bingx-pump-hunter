@@ -100,7 +100,9 @@
     "BIRB-USDT": [],
     "BITLIGHT-USDT": [],
     "BLEND-USDT": [],
-    "BLESS-USDT": [],
+    "BLESS-USDT": [
+      20
+    ],
     "BLUAI-USDT": [],
     "BLUR-USDT": [],
     "BMT-USDT": [],
