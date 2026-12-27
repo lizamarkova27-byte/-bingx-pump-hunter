@@ -90,7 +90,8 @@
     "BERA-USDT": [],
     "BICO-USDT": [],
     "BIGTIME-USDT": [
-      20
+      20,
+      30
     ],
     "BILL-USDT": [],
     "BIO-USDT": [],
@@ -814,7 +815,9 @@
     "WLD-USDT": [],
     "WLFI-USDT": [],
     "WOO-USDT": [],
-    "WOTAMALAILE-USDT": [],
+    "WOTAMALAILE-USDT": [
+      20
+    ],
     "XAI-USDT": [],
     "XAN-USDT": [],
     "XAUT-USDT": [],
