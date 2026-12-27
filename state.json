@@ -298,7 +298,9 @@
     "M-USDT": [],
     "MAGIC-USDT": [],
     "MAGMA-USDT": [
-      20
+      20,
+      30,
+      50
     ],
     "MANA-USDT": [],
     "MANTA-USDT": [],
