@@ -89,7 +89,9 @@
     "BB-USDT": [],
     "BCH-USDT": [],
     "BEAM-USDT": [],
-    "BEAT-USDT": [],
+    "BEAT-USDT": [
+      20
+    ],
     "BERA-USDT": [],
     "BICO-USDT": [],
     "BIGTIME-USDT": [
