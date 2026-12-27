@@ -89,7 +89,9 @@
     "BEAT-USDT": [],
     "BERA-USDT": [],
     "BICO-USDT": [],
-    "BIGTIME-USDT": [],
+    "BIGTIME-USDT": [
+      20
+    ],
     "BILL-USDT": [],
     "BIO-USDT": [],
     "BIRB-USDT": [],
