@@ -110,7 +110,9 @@
     "BREV-USDT": [],
     "BROCCOLI-USDT": [],
     "BROCCOLIF3B-USDT": [],
-    "BROK-USDT": [],
+    "BROK-USDT": [
+      20
+    ],
     "BSB-USDT": [],
     "BSV-USDT": [],
     "BTC-USDT": [],
