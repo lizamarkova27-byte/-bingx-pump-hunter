@@ -32,7 +32,8 @@
     "AIN-USDT": [],
     "AIO-USDT": [],
     "AIOT-USDT": [
-      20
+      20,
+      30
     ],
     "AIXBT-USDT": [],
     "AKE-USDT": [],
@@ -735,7 +736,9 @@
     "S-USDT": [],
     "SAFE-USDT": [],
     "SAGA-USDT": [],
-    "SAHARA-USDT": [],
+    "SAHARA-USDT": [
+      20
+    ],
     "SAND-USDT": [],
     "SANTOS-USDT": [],
     "SAPIEN-USDT": [],
